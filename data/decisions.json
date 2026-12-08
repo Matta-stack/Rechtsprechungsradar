@@ -85,6 +85,46 @@
   "erfasst": "2026-11-27"
  },
  {
+  "gericht": "EuGH (Generalanwalt)",
+  "datum": "2026-11-26",
+  "aktenzeichen": "C-309/25",
+  "ecli": "ECLI:EU:C:2026:1032",
+  "typ": "Schlussanträge",
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CC0309",
+  "quelle": "EUR-Lex / CELLAR",
+  "leitsatz": "",
+  "id": "ECLI:EU:C:2026:1032",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Erbbaurechte für Windparks auf Staatswald: Grundsatz des privaten Wirtschaftsteilnehmers",
+  "sachverhalt": "Mehrere lettische Projektgesellschaften, die Erbbaurechte für Windparks auf staatseigenen Waldflächen erwerben wollten, wehrten sich vor dem lettischen Verfassungsgericht gegen Art. 76, 77, 87.2 und 142.4 der Verordnung Nr. 350. Danach durfte die staatliche Kapitalgesellschaft Latvijas vēja parki bis zu 50 000 ha der am besten geeigneten Flächen vorab und ohne Preiswettbewerb auswählen und zu einem von einem unabhängigen Sachverständigen festgesetzten Preis erhalten, während übrige Flächen im Preiswettbewerb vergeben wurden. Die Klägerinnen sahen darin eine rechtswidrige staatliche Beihilfe, weil die Gesellschaft einen Vorteil erhalte, den sie unter Marktbedingungen nicht bekommen hätte. Das vorlegende Gericht fragt daher, ob die Maßnahme eine staatliche Beihilfe ist, ob der Grundsatz des privaten Wirtschaftsteilnehmers anwendbar ist und ob die Maßnahme bis zur Entscheidung der Kommission in Kraft bleiben kann. Die Entscheidung des Verfassungsgerichts steht noch aus.",
+  "entscheidung": "Die Schlussanträge sind noch nicht im Tenor formuliert; die Ausführungen des Generalanwalts sind als vorläufige Fassung ohne Ergebnis-Tenor. Im Ergebnis legt der Generalanwalt nahe, dass der Grundsatz des privaten Wirtschaftsteilnehmers auch bei hoheitlichem Handeln anwendbar ist und der Mitgliedstaat die Marktkonformität eindeutig belegen muss. Die Prüfung, ob die Vergabe marktkonform war, obliegt dem vorlegenden Gericht; Anhaltspunkte wie die Auswahl großer, netznaher Flächen und deutlich abweichende Preise sprechen nach seiner Einschätzung gegen Marktkonformität.",
+  "kurzfassung": "Ein lettisches Gericht fragt, ob die bevorzugte Vergabe von Erbbaurechten für Windparks auf Staatswald an ein öffentliches Unternehmen ohne Preiswettbewerb eine staatliche Beihilfe darstellt. Der Generalanwalt hält den Grundsatz des privaten Wirtschaftsteilnehmers für anwendbar, weil der Staat die Marktkonformität eindeutig belegen müsse, und sieht Anhaltspunkte für einen Verstoß.",
+  "kernaussagen": [
+   "Der Grundsatz des privaten Wirtschaftsteilnehmers ist auch auf Maßnahmen anwendbar, die ein Mitgliedstaat mit hoheitlichen Mitteln oder zu nicht-wirtschaftlichen Zielen trifft, sofern er einen wirtschaftlichen Vorteil in gleicher Weise wie ein Privater gewährt.",
+   "Ein Mitgliedstaat muss bei zweifelhafter Anwendbarkeit eindeutig und anhand objektiver, nachprüfbarer Nachweise belegen, dass er als privater Wirtschaftsteilnehmer gehandelt hat.",
+   "Die Hinzuziehung eines unabhängigen Sachverständigen zur Preisfindung allein genügt nicht; eine Preisbewertung ohne vergleichbare Vorgänge und ohne Preiswettbewerb kann nicht ohne Weiteres den Marktwert belegen."
+  ],
+  "normen": [
+   "Art. 107 Abs. 1 AEUV",
+   "Verordnung Nr. 350 (Ministerkabinett Lettland), Art. 76, 77, 87.2, 142.4"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Behörden, die Flächen oder Rechte ohne Ausschreibung an öffentliche Unternehmen vergeben, sollten die Marktkonformität durch zeitnahe, objektive Marktdaten und vergleichbare Transaktionen dokumentieren, da der Mitgliedstaat die Beweislast trägt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 1,
+   "sozialrecht": 0,
+   "baurecht": 2
+  },
+  "erfasst": "2026-12-08"
+ },
+ {
   "gericht": "EuGH",
   "datum": "2026-11-19",
   "aktenzeichen": "C-528/25",
