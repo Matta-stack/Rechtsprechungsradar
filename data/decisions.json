@@ -1,6 +1,220 @@
 [
  {
   "gericht": "EuGH",
+  "datum": "2026-12-10",
+  "aktenzeichen": "C-497/23",
+  "ecli": "ECLI:EU:C:2026:1101",
+  "typ": "Urteil",
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62023CJ0497",
+  "quelle": "EUR-Lex / CELLAR",
+  "leitsatz": "",
+  "id": "ECLI:EU:C:2026:1101",
+  "gebiete": [
+   "datenschutz"
+  ],
+  "titel": "Kommission darf Meta zu Datenmarkt-Auskünften verpflichten; Rechtsmittel abgewiesen",
+  "sachverhalt": "Die Europäische Kommission ermittelte im Wettbewerbsverfahren gegen Facebook (Meta) wegen datenbezogener Praktiken und Marktmacht. Sie verlangte per Beschluss nach Art. 18 Abs. 3 der Verordnung 1/2003 Auskünfte mit über 100 Einzelfragen sowie in einem weiteren Verlangen 83 Fragen zu Facebook Marketplace und Online-Kleinanzeigen. Zusätzlich forderte sie interne Dokumente, darunter sogenannte hybride Dokumente, die geschäftliche Inhalte mit persönlichen Informationen von Beschäftigten verbanden. Meta wandte sich gegen den Beschluss, das Gericht der EU wies die Nichtigkeitsklage ab. Meta legte Rechtsmittel beim Gerichtshof ein und rügte insbesondere einen Verstoß gegen das Recht auf Achtung des Privatlebens.",
+  "entscheidung": "Der Gerichtshof hat das Rechtsmittel in vollem Umfang zurückgewiesen und Meta zur Tragung der Kosten verurteilt. Er bestätigt, dass die Weitergabe und Speicherung personenbezogener Daten einen Eingriff in Art. 7 GRCh darstellt, der hier zumindest möglich ist. Das Gericht durfte die Verhältnismäßigkeit prüfen, indem es nur fragte, ob die Dokumente sensible Daten im Sinne von Art. 9 Abs. 1 DSGVO enthielten, und den Schutz durch das Berufsgeheimnis (Art. 339 AEUV, Art. 28 Abs. 1 VO 1/2003) als ausreichend ansah. Dass sich später viele Dokumente als irrelevant erweisen, ändert nach Ansicht des Gerichtshofs nichts an der Erforderlichkeit des Auskunftsverlangens.</entscheidung>\n<parameter name=\"kurzfassung\">Die Kommission verlangte von Meta im Wettbewerbsverfahren zu Datenpraktiken und Marktmacht umfangreiche Auskünfte, darunter interne Dokumente mit personenbezogenen Daten von Beschäftigten. Der Gerichtshof wies das Rechtsmittel gegen den Auskunftsbeschluss zurück und bestätigte dessen Verhältnismäßigkeit.",
+  "kurzfassung": "Die Europäische Kommission ermittelte im Wettbewerbsverfahren gegen Facebook (Meta) wegen datenbezogener Praktiken und Marktmacht",
+  "kernaussagen": [
+   "Die Weitergabe und Speicherung personenbezogener Daten durch eine Behörde stellt einen Eingriff in Art. 7 GRCh dar, unabhängig von der späteren Verwendung und davon, ob die Daten sensibel sind.",
+   "Ein Auskunftsverlangen der Kommission bleibt erforderlich und verhältnismäßig, auch wenn sich im Nachhinein herausstellt, dass ausgewählte Dokumente größtenteils irrelevant sind.",
+   "Die Verpflichtung der Kommissionsbediensteten zur Wahrung des Berufsgeheimnisses kann den Schutz personenbezogener Informationen in Dokumenten im Rahmen der Verhältnismäßigkeitsprüfung angemessen gewährleisten."
+  ],
+  "normen": [
+   "Art. 7 GRCh",
+   "Art. 52 Abs. 1 GRCh",
+   "Art. 9 Abs. 1 DSGVO",
+   "Art. 10 Abs. 1 VO (EU) 2018/1725",
+   "Art. 18 Abs. 1 und 3 VO (EG) 1/2003",
+   "Art. 28 Abs. 1 VO (EG) 1/2003",
+   "Art. 339 AEUV"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Unternehmen, die von Kartellbehörden zur Auskunft verpflichtet werden, müssen damit rechnen, dass umfangreiche Herausgabeverlangen auch Dokumente mit Beschäftigtendaten erfassen und der Schutz dieser Daten überwiegend über das Berufsgeheimnis der Behörde läuft; Einwände gegen Verhältnismäßigkeit haben nur Aussicht, wenn sie konkret sensible Daten nach Art. 9 DSGVO und deren fehlenden Schutz belegen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 2,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-11"
+ },
+ {
+  "gericht": "EuGH",
+  "datum": "2026-12-10",
+  "aktenzeichen": "C-496/23",
+  "ecli": "ECLI:EU:C:2026:1100",
+  "typ": "Urteil",
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62023CJ0496",
+  "quelle": "EUR-Lex / CELLAR",
+  "leitsatz": "",
+  "id": "ECLI:EU:C:2026:1100",
+  "gebiete": [
+   "datenschutz"
+  ],
+  "titel": "Kommission darf Auskunft über hybride Dokumente mit Personendaten verlangen",
+  "sachverhalt": "Die Europäische Kommission leitete ein kartellrechtliches Verfahren gegen Meta (Facebook) wegen des Verdachts des Missbrauchs einer beherrschenden Stellung auf dem Datenmarkt ein, das den Dienst „Facebook Marketplace“ betraf. Mit Beschlüssen nach Art. 18 Abs. 2 und 3 der Verordnung Nr. 1/2003 verlangte sie von Meta mehr als 100 bzw. 83 Auskünfte zur Geschäftstätigkeit. Meta wählte die vorzulegenden Dokumente über Suchbegriffe aus und ließ die Treffer durch externe Anwälte auf Relevanz prüfen. Mit dem Beschluss vom 4. Mai 2020 in der später geänderten Fassung verpflichtete die Kommission Meta zur Vorlage der Auskünfte; Meta beantragte deren Nichtigerklärung. Das Gericht der Europäischen Union wies die Klage ab, woraufhin Meta Rechtsmittel einlegte. Streitig war insbesondere, ob hybride Dokumente mit geschäftlichem und zugleich personenbezogenem Inhalt im Verfahren zur Einrichtung eines virtuellen Datenraums hätten geschützt werden müssen.",
+  "entscheidung": "Der Gerichtshof hat das Rechtsmittel in vollem Umfang zurückgewiesen und Meta zur Tragung der Kosten verurteilt. Der Eingriff in das Recht auf Achtung des Privatlebens (Art. 7 GRC) durch Auskunftsverlangen ist als Erforderlichkeits- und Verhältnismäßigkeitsfrage zu prüfen; Art. 9 Abs. 1 DSGVO und Art. 10 Abs. 1 VO 2018/1725 sind dabei relevant, regeln den Schutz aber nicht abschließend. Hybride Dokumente, die keine sensiblen Daten im Sinne dieser Vorschriften enthalten, mussten nicht im virtuellen Datenraum geschützt werden, und die Berufsverschwiegenheit nach Art. 339 AEUV und Art. 28 Abs. 1 VO Nr. 1/2003 wurde nicht erfolgreich angegriffen. Dass sich später herausstellt, dass ausgewählte Dokumente größtenteils irrelevant sind, ändert nichts an der Erforderlichkeit des Auskunftsverlangens.",
+  "kurzfassung": "Die Kommission verlangte von Meta im Kartellverfahren zum Facebook Marketplace umfangreiche Auskünfte, die auch personenbezogene Daten enthielten. Der EuGH hat das Rechtsmittel gegen die Abweisung der Klage gegen die Auskunftsbeschlüsse zurückgewiesen.",
+  "kernaussagen": [
+   "Auskunftsverlangen der Kommission nach Art. 18 VO Nr. 1/2003, die personenbezogene Daten umfassen, stellen einen Eingriff in Art. 7 GRC dar, der nach Art. 52 Abs. 1 GRC gerechtfertigt werden muss.",
+   "Art. 9 Abs. 1 DSGVO und Art. 10 Abs. 1 VO 2018/1725 sind für die Verhältnismäßigkeitsprüfung maßgeblich, regeln den Schutz des Privatlebens jedoch nicht abschließend.",
+   "Die Verpflichtung der Kommissionsbediensteten zur Wahrung des Berufsgeheimnisses kann ein angemessener Schutz für hybride Dokumente ohne sensible Daten sein."
+  ],
+  "normen": [
+   "Art. 7 GRC",
+   "Art. 52 Abs. 1 GRC",
+   "Art. 18 VO (EG) Nr. 1/2003",
+   "Art. 28 Abs. 1 VO (EG) Nr. 1/2003",
+   "Art. 9 Abs. 1 DSGVO",
+   "Art. 10 Abs. 1 VO (EU) 2018/1725",
+   "Art. 339 AEUV"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Unternehmen, die von der Kommission Auskünfte verlangt bekommen, sollten bei der Dokumentenauswahl und dem Schutz personenbezogener Daten (insbesondere sensibler Daten im Sinne von Art. 9 DSGVO) sorgfältig vorgehen, da die Kommission bei Erforderlichkeit und Verhältnismäßigkeit einen weiten Spielraum hat.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 2,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-11"
+ },
+ {
+  "gericht": "EuGH",
+  "datum": "2026-12-10",
+  "aktenzeichen": "C-227/25",
+  "ecli": "ECLI:EU:C:2026:1105",
+  "typ": "Urteil",
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0227",
+  "quelle": "EUR-Lex / CELLAR",
+  "leitsatz": "",
+  "id": "ECLI:EU:C:2026:1105",
+  "gebiete": [
+   "datenschutz",
+   "arbeitsrecht"
+  ],
+  "titel": "Schadensersatz wegen Datenschutzverstoßes: Rechtsweg über Beamtenstatut statt Art. 340 AEUV",
+  "sachverhalt": "Zwei Personen, die im Zusammenhang mit einem Beschäftigungsverhältnis bei der Europäischen Aufsichtsbehörde EIOPA stehen, verlangten Schadensersatz für immateriellen Schaden. Sie machten geltend, die EIOPA habe bei der Verarbeitung ihrer personenbezogenen Daten gegen die Verordnung (EU) 2018/1725 verstoßen. Die Klage stützte sich auf Art. 268 und Art. 340 Abs. 2 AEUV. Das Gericht der Europäischen Union wies die Klage durch Beschluss vom 17. Januar 2025 als unzulässig ab, weil der Rechtsstreit im Dienstverhältnis wurzele und daher nach Art. 270 AEUV in Verbindung mit dem Statut zu führen sei. Gegen diesen Beschluss legten die Kläger Rechtsmittel beim Gerichtshof ein.",
+  "entscheidung": "Der Gerichtshof hat das Rechtsmittel zurückgewiesen. Eine Schadensersatzklage eines Beamten oder Bediensteten, die im Dienstverhältnis wurzelt, ist nach Art. 270 AEUV zu erheben und nicht nach Art. 340 Abs. 2 AEUV; die Zuständigkeit nach Art. 270 AEUV erstreckt sich auch auf Familienangehörige, die als „Person, auf die das Statut Anwendung findet“ gelten, unabhängig davon, ob ihnen konkret Rechte nach dem Statut zustehen. Die Rügen zur Begründung und zur Auslegung des Begriffs wurden zurückgewiesen.",
+  "kurzfassung": "Zwei Personen aus dem Umfeld eines EIOPA-Bediensteten verlangten Schadensersatz wegen behaupteter Datenschutzverstöße und scheiterten vor dem EuGH am Rechtsweg. Der Gerichtshof bestätigt, dass solche im Dienstverhältnis wurzelnden Klagen nach Art. 270 AEUV und dem Beamtenstatut zu führen sind.",
+  "kernaussagen": [
+   "Eine im Dienstverhältnis wurzelnde Schadensersatzklage eines Beamten oder Bediensteten gegen ein Unionsorgan ist nach Art. 270 AEUV und nicht nach Art. 340 Abs. 2 AEUV zu erheben.",
+   "Familienangehörige eines Beamten sind Personen, auf die das Statut Anwendung findet, unabhängig davon, ob ihnen im konkreten Fall ein Recht oder Vorteil nach dem Statut zusteht.",
+   "Eine Klage nach Art. 270 AEUV ist nur zulässig, wenn der Kläger unter das Statut fällt und der Rechtsstreit im Dienstverhältnis wurzelt."
+  ],
+  "normen": [
+   "Art. 268 AEUV",
+   "Art. 270 AEUV",
+   "Art. 340 Abs. 2 AEUV",
+   "Art. 90 und 91 Statut der Beamten der EU",
+   "Art. 40, 42b, 55a Statut",
+   "Verordnung (EU) 2018/1725, Art. 65 und 64"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Beschäftigte und Berater von EU-Organen gilt: Datenschutz-Schadensersatzklagen mit Dienstbezug müssen über das Beamtenstatut (Art. 270 AEUV) geführt werden, was den Rechtsweg und die Fristen bestimmt und eine Klage nach Art. 340 Abs. 2 AEUV ausschließt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 2,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-11"
+ },
+ {
+  "gericht": "EuGH (Generalanwalt)",
+  "datum": "2026-12-10",
+  "aktenzeichen": "C-575/25",
+  "ecli": "ECLI:EU:C:2026:1088",
+  "typ": "Schlussanträge",
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CC0575",
+  "quelle": "EUR-Lex / CELLAR",
+  "leitsatz": "",
+  "id": "ECLI:EU:C:2026:1088",
+  "gebiete": [
+   "arbeitsrecht",
+   "sozialrecht"
+  ],
+  "titel": "Anwendbares Arbeitsrecht bei grenzüberschreitenden Lkw-Fahrern: Sozialversicherung als Kriterium",
+  "sachverhalt": "Eine ungarische Transportgesellschaft, die zu einem niederländischen Konzern gehört, beschäftigte zehn in Ungarn wohnhafte Lkw-Fahrer mit schriftlichen Arbeitsverträgen ohne Rechtswahlklausel. Nach Kündigung im Februar 2014 verlangten die Fahrer Arbeitslohn nach niederländischen Tarifverträgen und klagten in den Niederlanden. Der Hoge Raad hob die vorinstanzlichen Entscheidungen zweimal auf, nun ist das Berufungsgericht Amsterdam mit dem Verfahren befasst. Die Fahrer beantragen die Verurteilung zur Zahlung des rückständigen niederländischen Arbeitsentgelts. Das vorlegende Gericht fragt, ob Kriterien wie Steuer- und Sozialversicherungszugehörigkeit bei der Bestimmung des mangels Rechtswahl anwendbaren Rechts nach Art. 8 Rom-I-VO relevant sind.",
+  "entscheidung": "Der Generalanwalt hat in den Schlussanträgen noch keine Entscheidung getroffen; der Gerichtshof ist erst zu entscheiden berufen. Die Schlussanträge enthalten eine Prüfung, wonach Steuer- und Sozialabgabenzahlung nur ein relevantes Indiz für eine engere Verbindung nach Art. 8 Abs. 4 Rom-I-VO sein kann und nicht als solche ausschlaggebend ist; die Kriterien des Schlecker-Urteils seien nicht zu verabsolutieren. Der Tenor liegt im vorliegenden Text nicht vor.",
+  "kurzfassung": "Ungarische Lkw-Fahrer verlangen vor einem niederländischen Gericht Lohn nach niederländischem Tarifrecht. Der Generalanwalt hält die Zahlung von Steuern und Sozialabgaben in einem anderen Staat nur für ein Indiz einer engeren Verbindung, nicht für ein ausschlaggebendes Kriterium.",
+  "kernaussagen": [
+   "Die Entrichtung von Steuern und Sozialabgaben in einem anderen Staat ist bei der Prüfung der engeren Verbindung nach Art. 8 Abs. 4 Rom-I-VO nur ein Indiz und darf nicht verabsolutiert werden.",
+   "Für das mangels Rechtswahl anwendbare Recht nach Art. 8 Abs. 2 Rom-I-VO ist der Ort maßgeblich, von dem aus der Arbeitnehmer gewöhnlich seine Arbeit verrichtet."
+  ],
+  "normen": [
+   "Art. 8 Rom-I-VO (VO (EG) Nr. 593/2008)",
+   "Art. 8 Abs. 2 und 4 Rom-I-VO",
+   "Art. 11 Abs. 1 und Abs. 3 Buchst. a VO (EG) Nr. 883/2004",
+   "Art. 13 Abs. 1 VO (EG) Nr. 883/2004"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Unternehmen mit grenzüberschreitend eingesetzten Fahrern sollten bei fehlender Rechtswahl nicht allein aus Sozialabgaben in einem anderen Staat auf ein dortiges Arbeitsrecht schließen, sondern den gewöhnlichen Arbeitsort und die Gesamtumstände prüfen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 3,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-11"
+ },
+ {
+  "gericht": "EuGH (Generalanwalt)",
+  "datum": "2026-12-10",
+  "aktenzeichen": "C-591/25",
+  "ecli": "ECLI:EU:C:2026:1093",
+  "typ": "Schlussanträge",
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CC0591",
+  "quelle": "EUR-Lex / CELLAR",
+  "leitsatz": "",
+  "id": "ECLI:EU:C:2026:1093",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Arbeitsvermittlung als Gewerbetreibende? Ausbildungsförderung und Klauselrichtlinie",
+  "sachverhalt": "Eine litauische öffentliche Arbeitsvermittlung schloss im Mai 2022 mit einem zu diesem Zeitpunkt arbeitslosen Mann einen auf vorformulierten Standardklauseln beruhenden Vertrag über die Organisation und Finanzierung einer Berufsausbildung zum PHP-Programmierer sowie die anschließende Unterstützung bei der Arbeitssuche. Der Mann verpflichtete sich, die Ausbildung bis Ende 2022 abzuschließen; bei Nichterfüllung ohne triftigen Grund sollten die entstandenen Kosten erstattet werden. Die Arbeitsvermittlung zahlte den Ausbildungspreis an die vom Mann gewählte Einrichtung und eine monatliche Ausbildungsbeihilfe. Da die Arbeitsvermittlung die Rückzahlung vor einem Zivilgericht geltend machte, stellte sich die Frage, ob die Klauselrichtlinie 93/13 anwendbar ist, also ob der Mann Verbraucher und die Behörde Gewerbetreibende ist. Das vorlegende Oberste Gericht Litauens hat dem EuGH diese Fragen zur Vorabentscheidung vorgelegt.",
+  "entscheidung": "Generalanwalt Biondi schlägt vor, dass eine mit der Umsetzung der Beschäftigungspolitik beauftragte öffentliche Einrichtung nicht im Rahmen ihrer gewerblichen Tätigkeit handelt, wenn sie einem Arbeitslosen unter gesetzlichen Bedingungen eine aus öffentlichen Mitteln finanzierte Berufsausbildungsförderung gewährt, deren Kosten die Allgemeinheit trägt, sofern der Empfänger seine Pflichten erfüllt. Tragend ist, dass die Maßnahme eine staatliche Unterstützung und keine Darlehens- oder Dienstleistungsbeziehung mit Rückzahlungsfunktion darstellt, weshalb Art. 2 Buchst. c der Richtlinie 93/13 nicht erfüllt sei. Die erste Vorlagefrage (Verbrauchereigenschaft) muss nach diesem Vorschlag nicht beantwortet werden; hilfsweise wird der Mann als Verbraucher eingestuft. Die abschließende Prüfung des Gesamtvertrags obliegt dem vorlegenden Gericht.</entscheidung>\n<parameter name=\"kurzfassung\">Ein litauisches Arbeitsamt finanzierte einem Arbeitslosen eine Programmierausbildung und verlangte bei Nichterfüllung Kostenersatz über den Zivilrechtsweg. Der Generalanwalt schlägt vor, dass die Behörde dabei nicht als Gewerbetreibende im Sinne der Klauselrichtlinie handelt, sofern es sich um eine öffentliche Unterstützungsmaßnahme handelt.</kurzfassung>\n<parameter name=\"kernaussagen\">[\"Eine öffentliche Einrichtung, die Beschäftigungspolitik umsetzt, handelt nicht im Rahmen einer gewerblichen Tätigkeit, wenn sie eine aus öffentlichen Mitteln finanzierte Ausbildungsförderung gewährt.\", \"Die Finanzierung einer von einem Dritten erbrachten Leistung ist nicht ohne Weiteres dasselbe wie die Erbringung dieser Leistung.\", \"Die Verbrauchereigenschaft hängt vom Zweck des Vertrags ab; ein Arbeitsloser, der eine Ausbildung zur Arbeitssuche absolviert, bleibt grundsätzlich Verbraucher.\"]",
+  "kurzfassung": "Eine litauische öffentliche Arbeitsvermittlung schloss im Mai 2022 mit einem zu diesem Zeitpunkt arbeitslosen Mann einen auf vorformulierten Standardklauseln beruhenden Vertrag über die Organisation und Finanzierung einer Berufsausbildung zum PHP-Programmierer sowie die anschließende Unterstützung bei der Arbeitssuche",
+  "kernaussagen": [],
+  "normen": [
+   "Richtlinie 93/13/EWG Art. 2 Buchst. b und c",
+   "Richtlinie 93/13/EWG Erwägungsgründe 9, 10 und 16",
+   "Litauisches Arbeitsgesetz Art. 16, 35, 36, 37"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Behörden und Berater zeigt der Vorschlag, dass öffentliche Förderverträge mit Rückzahlungsklauseln nicht automatisch der Klauselkontrolle unterliegen, wobei die Gesamtbetrachtung des Vertrags durch das nationale Gericht maßgeblich bleibt.</praxis>\n</invoke>\n",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-11"
+ },
+ {
+  "gericht": "EuGH",
   "datum": "2026-11-26",
   "aktenzeichen": "C-325/25",
   "ecli": "ECLI:EU:C:2026:1026",
