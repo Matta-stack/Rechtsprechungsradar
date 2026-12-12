@@ -339,6 +339,50 @@
   "erfasst": "2026-12-08"
  },
  {
+  "gericht": "BGH 6. Zivilsenat",
+  "datum": "2026-11-24",
+  "aktenzeichen": "VI ZR 236/24",
+  "ecli": "ECLI:DE:BGH:2026:241126BVIZR236.24.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE612062026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:241126BVIZR236.24.0",
+  "gebiete": [
+   "datenschutz"
+  ],
+  "titel": "Datenverarbeitung durch Gerichte im Sorgerechtsverfahren: Rechtsgrundlage nach Art. 6 DSGVO",
+  "sachverhalt": "Die Kläger, darunter die Klägerin zu 1 und mehrere weitere Kläger, führten einen Rechtsstreit vor dem Landgericht München I, der im Kern um Zahlungsansprüche ging und in einem gerichtlichen Verfahren betreffend die elterliche Sorge eine Rolle spielte. Die Klägerin zu 1 begehrte zuletzt die Zahlung eines Monatsbetrags von 1.666,66 € für die Zeit von Dezember 2020 bis November 2022. Das Landgericht München I entschied mit Urteil vom 26. Juli 2023; das Oberlandesgericht München wies die Berufung mit Beschluss vom 2. Mai 2024 zurück. Die Kläger legten Nichtzulassungsbeschwerde beim Bundesgerichtshof ein und warfen die Frage auf, nach welchen rechtlichen Maßstäben die Datenerhebung und Datenverwertung in einem gerichtlichen Verfahren zu beurteilen ist. Der Streitwert wurde auf bis zu 155.000 € festgesetzt.",
+  "entscheidung": "Der BGH hat die Nichtzulassungsbeschwerde zurückgewiesen, weil weder grundsätzliche Bedeutung noch die Fortbildung des Rechts oder die Sicherung einheitlicher Rechtsprechung eine Revisionsentscheidung erfordern (§ 543 Abs. 2 Satz 1 ZPO). Eine Vorlage an den EuGH sei nicht geboten, da die aufgeworfene Frage durch die EuGH-Rechtsprechung geklärt sei: Übt ein Gericht seine gerichtlichen Befugnisse aus, ist die Verarbeitung personenbezogener Daten nach Art. 6 Abs. 1 UAbs. 1 Buchstabe e DSGVO als erforderlich anzusehen, die Rechtsgrundlage liegt gemäß Art. 6 Abs. 2, Abs. 3 UAbs. 1 Buchstabe b DSGVO im mitgliedstaatlichen Recht.",
+  "kurzfassung": "Im Streit um Zahlungsansprüche in einem Verfahren zur elterlichen Sorge rügten die Kläger, dass Gerichte personenbezogene Daten erhoben und verwertet hatten, und wollten dies vom BGH klären lassen. Der BGH wies die Nichtzulassungsbeschwerde zurück: Die Frage sei durch den EuGH bereits geklärt, Gerichtsverarbeitung falle unter Art. 6 Abs. 1 Buchstabe e DSGVO mit Rechtsgrundlage im nationalen Recht.",
+  "kernaussagen": [
+   "Verarbeitet ein Gericht personenbezogene Daten in Ausübung seiner gerichtlichen Befugnisse, ist die Verarbeitung nach Art. 6 Abs. 1 UAbs. 1 Buchstabe e DSGVO regelmäßig als erforderlich anzusehen.",
+   "Die Rechtsgrundlage für die Datenverarbeitung durch ein Gericht liegt nach Art. 6 Abs. 2, Abs. 3 UAbs. 1 Buchstabe b DSGVO im Recht des Mitgliedstaats, dem das Gericht unterliegt.",
+   "Eine Vorlage an den EuGH ist nicht geboten, wenn die aufgeworfene Frage durch dessen Rechtsprechung bereits geklärt ist."
+  ],
+  "normen": [
+   "Art. 6 Abs. 1 UAbs. 1 Buchstabe e DSGVO",
+   "Art. 6 Abs. 2, Abs. 3 UAbs. 1 Buchstabe b DSGVO",
+   "Erwägungsgründe 40, 45 Satz 1 DSGVO",
+   "§ 543 Abs. 2 Satz 1 ZPO",
+   "§ 97 Abs. 1 ZPO",
+   "§ 9 ZPO"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Unternehmen ist die Entscheidung kaum relevant; für Berater zeigt sie, dass datenschutzrechtliche Einwände gegen die Verarbeitung durch Gerichte mit Verweis auf die EuGH-Rechtsprechung zu Art. 6 DSGVO in der Regel keine Revisionszulassung begründen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 3,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "EuGH",
   "datum": "2026-11-19",
   "aktenzeichen": "C-528/25",
@@ -583,6 +627,54 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BFH 2. Senat",
+  "datum": "2026-11-11",
+  "aktenzeichen": "II R 12/25",
+  "ecli": "ECLI:DE:BFH:2026:U.111126.IIR12.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=STRE202610239&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Das Hessische Grundsteuergesetz (HGrStG) vom 15.12.2021 (Gesetz- und Verordnungsblatt für das Land Hessen 2021, 906) ist formell verfassungsgemäß. Dem Land Hessen stand die Gesetzgebungskompetenz aus Art. 105 Abs. 2 Satz 1 i.V.m. Art. 72 Abs. 3 Satz 1 Nr. 7 des Grundgesetzes (GG) zu. Die Abweichungsbefugnis umfasst auch die Befugnis, lediglich einzelne Bereiche des bundesrechtlichen Grundsteuerrechts abweichend zu regeln und im Übrigen das Bundesrecht fortgelten zu lassen. 2. Eine als Objektsteuer auf den Grundbesitz ausgestaltete Abgabe ist auch dann eine Grundsteuer im Sinne des Art. 72 Abs. 3 Satz 1 Nr. 7 GG, wenn sie nach einem wertunabhängigen Flächen-Faktor-Modell bemessen wird. Die Wertabhängigkeit der Bemessungsgrundlage gehört nicht zu den Merkmalen, die den finanzverfassungsrechtlichen Typus der Grundsteuer prägen. 3. Belastungsgrund des Hessischen Grundsteuergesetzes ist der Äquivalenzgedanke im Sinne einer Gruppenäquivalenz, nämlich die durch den Grundbesitz vermittelte Möglichkeit, Nutzen aus der von der Gemeinde allgemein bereitgestellten und nicht durch Gebühren oder Beiträge abgegoltenen Infrastruktur zu ziehen. Die verfassungsrechtlichen Anforderungen an eine hinreichende Erkennbarkeit dieses Belastungsgrundes sind gewahrt. Eine Ausrichtung der Grundsteuer als Sollertragsteuer am wirtschaftlichen Wert des Grundbesitzes ist verfassungsrechtlich nicht geboten. 4. Die §§ 4 bis 7 HGrStG verstoßen nicht gegen den Grundsatz der Lastengleichheit aus Art. 3 Abs. 1 GG. Grundstücks- und Gebäudeflächen sind in Verbindung mit dem Lagefaktor prinzipiell geeignet, den Belastungsgrund in der Relation der wirtschaftlichen Einheiten zueinander realitätsgerecht abzubilden. Die Grundstücksfläche steht typisierend für die räumliche Ausdehnung des mit Infrastruktur zu versorgenden Grundbesitzes, die Gebäudefläche für die Intensität seiner Nutzung. 5. Der Äquivalenzgedanke gebietet nicht die Einbeziehung der aufstehenden Gebäude in die Bemessungsgrundlage, schließt sie aber auch nicht aus (Abgrenzung zum Urteil des Bundesfinanzhofs vom 22.04.2026 - II R 26/24, BStBl II 2026, 771). 6. Der Lagefaktor nach § 7 HGrStG macht das hessische Grundsteuermodell nicht zu einem wertabhängigen Modell. Das Verhältnis des Bodenrichtwerts zum durchschnittlichen Bodenrichtwert der Gemeinde geht, gedämpft durch den Exponenten 0,3, nicht als Wertgröße, sondern als typisierendes Indiz für die Lagequalität und die damit verbundene Möglichkeit zur Nutzung kommunaler Infrastruktur in die Bemessung ein. 7. Die durch die Äquivalenzzahlen des § 5 Abs. 1 bis 3 HGrStG bewirkte Gewichtung von Grundstücks- und Gebäudeflächen im Verhältnis 1 : 12,5 hält sich innerhalb des gesetzgeberischen Typisierungsspielraums. Einer empirisch ermittelten, rechnerisch exakten Herleitung dieser Relation bedarf es nicht; ihre Ableitung aus dem bisherigen Messbetragsvolumen ist unschädlich. 8. Es ist im hessischen Grundsteuermodell verfassungsrechtlich nicht geboten, dem Steuerpflichtigen den Nachweis eines vom Zonenbodenrichtwert abweichenden niedrigeren Werts seines Grundstücks zu ermöglichen. 9. Es stellt keinen Verstoß gegen den Grundsatz der Vorhersehbarkeit der Abgabenlast und das Gebot effektiven Rechtsschutzes dar, dass die endgültige Höhe der Grundsteuer im Zeitpunkt der Festsetzung des Grundsteuermessbetrags noch nicht feststeht. 10. Art. 47 Abs. 1 der Verfassung des Landes Hessen ist auf die Grundsteuer als Objektsteuer nicht anwendbar.",
+  "id": "ECLI:DE:BFH:2026:U.111126.IIR12.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Hessisches Grundsteuermodell: Flächen-Faktor-Modell ist verfassungsgemäß",
+  "sachverhalt": "Eine Eigentümerin eines mit einem Zweifamilienhaus bebauten Grundstücks in Hessen wehrte sich gegen den Grundsteuermessbescheid für das Jahr 2022, der einen Messbetrag von 210 € auswies. Die Berechnung beruhte auf einem wertunabhängigen Flächen-Faktor-Modell des Hessischen Grundsteuergesetzes: Grundstücksfläche und Wohnfläche wurden mit Äquivalenzzahlen multipliziert und anschließend mit einem Lagefaktor aus dem Verhältnis des Zonenbodenrichtwerts zum Gemeindedurchschnitt gewichtet. Die Klägerin beantragte die Aufhebung des Bescheids und machte insbesondere Verstöße gegen den Gleichheitssatz, das Äquivalenzprinzip und das Gebot effektiven Rechtsschutzes geltend. Der Einspruch des Finanzamts blieb ohne Erfolg, ebenso die Klage vor dem Hessischen Finanzgericht. Mit ihrer Revision verfolgte die Klägerin ihr Begehren vor dem Bundesfinanzhof weiter.",
+  "entscheidung": "Der BFH hat die Revision als unbegründet zurückgewiesen. Das Hessische Grundsteuergesetz ist formell verfassungsgemäß, weil dem Land die Abweichungskompetenz nach Art. 105 Abs. 2 i.V.m. Art. 72 Abs. 3 Satz 1 Nr. 7 GG zustand; es verstößt weder gegen den Gleichheitssatz noch gegen Art. 47 Abs. 1 HV, und eine Vorlage an das BVerfG oder den Hessischen Staatsgerichtshof kam nicht in Betracht. Die Flächen-Faktor-Bemessung mit Lagefaktor ist nach Auffassung des Senats eine zulässige Typisierung des Äquivalenzgedankens (Gruppenäquivalenz).",
+  "kurzfassung": "Der BFH hatte über die Verfassungsmäßigkeit des hessischen wertunabhängigen Flächen-Faktor-Modells der Grundsteuer zu entscheiden, gegen das eine Grundstückseigentümerin den Messbescheid angriff. Die Revision wurde zurückgewiesen; das Hessische Grundsteuergesetz ist nach Ansicht des Gerichts formell und materiell verfassungsgemäß.",
+  "kernaussagen": [
+   "Die Abweichungsbefugnis der Länder nach Art. 72 Abs. 3 Satz 1 Nr. 7 GG umfasst auch die Regelung einzelner Bereiche des Grundsteuerrechts, während das Bundesrecht im Übrigen fortgilt.",
+   "Eine wertunabhängig nach Flächen bemessene Objektsteuer auf den Grundbesitz ist eine Grundsteuer im Sinne des Art. 72 Abs. 3 Satz 1 Nr. 7 GG.",
+   "Grundstücks- und Gebäudeflächen in Verbindung mit dem Lagefaktor bilden den Belastungsgrund des Äquivalenzgedankens typisierend und verfassungsrechtlich zulässig ab."
+  ],
+  "normen": [
+   "Art. 3 Abs. 1 GG",
+   "Art. 72 Abs. 3 Satz 1 Nr. 7 GG",
+   "Art. 105 Abs. 2 Satz 1 GG",
+   "Art. 125b Abs. 3 GG",
+   "Art. 100 Abs. 1 GG",
+   "Art. 47 Abs. 1 Verf HE",
+   "§ 7 HGrStG",
+   "§ 5 HGrStG",
+   "§ 196 Abs. 1 BauGB",
+   "§ 118 Abs. 1 Satz 2 FGO"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Für Grundstückseigentümer und Berater in Hessen ist die Bestätigung des Flächen-Faktor-Modells relevant, da Einwände gegen Messbeträge im Klageverfahren grundsätzlich nicht zum Erfolg führen; gegen das bundesrechtliche wertabhängige Modell lässt sich aus dieser Entscheidung nichts unmittelbar ableiten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 2
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BVerfG 2. Senat 2. Kammer",
@@ -955,6 +1047,95 @@
    "baurecht": 2
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BGH 9. Zivilsenat",
+  "datum": "2026-11-05",
+  "aktenzeichen": "IX ZR 150/25",
+  "ecli": "ECLI:DE:BGH:2026:051126UIXZR150.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE300892026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Ist der Gläubiger nach dem Gesetz befugt, seine Forderungen außerhalb des Insolvenzverfahrens durch Verwaltungsakt geltend zu machen, kann der Gläubiger, wenn seiner zur Tabelle angemeldeten Forderung widersprochen wird, zur Feststellung der Forderung einen Insolvenzfeststellungsbescheid erlassen. 2. Auch im Fall der Ausgleichsabgabe für jeden unbesetzten Pflichtarbeitsplatz für schwerbehinderte Menschen ist es geboten, Säumniszuschläge für rückständige Beträge auf die Hälfte herabzusetzen und insoweit von deren Erhebung abzusehen, soweit diese ab dem Zeitpunkt entstanden sind, zu dem der Schuldner zahlungsunfähig oder überschuldet ist.",
+  "id": "ECLI:DE:BGH:2026:051126UIXZR150.25.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Säumniszuschläge auf Ausgleichsabgabe bei Arbeitgeberinsolvenz herabzusetzen",
+  "sachverhalt": "Über das Vermögen einer GmbH wurde im April 2024 auf Fremdantrag das Insolvenzverfahren eröffnet, der Beklagte wurde Insolvenzverwalter. Die Schuldnerin hatte in den Jahren 2021 und 2022 die vorgeschriebene Zahl schwerbehinderter Menschen nicht beschäftigt. Der klagende Integrationsamt-Träger meldete daraufhin Ausgleichsabgabe nebst Säumniszuschlägen von insgesamt rund 4.450 € zur Insolvenztabelle an. Der Insolvenzverwalter bestritt die Säumniszuschläge im Prüfungstermin zur Hälfte und verlangte, dass nur die Hälfte festgestellt wird. Der Kläger erhob Tabellenfeststellungsklage auf Feststellung in voller Höhe; das Amtsgericht gab der Klage statt, das Landgericht wies die Berufung zurück, sodass der Verwalter Revision einlegte.",
+  "entscheidung": "Der BGH hob das Berufungsurteil auf und verwies die Sache zurück. Zwar bestehe kein Anspruch auf Herabsetzung aller Säumniszuschläge allein wegen der Insolvenzeröffnung, jedoch sind Säumniszuschläge auf die Ausgleichsabgabe ab dem Zeitpunkt der Zahlungsunfähigkeit oder Überschuldung des Arbeitgebers zu halbieren, weil die Druckfunktion dann entfällt; das Integrationsamt hat hierbei Ermessen, das auf Null reduziert ist. Die Rechtsprechung von BFH und BSG zu Steuern und Sozialversicherungsbeiträgen sei auf § 160 Abs. 4 Satz 4 SGB IX übertragbar, weil das \"begründete Ausnahmefall\" den Billigkeitsfall einschließt. Feststellungen zum Zeitpunkt des Eintritts der Zahlungsunfähigkeit fehlen noch.",
+  "kurzfassung": "Ein Integrationsamt wollte im Insolvenzverfahren eines Arbeitgebers, der die Schwerbehindertenquote verfehlt hatte, Säumniszuschläge auf die Ausgleichsabgabe in voller Höhe zur Tabelle feststellen lassen. Der BGH hält eine hälftige Herabsetzung der Säumniszuschläge für Zeiträume nach Eintritt der Zahlungsunfähigkeit oder Überschuldung für geboten und verweist zur Klärung der Zeitpunkte zurück.",
+  "kernaussagen": [
+   "Säumniszuschläge auf die Ausgleichsabgabe nach § 160 Abs. 4 Satz 3 SGB IX sind ab dem Zeitpunkt der Zahlungsunfähigkeit oder Überschuldung des Arbeitgebers auf die Hälfte herabzusetzen, weil ihre Druckfunktion entfällt.",
+   "Die Rechtsprechung von BFH und BSG zum hälftigen Erlass von Säumniszuschlägen bei Zahlungsunfähigkeit ist auf § 160 Abs. 4 Satz 4 SGB IX übertragbar, der ein begründeter Ausnahmefall im Sinne des Absehens von der Erhebung ist.",
+   "Die Eröffnung des Insolvenzverfahrens allein führt nicht dazu, dass alle bis dahin entstandenen Säumniszuschläge unabhängig vom Eintritt der Zahlungsunfähigkeit herabzusetzen sind."
+  ],
+  "normen": [
+   "§ 160 Abs. 4 Satz 3 SGB IX",
+   "§ 160 Abs. 4 Satz 4 SGB IX",
+   "§ 24 Abs. 1 SGB IV",
+   "§ 38 InsO",
+   "§ 87 InsO",
+   "§ 174 InsO",
+   "§ 185 Satz 1 InsO",
+   "§ 17a Abs. 5 GVG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Integrationsämter und Insolvenzverwalter sollten bei der Forderungsanmeldung und -prüfung von Ausgleichsabgaben prüfen, ab welchem Zeitpunkt der Arbeitgeber zahlungsunfähig oder überschuldet war, da Säumniszuschläge ab diesem Zeitpunkt zur Hälfte entfallen können.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BGH 8. Zivilsenat",
+  "datum": "2026-11-04",
+  "aktenzeichen": "VIII ZR 80/26",
+  "ecli": "ECLI:DE:BGH:2026:041126UVIIIZR80.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301122026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Zu den Anforderungen an eine formell ordnungsgemäße Abrechnung von Heizölkosten nach dem Leistungsprinzip bei einem vermieteten Einfamilienhaus.",
+  "id": "ECLI:DE:BGH:2026:041126UVIIIZR80.26.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Formelle Wirksamkeit der Heizölkostenabrechnung beim vermieteten Einfamilienhaus",
+  "sachverhalt": "Die Kläger sind Vermieter eines Einfamilienhauses mit Ölheizung, die Beklagten sind Mieter und tragen nach dem Mietvertrag sämtliche Betriebskosten bei monatlichen Vorauszahlungen von 300 €. Die Kläger ließen den Heizöltank auf eigene Veranlassung befüllen, rechneten die Rechnungen selbst und rechneten im Dezember 2023 die Betriebskosten für 2022 ab. Dabei wiesen sie für Heiz- und Warmwasserkosten ohne weitere Erläuterung einen Betrag von 3.191,51 € aus und verlangten einen Nachzahlungsbetrag von 2.823,44 €. Die Beklagten lehnten die Zahlung ab, unter anderem wegen fehlender Heizkostenangaben und verstrichener Abrechnungsfrist. Das Amtsgericht wies die Zahlungsklage ab, das Landgericht gab der Berufung der Kläger überwiegend statt.",
+  "entscheidung": "Der BGH hob das Berufungsurteil auf, soweit es zum Nachteil der Beklagten erkannt hatte, und wies die Berufung der Kläger insgesamt zurück. Die Abrechnung der Heiz- und Warmwasserkosten nach dem Leistungsprinzip war formell unwirksam, weil neben dem Geldbetrag mindestens der Gesamtverbrauch in Litern und die dafür angesetzten Kosten hätten angegeben werden müssen; die Kläger sind daher nach § 556 Abs. 3 Satz 3 BGB mit dieser Nachforderung ausgeschlossen. Ein Rechtsmissbrauch der Beklagten nach § 242 BGB lag nicht vor, weil sie die inhaltliche Richtigkeit gerügt hatten und die formelle Ordnungsgemäßheit nicht entbehrlich wird.",
+  "kurzfassung": "Vermieter eines Einfamilienhauses verlangten Heizkosten nachträglich nach, ohne Verbrauchsangaben zu machen. Der BGH entschied, dass die Abrechnung formell unwirksam ist und die Nachforderung daher ausgeschlossen bleibt.",
+  "kernaussagen": [
+   "Rechnet der Vermieter eines Einfamilienhauses Heizkosten nach dem Leistungsprinzip ab, muss er mindestens den Gesamtverbrauch in Litern im Abrechnungszeitraum und die dafür angesetzten Kosten angeben.",
+   "Die bloße Angabe eines Geldbetrags genügt für eine formell ordnungsgemäße Heizkostenabrechnung nicht, wenn der Mieter daraus keine auch nur überschlägige Überprüfung vornehmen kann.",
+   "Die Anwesenheit des Mieters bei Tankvorgängen ersetzt nicht die formell ordnungsgemäße Abrechnung."
+  ],
+  "normen": [
+   "§ 556 Abs. 3 BGB",
+   "§ 556 Abs. 1 BGB",
+   "§ 259 BGB",
+   "§ 242 BGB",
+   "§ 6 HeizkostenV"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Vermieter von Einfamilienhäusern mit Heizöl sollten bei Heizkostenabrechnungen nach dem Leistungsprinzip stets Verbrauch in Litern und Kosten angeben, da eine bloße Geldbetragsangabe die Ausschlussfrist des § 556 Abs. 3 BGB nicht wahrt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "id": "EuGH-GA-C-250-25",
@@ -1406,6 +1587,47 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BVerwG 1. Wehrdienstsenat",
+  "datum": "2026-10-29",
+  "aktenzeichen": "1 WB 81.25",
+  "ecli": "ECLI:DE:BVerwG:2026:291026B1WB81.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600685&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:291026B1WB81.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Horizontaler Laufbahnwechsel von Offizieren: keine Bestenauslese, Auswahlvorgaben zulässig",
+  "sachverhalt": "Ein Berufssoldat und Offizier des militärfachlichen Dienstes begehrte den Wechsel in die Laufbahn der Offiziere des Truppendienstes für das Auswahljahr 2025. Das Bundesamt für das Personalmanagement der Bundeswehr lehnte den Antrag ab, weil er die Erlassvorgabe nicht erfüllte, wonach eine planmäßige Beurteilung in einer A-11-Vergleichsgruppe im Dienstgrad Hauptmann vorliegen muss; seine letzte planmäßige Beurteilung betraf nur Zeiten als Oberleutnant. Die Beschwerde wies das Bundesministerium der Verteidigung zurück, nachdem es die Verfristung wegen einer fehlerhaften Rechtsbehelfsbelehrung als gehemmt ansah. Mit der weiteren Beschwerde, die als Antrag auf gerichtliche Entscheidung gewertet wurde, machte der Antragsteller geltend, es handle sich um einen vertikalen Laufbahnwechsel, der Art. 33 Abs. 2 GG unterliege und einer parlamentsgesetzlichen Grundlage bedürfe. Zudem hätte für ihn nach der Beförderung zum Hauptmann eine Sonderbeurteilung erstellt werden müssen. Er beantragte die Aufhebung der Bescheide und Neubescheidung.",
+  "entscheidung": "Der Antrag wurde zurückgewiesen. Der Wechsel ist ein horizontaler Laufbahnwechsel innerhalb derselben Laufbahngruppe, sodass Art. 33 Abs. 2 GG nicht gilt und keine parlamentsgesetzliche Regelung erforderlich ist; die Zulassung liegt im Ermessen, das über Verwaltungsvorschriften (AR A-1340/30) gebunden wird. Die Vorgabe einer planmäßigen Beurteilung im Dienstgrad Hauptmann bei A 11 ist sachlich gerechtfertigt, da sie dem Leistungsgrundsatz dient. Ein Anspruch auf Sonderbeurteilung bestand nicht, da der Antrag erst nach der Entscheidung gestellt wurde und die Regelbeurteilung hinreichend aktuell war.",
+  "kurzfassung": "Ein Offizier des militärfachlichen Dienstes wollte in den Truppendienst wechseln, scheiterte aber an einer Erlassvorgabe zur planmäßigen Beurteilung im Dienstgrad Hauptmann. Das Bundesverwaltungsgericht hält den Wechsel für einen horizontalen Laufbahnwechsel, der ohne Art. 33 Abs. 2 GG und ohne Parlamentsgesetz über Verwaltungsvorschriften geregelt werden darf, und weist den Antrag zurück.</kurzfassung>\n<parameter name=\"kernaussagen\">[\"Der horizontale Laufbahnwechsel zwischen Offizierslaufbahnen derselben Laufbahngruppe unterliegt nicht dem Grundsatz der Bestenauslese nach Art. 33 Abs. 2 GG.\", \"Die Zulassung zu einem solchen Laufbahnwechsel liegt im Ermessen des Dienstherrn, das durch Verwaltungsvorschriften gebunden werden kann, ohne dass eine parlamentsgesetzliche Grundlage erforderlich ist.\", \"Eine Auswahlvorgabe, die eine planmäßige Beurteilung im Statusamt A 11 verlangt, ist sachlich gerechtfertigt und verletzt nicht den Gleichheitsgrundsatz.\"]",
+  "kernaussagen": [],
+  "normen": [
+   "Art. 33 Abs. 2 GG",
+   "Art. 3 Abs. 1 GG",
+   "§ 23a Abs. 2 Satz 1 WBO i. V. m. § 114 VwGO",
+   "§ 27 Abs. 5 SG",
+   "§ 9 Abs. 2 SLV",
+   "AR A-1340/30 Nr. 204",
+   "GAIP Kennnummer 54-01-00"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Dienstherren und Berater im Soldatenrecht gilt: Horizontale Laufbahnwechsel können über Verwaltungsvorschriften mit Auswahlvorgaben gesteuert werden, ohne dass Bestenauslese oder Parlamentsvorbehalt greifen; für Arbeitsrechtler ist die Entscheidung allenfalls als Vergleichsfall zu Gleichbehandlung und Auswahlverfahren relevant.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "BGH 8. Zivilsenat",
   "datum": "2026-10-28",
   "aktenzeichen": "VIII ZR 177/24",
@@ -1632,6 +1854,52 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BAG 6. Senat",
+  "datum": "2026-10-22",
+  "aktenzeichen": "6 AZR 71/26",
+  "ecli": "ECLI:DE:BAG:2026:221026.U.6AZR71.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072771&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Der Anspruch auf die volle Wohnzulage nach Satz 1 Halbs. 1 der Protokollerklärung Nr. 1 zu Teil B Abschnitt XXIV der Anlage 1 zum TVöD - Entgeltordnung (VKA) setzt voraus, dass ein überwiegender Teil der in der besonderen Wohnform untergebrachten bzw. betreuten Menschen einen durchgängigen Unterstützungs- oder Betreuungsbedarf aufweist. Es muss sich um einen Bedarf handeln, der rund um die Uhr an sieben Tagen der Woche besteht.",
+  "id": "ECLI:DE:BAG:2026:221026.U.6AZR71.26.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Wohnzulage für Heilerziehungspflegerin: durchgängiger Betreuungsbedarf rund um die Uhr",
+  "sachverhalt": "Eine Heilerziehungspflegerin, die seit 1993 bei einem diakonischen Arbeitgeber in einer Wohngruppe für psychisch erkrankte Menschen arbeitet, streitet mit ihrer Arbeitgeberin über die Höhe einer Wohnzulage nach der Protokollerklärung Nr. 1 zum TVöD-Entgeltordnung (VKA). Seit August 2023 zahlte die Arbeitgeberin nur noch den hälftigen Betrag und behielt zusätzlich eine angeblich überzahlte Differenz von 318,49 Euro netto vom Augustlohn ein. Die Klägerin verlangte die volle Zulage und die Rückzahlung des Einbehalts; sie argumentierte, die Klienten benötigten rund um die Uhr Betreuung, während die Arbeitgeberin geltend machte, nachts bestehe nur eine telefonische Rufbereitschaft und die Klienten organisierten ihren Tag weitgehend selbst. Das Arbeitsgericht gab der Klage statt, das Landesarbeitsgericht wies sie auf die Berufung der Arbeitgeberin hin ab. Die Klägerin verfolgte ihr Klageziel mit der Revision weiter.",
+  "entscheidung": "Das BAG hat die Revision der Klägerin zurückgewiesen. Der Anspruch auf die volle Wohnzulage setzt voraus, dass ein überwiegender Teil der Betreuten einen durchgängigen, also rund um die Uhr an sieben Tagen der Woche bestehenden Unterstützungs- oder Betreuungsbedarf hat. Das Landesarbeitsgericht hatte zwar die Protokollerklärung fehlerhaft ausgelegt, das Ergebnis erweist sich aber als richtig (§ 561 ZPO), weil während der nächtlichen Rufbereitschaft kein ununterbrochener Bedarf besteht; die Aufrechnung mit der Überzahlung war zudem wirksam und verletzte die Pfändungsfreigrenzen nicht.",
+  "kurzfassung": "Eine Heilerziehungspflegerin in einer Wohngruppe für psychisch erkrankte Menschen verlangte die volle Wohnzulage nach dem TVöD sowie die Rückzahlung eines Lohneinbehalts. Das BAG wies die Revision zurück: Der Anspruch setzt einen durchgängigen, rund um die Uhr bestehenden Betreuungsbedarf voraus, den die nächtliche telefonische Rufbereitschaft nicht begründet.",
+  "kernaussagen": [
+   "Der Anspruch auf die volle Wohnzulage nach der Protokollerklärung Nr. 1 zu Teil B Abschnitt XXIV der Entgeltordnung (VKA) setzt voraus, dass ein überwiegender Teil der Betreuten einen durchgängigen Unterstützungs- oder Betreuungsbedarf hat.",
+   "Der durchgängige Bedarf muss rund um die Uhr an sieben Tagen der Woche bestehen und meint einen zeitlichen Umfang des Bedarfs, nicht die Bandbreite der Betreuungsleistungen.",
+   "Eine telefonische Rufbereitschaft, bei der sich der Beschäftigte nicht in der Wohnform aufhält, unterbricht den durchgängigen Bedarf und genügt dafür nicht."
+  ],
+  "normen": [
+   "Protokollerklärung Nr. 1 zu Teil B Abschnitt XXIV der Anlage 1 zum TVöD - Entgeltordnung (VKA)",
+   "§ 3 Abs. 1 AVR Württemberg",
+   "§ 12 Abs. 1 AVR Württemberg",
+   "§ 561 ZPO",
+   "§ 812 Abs. 1 Satz 1 BGB",
+   "§§ 387, 388 BGB",
+   "§ 394 BGB",
+   "§§ 850, 850c ZPO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Arbeitgeber in Einrichtungen mit Wohnzulagen nach dem TVöD sollten prüfen, ob ihre Betreuungsstruktur den Zeitumfang eines durchgängigen Bedarfs erfüllt, und Rufbereitschaften bei der Eingruppierung und Zulagenzahlung berücksichtigen; Beschäftigte können sich nur bei nachweislich rund um die Uhr bestehendem Bedarf auf die volle Zulage berufen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 3,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "BGH 1. Zivilsenat",
   "datum": "2026-10-21",
   "aktenzeichen": "I ZR 227/25",
@@ -1718,6 +1986,87 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BFH 8. Senat",
+  "datum": "2026-10-20",
+  "aktenzeichen": "VIII R 23/25",
+  "ecli": "ECLI:DE:BFH:2026:B.201026.VIIIR23.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=STRE202610236&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Zuführungen noch nicht fälliger Lohnbestandteile zum Zeitwertkonto des Geschäftsführers einer GmbH führen weder zu einem Zufluss von Arbeitslohn noch zu einem Zufluss eines Vorteils im Rahmen einer (mittelbaren) verdeckten Gewinnausschüttung. 2. Dies gilt auch für Gutschriften auf dem Zeitwertkonto eines beherrschenden Gesellschafter-Geschäftsführers einer GmbH, wenn dieser ausschließlich noch nicht fällige Lohnbestandteile als Zuführungsbeträge bestimmen konnte und bestimmt hat.",
+  "id": "ECLI:DE:BFH:2026:B.201026.VIIIR23.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Zeitwertkonto des GmbH-Geschäftsführers: kein Lohnzufluss bei noch nicht fälligen Bezügen",
+  "sachverhalt": "Ein Ehepaar war in den Streitjahren 2011 bis 2013 Geschäftsführer einer GmbH, die Klägerin zugleich mit 51 % am Stammkapital beteiligt. Auf Grundlage von Ergänzungsvereinbarungen konnten die Geschäftsführer bis zu 100 % ihres Grundgehalts, Urlaubs- und Weihnachtsgelds sowie Tantiemen zugunsten eines Zeitwertkontos verzichten, wobei der Verzicht spätestens zehn Arbeitstage vor Fälligkeit erklärt werden musste. Die GmbH schrieb die Beträge den Zeitwertkonten gut und garantierte den Rückfluss; Absicherung erfolgte über Depots, an denen die Geschäftsführer Pfandrechte hatten. Das Finanzamt wollte die Zuführungen zunächst als Arbeitslohn erfassen, später rügte es, es handele sich um verdeckte Gewinnausschüttungen oder bereits mit Gutschrift zugeflossene Vergütung. Das Finanzgericht gab den Klagen statt: Den Klägern sei durch die Zuführungen kein Arbeitslohn und auch keine Kapitalerte zugeflossen.",
+  "entscheidung": "Der BFH hat die Revision des Finanzamts zurückgewiesen. Zuführungen noch nicht fälliger Lohnbestandteile zum Zeitwertkonto begründen weder einen Zufluss von Arbeitslohn noch einen Vorteilszufluss im Rahmen einer (mittelbaren) vGA, weil weder eine Schuldumwandlung, eine wirksame Gutschrift mit freier Verfügungsmacht noch eine Lohnverwendungsabrede vorlag. Auch beim beherrschenden Gesellschafter-Geschäftsführer genügt die bloße Gutschrift nicht, da eine Vergütung, die vor Fälligkeit prolongiert wird, keine wirtschaftliche Verfügungsmacht begründet; ob die Qualifikation als Arbeitslohn oder vGA zutrifft, hat der Senat offengelassen.</entscheidung>\n<parameter name=\"kurzfassung\">Der BFH entschied über die steuerliche Behandlung von Zuführungen zu Zeitwertkonten zweier GmbH-Geschäftsführer, darunter einer beherrschenden Gesellschafterin. Die Revision des Finanzamts wurde zurückgewiesen: Die Zuführungen noch nicht fälliger Gehaltsbestandteile führten in den Streitjahren weder zu Arbeitslohn noch zu verdeckten Gewinnausschüttungen.</kurzfassung>\n<parameter name=\"kernaussagen\">[\"Zuführungen noch nicht fälliger Lohnbestandteile zum Zeitwertkonto eines GmbH-Geschäftsführers führen nicht zum Zufluss von Arbeitslohn nach § 11 Abs. 1 EStG.\", \"Dies gilt auch für Gutschriften auf dem Zeitwertkonto eines beherrschenden Gesellschafter-Geschäftsführers, wenn dieser ausschließlich noch nicht fällige Bestandteile als Zuführungsbeträge bestimmen konnte und bestimmt hat.\", \"Eine wirtschaftliche Verfügungsmacht des beherrschenden Gesellschafter-Geschäftsführers an einer noch nicht fälligen Vergütung wird nicht unterstellt, auch nicht bei Prolongation der Fälligkeit.\"]",
+  "kurzfassung": "Ein Ehepaar war in den Streitjahren 2011 bis 2013 Geschäftsführer einer GmbH, die Klägerin zugleich mit 51 % am Stammkapital beteiligt",
+  "kernaussagen": [],
+  "normen": [
+   "§ 11 Abs. 1 S. 1 EStG",
+   "§ 19 Abs. 1 EStG",
+   "§ 20 Abs. 1 Nr. 1 S. 2 EStG",
+   "§ 8 Abs. 3 S. 2 KStG",
+   "§ 118 Abs. 2 FGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Unternehmen und Berater sollten Zeitwertkonten für Geschäftsführer so gestalten, dass nur noch nicht fällige Bezüge umgeschichtet werden, und dabei Zugriffsrechte, Fälligkeitsregelungen und Gesellschafterbeschlüsse sorgfältig dokumentieren, da der Zuflusszeitpunkt davon abhängt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BVerwG 1. Wehrdienstsenat",
+  "datum": "2026-10-20",
+  "aktenzeichen": "1 W-VR 16.26",
+  "ecli": "ECLI:DE:BVerwG:2026:201026B1WVR16.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600687&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Beim Vergleich von Gesamturteilen planmäßiger Beurteilungen darf ein Unterschied im Statusamt, in dem beurteilt wurde, auch dann nicht außer Betracht bleiben, wenn die zu vergleichenden Soldaten über Spitzenbeurteilungen verfügen. 2. Unterschiedliche Binnendifferenzierung nach Maßgabe des seit 31. Juli 2021 geltenden Beurteilungssystems der Bundeswehr sind zulässig und schließen eine Bewertung als (im Wesentlichen) gleich auch dann aus, wenn sie innerhalb derselben Notenstufe liegen.",
+  "id": "ECLI:DE:BVerwG:2026:201026B1WVR16.26.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Bundeswehr: Statusunterschied bei Gesamturteil \"A+\" im Konkurrentenstreit",
+  "sachverhalt": "Ein Oberst der Bundeswehr wandte sich im Eilverfahren gegen die Besetzung eines nach B 3 dotierten Unterabteilungsleiter-Dienstpostens im Bundesministerium der Verteidigung mit einem Oberstleutnant. Beide Kandidaten hatten in der aktuellen Regelbeurteilung das Gesamturteil \"A+\" erhalten, der Antragsteller jedoch in einem nach A 16 dotierten Statusamt, der Beigeladene nach A 15. Das Ministerium wertete beide als leistungsgleich und stützte sich bei der Auswahl auf die höhere Entwicklungsprognose des Beigeladenen. Der Antragsteller begehrte, die Versetzung des Beigeladenen vorläufig rückgängig zu machen, und das Ministerium beantragte Zurückweisung. Das Gericht legte den Antrag dahin aus, dass jede Betrauung des Beigeladenen mit dem Dienstposten untersagt werden solle.",
+  "entscheidung": "Das BVerwG hat das Bundesministerium der Verteidigung im Wege der einstweiligen Anordnung verpflichtet, die Versetzung des Beigeladenen vorläufig rückgängig zu machen, und ihm untersagt, den Beigeladenen vorläufig oder kommissarisch mit den Aufgaben des Dienstpostens zu betrauen. Tragend ist, dass die Auswahlentscheidung voraussichtlich rechtswidrig ist, weil sie trotz unterschiedlicher Statusämter von Leistungsgleichheit ausgeht; ein Statusunterschied bleibt auch bei gleichem Spitzengesamturteil beachtlich, und unterschiedliche Binnendifferenzierungen innerhalb einer Notenstufe schließen eine Bewertung als \"im Wesentlichen gleich\" aus. Der Anordnungsgrund ergibt sich aus dem drohenden beurteilungsrelevanten Erfahrungsvorsprung nach mehr als sechs Monaten Dienstantritt.",
+  "kurzfassung": "Ein Oberst der Bundeswehr wehrte sich im Eilverfahren gegen die Besetzung eines B-3-Dienstpostens mit einem Oberstleutnant, obwohl beide dieselbe Spitzenbeurteilung \"A+\" hatten. Das BVerwG gab dem Antrag statt: Der Statusunterschied hätte bei der Leistungsbewertung berücksichtigt werden müssen, sodass die Auswahl voraussichtlich rechtswidrig ist.</kurzfassung>\n<parameter name=\"bedeutung\">mittel",
+  "kernaussagen": [
+   "Beim Vergleich von Gesamturteilen planmäßiger Beurteilungen darf ein Unterschied im Statusamt auch dann nicht außer Betracht bleiben, wenn beide Soldaten über Spitzenbeurteilungen verfügen.",
+   "Unterschiedliche Binnendifferenzierungen nach dem seit 31. Juli 2021 geltenden Beurteilungssystem der Bundeswehr sind zulässig und schließen eine Bewertung als im Wesentlichen gleich aus, auch innerhalb derselben Notenstufe."
+  ],
+  "normen": [
+   "Art. 33 Abs. 2 GG",
+   "§ 3 Abs. 1 SG",
+   "§ 27a Abs. 2 SG",
+   "§ 123 VwGO",
+   "§ 23a WBO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Dienstherren und Personalbearbeiter müssen bei Konkurrentenauswahlen Statusunterschiede und Binnendifferenzierungen der Beurteilungen dokumentiert und nachvollziehbar berücksichtigen, da sonst Auswahlentscheidungen im Eilrechtsschutz scheitern können.</praxis>\n</invoke>\n",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BSG 7. Senat",
@@ -2204,6 +2553,52 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BSG 11. Senat",
+  "datum": "2026-10-07",
+  "aktenzeichen": "B 11 AL 10/24 R",
+  "ecli": "ECLI:DE:BSG:2026:071026UB11AL1024R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE138980213&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:071026UB11AL1024R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Altersteilzeit, Störfall und Höhe des Arbeitslosengeldes bei Schwerbehinderung",
+  "sachverhalt": "Der schwerbehinderte Kläger schloss 2012 mit seiner Arbeitgeberin eine Altersteilzeitvereinbarung im Blockmodell, die bis Februar 2018 lief. Er wurde aus gesundheitlichen Gründen bereits ab Juli 2012 vollständig freigestellt, bei Fortzahlung der vereinbarten Bezüge. Nach dem vereinbarungsgemäßen Ende des Arbeitsverhältnisses zum 28. Februar 2018 meldete er sich arbeitslos und erhielt Arbeitslosengeld auf Basis des tatsächlich erzielten, reduzierten Entgelts. Er begehrte für März bis Dezember 2018 höheres Arbeitslosengeld, berechnet nach dem fiktiven Entgelt einer Vollzeittätigkeit, und berief sich auf die Sonderregel des § 10 AltTZG. Sozialgericht und Landessozialgericht wiesen die Klage ab; das LSG sah insbesondere keinen Verstoß gegen Art. 3 Abs. 3 Satz 2 GG, weil der Kläger ab März 2018 eine Altersrente für schwerbehinderte Menschen hätte beanspruchen können.",
+  "entscheidung": "Das BSG wies die Revision des Klägers zurück. Das Bemessungsentgelt ist auf Grundlage des tatsächlich im Bemessungszeitraum erzielten beitragspflichtigen Entgelts zu berechnen; die Sonderregel des § 150 Abs. 2 Satz 1 Nr. 5 SGB III greift nicht. Die Erhöhung nach § 10 Abs. 1 Satz 1 AltTZG scheidet aus, weil kein Störfall vorliegt: Das Arbeitsverhältnis endete planmäßig, und der Kläger konnte zu diesem Zeitpunkt bereits eine Altersrente beanspruchen. Die Vorschrift dient nur der sozialen Absicherung in Störfällen, weshalb auch kein Verstoß gegen Art. 3 Abs. 1 oder Abs. 3 Satz 2 GG vorliegt.",
+  "kurzfassung": "Ein schwerbehinderter Arbeitnehmer verlangte nach planmäßig beendeter Altersteilzeit höheres Arbeitslosengeld auf Basis eines fiktiven Vollzeitentgelts. Das BSG wies die Revision zurück: Ein Störfall liegt nicht vor, weshalb die Erhöhung nach § 10 AltTZG nicht greift.",
+  "kernaussagen": [
+   "Die Erhöhung des Bemessungsentgelts nach § 10 Abs. 1 Satz 1 AltTZG setzt einen Störfall im Altersteilzeitverlauf voraus und gilt nur bis zum Tag, an dem eine Altersrente beansprucht werden kann.",
+   "Wird die Altersteilzeitvereinbarung planmäßig vollständig erfüllt, endet das Arbeitsverhältnis erst zu einem Zeitpunkt, zu dem bereits Anspruch auf Altersrente besteht; eine Kombination mit höherem Arbeitslosengeld ist dann nicht intendiert.",
+   "Die Begrenzung der Sonderregel auf Störfälle verstößt nicht gegen Art. 3 Abs. 1 oder Art. 3 Abs. 3 Satz 2 GG, auch wenn sie schwerbehinderten Arbeitnehmern mittelbar die frühere Rente ermöglicht."
+  ],
+  "normen": [
+   "§ 149 SGB III",
+   "§ 150 Abs. 1 SGB III",
+   "§ 150 Abs. 2 Satz 1 Nr. 5 SGB III",
+   "§ 151 Abs. 1 Satz 1 SGB III",
+   "§ 10 Abs. 1 Satz 1 und 2 AltTZG",
+   "§ 2 Abs. 1 Nr. 2 AltTZG",
+   "Art. 3 Abs. 1 GG",
+   "Art. 3 Abs. 3 Satz 2 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Berater mit Altersteilzeitfällen gilt: Die Höhungsregel des § 10 AltTZG greift nur bei Störfällen; bei planmäßiger Beendigung mit anschließender Altersrente (auch für schwerbehinderte Menschen) ist höheres Arbeitslosengeld nicht zu erwarten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "id": "OLGF-11U2-26",
   "gericht": "OLG Frankfurt am Main",
   "datum": "2026-10-01",
@@ -2365,6 +2760,98 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BAG 5. Senat",
+  "datum": "2026-09-30",
+  "aktenzeichen": "5 AZR 3/26",
+  "ecli": "ECLI:DE:BAG:2026:300926.U.5AZR3.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072760&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BAG:2026:300926.U.5AZR3.26.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Urlaubszeiten zählen bei Mehrarbeitsschwelle im Wachschutz mit",
+  "sachverhalt": "Ein schwerbehinderter Wachschutzbeschäftigter eines Sicherheitsunternehmens, der in einem Kernkraftwerk eingesetzt war, stritt mit seinem Arbeitgeber über Mehrarbeitszuschläge für die Monate Mai bis Juli 2024. Der anwendbare Mantelergänzungstarifvertrag sieht Zuschläge erst ab der 174. Stunde vor, wobei nur „geleistete“ Arbeit zählt. Im Mai hatte der Kläger 179 Stunden gearbeitet und einen Urlaubstag genommen; der Arbeitgeber zahlte nur für sechs Mehrarbeitsstunden. Der Kläger verlangte, Urlaubszeiten bei der Schwellenberechnung mitzuzählen, und klagte zusätzlich auf Zahlung für Juni und Juli sowie auf Feststellung. Das Arbeitsgericht gab der Klage teilweise statt, das Landesarbeitsgericht wies die Berufung des Arbeitgebers zurück.",
+  "entscheidung": "Das BAG hat die Revision des Arbeitgebers teilweise erfolgreich betrieben und die Berufung teilweise neu gefasst. Der Kläger erhält für Mai 2024 weitere 36,14 Euro brutto nebst Zinsen, da der tarifliche Mehrarbeitszuschlag unionsrechtskonform (Art. 31 Abs. 2 GRC, Art. 7 RL 2003/88/EG, § 1 BUrlG) so auszulegen ist, dass Urlaubszeiten beim Erreichen der 173-Stunden-Schwelle mitzählen, auch soweit sie über den gesetzlichen Mindesturlaub hinausgehen. Für Juni und Juli bestand kein Anspruch, da auch unter Einbeziehung des Urlaubs die Schwelle nicht erreicht wurde; Krankheitszeiten bleiben unberücksichtigt. Dem Feststellungsantrag wurde stattgegeben.",
+  "kurzfassung": "Ein Wachschutzbeschäftigter verlangte Mehrarbeitszuschläge, weil sein Arbeitgeber Urlaubstage beim Erreichen der tariflichen Monatsschwelle nicht berücksichtigt hatte. Das BAG entschied, dass Urlaubszeiten bei der 173-Stunden-Schwelle mitzuzählen sind, und sprach dem Kläger für Mai 2024 einen weiteren Betrag zu.",
+  "kernaussagen": [
+   "Tarifliche Mehrarbeitsschwellen, die nur tatsächlich geleistete Stunden berücksichtigen, sind gesetzeskonform dahin auszulegen, dass Zeiten bezahlten Erholungsurlaubs mitzuzählen sind.",
+   "Die Berechnung des Urlaubsentgelts nach dem Referenzprinzip des § 11 BUrlG (§ 6 Ziff. 3 METV) kompensiert den Nachteil durch Nichtberücksichtigung der Urlaubszeit nicht, wenn im Urlaubsmonat nennenswert Mehrarbeit angefallen wäre.",
+   "Die unionsrechtlich gebotene Einbeziehung von Urlaub erstreckt sich auch auf tariflichen Mehrurlaub, weil der Tarifvertrag nicht zwischen gesetzlichem und tariflichem Urlaub unterscheidet."
+  ],
+  "normen": [
+   "§ 2 Ziff. 5 iVm. Ziff. 1 Satz 4 METV",
+   "§ 1 BUrlG",
+   "§ 11 Abs. 1 Satz 1 BUrlG",
+   "§ 6 Ziff. 3 METV",
+   "Art. 7 Abs. 1 RL 2003/88/EG",
+   "Art. 31 Abs. 2 GRC",
+   "§ 208 Abs. 1 Satz 1 SGB IX",
+   "§ 256 Abs. 2 ZPO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Arbeitgeber in Branchen mit tariflichen Mehrarbeitsschwellen sollten prüfen, ob Urlaubszeiten bei der Schwellenberechnung zu berücksichtigen sind, und ihre Abrechnungspraxis entsprechend anpassen; Tarifparteien können eine abweichende Regelung nur durch eindeutigen Willen zum Ausdruck bringen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 3,
+   "mietrecht": 0,
+   "sozialrecht": 1,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BGH 5. Zivilsenat",
+  "datum": "2026-09-25",
+  "aktenzeichen": "V ZR 214/25",
+  "ecli": "ECLI:DE:BGH:2026:250926UVZR214.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE300932026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1a. Die Verpflichtung eines Wohnungseigentümers zur Mitwirkung an einer Realteilung des Grundstücks kann nicht mit Wirkung gegenüber Sonderrechtsnachfolgern als Bestandteil der Gemeinschaftsordnung vereinbart werden, weil sie die sachenrechtlichen Grundlagen der Gemeinschaft der Wohnungseigentümer betrifft (Fortführung von Senat, Urteil vom 4. April 2003 - V ZR 322/02). 1b. Eine in der Gemeinschaftsordnung vorgesehene Verpflichtung eines Wohnungseigentümers zur Mitwirkung an einer Realteilung des Grundstücks verstößt zudem gegen die zwingende Vorschrift des § 11 Abs. 1 Satz 1 WEG und bindet auch aus diesem Grund Sonderrechtsnachfolger nicht. 2. Es ist ohne weiteres zulässig und insbesondere mit § 11 Abs. 1 Satz 1 WEG vereinbar, den Erwerber von Wohnungseigentum in dem Kaufvertrag zur späteren Mitwirkung an der Realteilung zu verpflichten und ihm im Wege eines Vertrages zugunsten Dritter entsprechende Pflichten gegenüber den übrigen Wohnungseigentümern aufzuerlegen.",
+  "id": "ECLI:DE:BGH:2026:250926UVZR214.25.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Realteilungspflicht in der Gemeinschaftsordnung gegenüber Sonderrechtsnachfolgern unwirksam",
+  "sachverhalt": "Zwei Sondereigentümer eines in Wohnungseigentum aufgeteilten Grundstücks mit zwei freistehenden Einfamilienhäusern streiten über die Realteilung des Grundstücks. Die Teilungserklärung sieht vor, dass sich die Wohnungseigentümer auf erstes Anfordern zur Mitwirkung bei einer Realteilung verpflichten und die Kosten anteilig tragen. Der Kläger verlangte von der Beklagten die Zustimmung zur Eintragung einer für die Teilung notwendigen Baulast (Wege- und Leitungsrecht) sowie hälftigen Ersatz der bisher angefallenen Teilungskosten nebst Zinsen. Das Amtsgericht wies die Klage ab, das Landgericht gab ihr auf die Berufung des Klägers statt. Mit der Revision erstrebte die Beklagte die Wiederherstellung des amtsgerichtlichen Urteils.",
+  "entscheidung": "Der BGH hat das Berufungsurteil aufgehoben und die Berufung des Klägers zurückgewiesen. Die Verpflichtung zur Mitwirkung an einer Realteilung betrifft die sachenrechtlichen Grundlagen der Gemeinschaft und kann daher nicht als Bestandteil der Gemeinschaftsordnung mit Wirkung gegenüber Sonderrechtsnachfolgern vereinbart werden; zudem verstößt sie gegen das zwingende Verbot des § 11 Abs. 1 Satz 1 WEG, die Aufhebung der Gemeinschaft zu verlangen. Ein Anspruch aus § 242 BGB scheidet aus, und eine Umdeutung nach § 140 BGB kommt mangels Vertragsschlusses zwischen den Parteien nicht in Betracht.",
+  "kurzfassung": "Der Kläger wollte mit Verweis auf eine Klausel der Teilungserklärung erreichen, dass die Beklagte an der Realteilung des Grundstücks mitwirkt und Kosten trägt. Der BGH hat entschieden, dass eine solche Mitwirkungspflicht in der Gemeinschaftsordnung gegenüber Sonderrechtsnachfolgern unwirksam ist, sodass die Klage erfolglos bleibt.",
+  "kernaussagen": [
+   "Die Verpflichtung zur Mitwirkung an einer Realteilung betrifft die sachenrechtlichen Grundlagen der Gemeinschaft und kann nicht mit Wirkung gegenüber Sonderrechtsnachfolgern als Gemeinschaftsordnung vereinbart werden.",
+   "Eine solche Klausel verstößt zudem gegen das zwingende Verbot des § 11 Abs. 1 Satz 1 WEG, Aufhebung der Gemeinschaft zu verlangen, und bindet Sonderrechtsnachfolger auch aus diesem Grund nicht.",
+   "Eine kaufvertragliche Verpflichtung des Erwerbers zur späteren Mitwirkung an der Realteilung sowie ein Vertrag zugunsten Dritter sind dagegen zulässig."
+  ],
+  "normen": [
+   "§ 10 Abs. 1 Satz 2 WEG",
+   "§ 10 Abs. 3 Satz 1 WEG",
+   "§ 11 Abs. 1 Satz 1 WEG",
+   "§ 11 Abs. 3 Satz 1 WEG",
+   "§ 4 Abs. 1 WEG",
+   "§ 242 BGB",
+   "§ 140 BGB",
+   "§ 328 Abs. 1 BGB"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Teilungserklärungen mit Realteilungspflichten sollten nicht auf die Gemeinschaftsordnung gestützt werden, sondern die Mitwirkungspflicht besser im Kaufvertrag des Erwerbers oder als Vertrag zugunsten Dritter gestalten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 2,
+   "sozialrecht": 0,
+   "baurecht": 1
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BVerwG 1. Wehrdienstsenat",
@@ -2542,6 +3029,56 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BGH 6. Zivilsenat",
+  "datum": "2026-09-15",
+  "aktenzeichen": "VI ZR 271/25",
+  "ecli": "ECLI:DE:BGH:2026:150926BVIZR271.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE300852026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Zur Verletzung des Anspruchs auf Gewährung rechtlichen Gehörs durch offenkundig überspannte Anforderungen an die Substantiierungspflicht des Geschädigten hinsichtlich eines Verdienstausfall- und Rentenkürzungsschadens.",
+  "id": "ECLI:DE:BGH:2026:150926BVIZR271.25.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Substantiierungspflicht bei Verdienstausfall und Rentenkürzungsschaden: Gehörsverletzung",
+  "sachverhalt": "Eine Diplom-Agraringenieurin verlangte nach einem Verkehrsunfall von Januar 2015 von der Haftpflichtversicherung des Schädigers Ersatz für Verdienstausfall von Februar 2015 bis Ende 2021 (zuletzt rund 53.866 €) sowie die Feststellung, dass die Beklagte den Schaden aus einem durch den vorzeitigen Rentenbeginn bedingten Rentenabschlag von derzeit 10,8 % ersetzen muss. Das Landgericht wies die Klage wegen Verjährung ab. Das Oberlandesgericht verneinte die Verjährung, sprach der Klägerin aber nur Verdienstausfall für Februar bis August 2015 (427,48 €) zu und wies den Rest ab, weil die Klägerin eine dauerhafte unfallbedingte Erwerbsunfähigkeit und die Kausalität des Rentenabschlags nicht schlüssig dargelegt habe. Gegen die Nichtzulassung der Revision wendete sich die Klägerin mit der Nichtzulassungsbeschwerde.",
+  "entscheidung": "Der BGH hat der Nichtzulassungsbeschwerde stattgegeben, das Berufungsurteil im Kostenpunkt und insoweit aufgehoben, als zum Nachteil der Klägerin entschieden wurde, und die Sache an das Berufungsgericht zurückverwiesen. Tragend ist eine Verletzung des rechtlichen Gehörs (Art. 103 Abs. 1 GG), weil das Berufungsgericht die Substantiierungsanforderungen offenkundig überspannt hat: Die Klägerin hatte sich das vorgelegte Pflegegutachten zu eigen gemacht, und die Unfallbedingtheit der Beeinträchtigungen sowie die Kausalität des Rentenabschlags hätten durch einen Sachverständigen geklärt werden müssen. Zudem musste die Klägerin nicht erklären, ob die Rentenkürzung zu Recht erfolgte, da dies nach § 118 SGB X nicht von den Zivilgerichten zu entscheiden ist.",
+  "kurzfassung": "Eine verletzte Unfallpatientin verlangte Verdienstausfall und Ersatz eines Rentenabschlags von 10,8 % von der Haftpflichtversicherung des Schädigers. Der BGH hob das Berufungsurteil auf, weil das OLG die Anforderungen an den Sachvortrag zur dauerhaften Erwerbsunfähigkeit und zur Kausalität des Rentenabschlags offenkundig überspannt hatte.",
+  "kernaussagen": [
+   "Die Gerichte dürfen die Substantiierungsanforderungen nicht überspannen; bei § 287 ZPO gelten erleichterte Anforderungen auch an die Darlegung.",
+   "Eine Partei, die sich ein von der Gegenseite vorgelegtes Pflegegutachten zu eigen macht, muss die Unfallbedingtheit der Beeinträchtigungen als medizinische Laiin nicht weiter darlegen; diese Frage ist durch Sachverständige zu klären.",
+   "Ob eine Rentenkürzung wegen vorgezogenen Rentenbezugs gerechtfertigt ist, entscheiden nicht die Zivilgerichte; das Verfahren ist gegebenenfalls auszusetzen."
+  ],
+  "normen": [
+   "Art. 103 Abs. 1 GG",
+   "§ 287 ZPO",
+   "§ 544 Abs. 9 ZPO",
+   "§ 249 Abs. 1 BGB",
+   "§ 252 BGB",
+   "§ 842 BGB",
+   "§ 116 SGB X",
+   "§ 118 SGB X",
+   "§ 119 SGB X",
+   "§ 33 Abs. 2 Nr. 3 SGB VI",
+   "§ 37 SGB VI",
+   "§ 77 Abs. 2 S. 1 Nr. 1 SGB VI"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Wer Erwerbs- oder Rentenschäden geltend macht oder abwehrt, sollte beachten, dass Gerichte bei Substantiierung und Kausalität nicht überspannt werden dürfen, dass sich Parteien auf vorgelegte Gutachten stützen können und dass Rentenkürzungen im Regressfall gegebenenfalls über die Sozialgerichte zu klären sind.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "BAG 2. Senat",
   "datum": "2026-09-10",
   "aktenzeichen": "2 AZR 192/25",
@@ -2587,6 +3124,55 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BAG 8. Senat",
+  "datum": "2026-09-10",
+  "aktenzeichen": "8 AZR 92/26",
+  "ecli": "ECLI:DE:BAG:2026:100926.U.8AZR92.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072741&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Die Nichtbestellung eines Inklusionsbeauftragten ist geeignet, ein Indiz für die Benachteiligung eines abgelehnten Bewerbers wegen seiner Schwerbehinderung im Einstellungsverfahren zu begründen. Der Inklusionsbeauftragte hat im Einstellungsverfahren die spezifischen Belange der sich bewerbenden schwerbehinderten Menschen zu beachten. Er hat nach § 181 Satz 3 SGB IX darauf zu achten, dass der Arbeitgeber die gegenüber schwerbehinderten Bewerbern bestehenden Verpflichtungen erfüllt.",
+  "id": "ECLI:DE:BAG:2026:100926.U.8AZR92.26.0",
+  "gebiete": [
+   "arbeitsrecht",
+   "sozialrecht"
+  ],
+  "titel": "Fehlender Inklusionsbeauftragter als Indiz für Benachteiligung Schwerbehinderter",
+  "sachverhalt": "Ein schwerbehinderter Bewerber bewarb sich im April 2023 auf eine ausgeschriebene Stelle als Leiter IT und wies in seiner Bewerbung auf seine Schwerbehinderung hin. Er erhielt eine Absage und verlangte von der Arbeitgeberin später Entschädigung nach § 15 Abs. 2 AGG, weil er wegen seiner Schwerbehinderung nicht eingestellt worden sei. Zur Begründung machte er geltend, die Arbeitgeberin habe die Bundesagentur für Arbeit nicht ordnungsgemäß mit der Vermittlung schwerbehinderter Menschen beauftragt, keinen Inklusionsbeauftragten bestellt und die Mitarbeitervertretung nicht ordnungsgemäß beteiligt. Die Arbeitgeberin hielt dagegen, es fehle an Indizien, der Kläger sei wegen fehlender fachlicher Qualifikation ausgeschieden und handle rechtsmissbräuchlich. Arbeitsgericht und Landesarbeitsgericht wiesen die Klage ab. Der Kläger verfolgt seinen Anspruch mit der Revision weiter.",
+  "entscheidung": "Das BAG hat das Berufungsurteil auf die Revision des Klägers aufgehoben und die Sache an das Landesarbeitsgericht zurückverwiesen. Die unterlassene Bestellung eines Inklusionsbeauftragten (§ 181 SGB IX) und der fehlerhafte Vermittlungsauftrag an die Bundesagentur für Arbeit (§ 164 Abs. 1 Satz 2 SGB IX) sind Verfahrens- bzw. Förderpflichtverletzungen, die als Indizien nach § 22 AGG eine Benachteiligung wegen der Schwerbehinderung überwiegend wahrscheinlich machen können. Ob die Arbeitgeberin die Vermutung widerlegen kann, und ob ein Rechtsmissbrauch vorliegt, muss das Tatsachengericht klären; eine Entschädigung konnte der Senat deshalb nicht selbst festsetzen.",
+  "kurzfassung": "Ein schwerbehinderter Bewerber verlangte nach einer Absage Entschädigung nach dem AGG, weil er wegen seiner Schwerbehinderung nicht eingestellt worden sei. Das BAG hob das klageabweisende Urteil auf: Fehlende Inklusionsbeauftragte und fehlerhafte Vermittlungsaufträge begründen Indizien für eine Benachteiligung, die Sache geht zur neuen Verhandlung zurück.",
+  "kernaussagen": [
+   "Die Nichtbestellung eines Inklusionsbeauftragten nach § 181 SGB IX ist geeignet, ein Indiz für die Benachteiligung eines abgelehnten schwerbehinderten Bewerbers nach § 22 AGG zu begründen.",
+   "Ein fehlerhafter Vermittlungsauftrag an die Bundesagentur für Arbeit nach § 164 Abs. 1 Satz 2 SGB IX kann ebenfalls eine überwiegende Wahrscheinlichkeit der Benachteiligung begründen; die Verwaltungspraxis der Agentur entlastet den Arbeitgeber nicht.",
+   "Der Bewerber genügt seiner Darlegungslast, wenn er die für eine Verfahrenspflicht sprechenden Tatsachen schlüssig darlegt; der Arbeitgeber muss dann im Rahmen seiner sekundären Darlegungslast die Einhaltung der Pflichten erläutern."
+  ],
+  "normen": [
+   "§ 22 AGG",
+   "§ 15 Abs. 2 AGG",
+   "§ 7 Abs. 1 AGG",
+   "§ 164 Abs. 1 Satz 2 SGB IX",
+   "§ 164 Abs. 2 SGB IX",
+   "§ 181 SGB IX",
+   "§ 138 Abs. 2 ZPO",
+   "§ 562 Abs. 1 ZPO",
+   "§ 563 Abs. 1 Satz 1 ZPO",
+   "§ 242 BGB"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Arbeitgeber müssen bei Stellenbesetzungen mit schwerbehinderten Bewerbern die Pflichten nach dem SGB IX (Inklusionsbeauftragter, korrekter Vermittlungsauftrag an die Agentur, Beteiligung der Interessenvertretungen) ausdrücklich dokumentieren, da Verstöße ein Entschädigungsindiz nach § 22 AGG darstellen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 3,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "BVerwG 4. Senat",
   "datum": "2026-09-09",
   "aktenzeichen": "4 BN 42.25",
@@ -2626,6 +3212,51 @@
    "baurecht": 3
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BGH 8. Zivilsenat",
+  "datum": "2026-09-09",
+  "aktenzeichen": "VIII ZR 229/25",
+  "ecli": "ECLI:DE:BGH:2026:090926UVIIIZR229.25.0",
+  "typ": "Versäumnisurteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE300912026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Entscheidet der Einzelrichter über einen Berufungsrechtsstreit alleine, ohne dass ihm durch den originär zuständigen Kollegialspruchkörper im Wege eines Beschlusses der Rechtsstreit nach § 526 Abs. 1 ZPO übertragen oder die Sache nach § 527 Abs. 1 ZPO zugewiesen worden ist, liegt der absolute Revisionsgrund der fehlerhaften Gerichtsbesetzung gemäß § 547 Nr. 1 ZPO vor. 2. Etwas anderes gilt auch dann nicht, wenn die Parteien sich gemäß § 527 Abs. 4 ZPO mit einer Entscheidung durch den Einzelrichter einverstanden erklärt haben (im Anschluss an BGH, Urteil vom 25. März 2009 - XII ZR 75/06, NJW-RR 2009, 1220 Rn. 17). 3. Ein solcher Verstoß gegen die Zuständigkeitsvorschriften der §§ 526, 527 ZPO stellt eine von Amts wegen zu beachtende Verletzung des verfassungsrechtlichen Gebots des gesetzlichen Richters (Art. 101 Abs. 1 Satz 2 GG) dar.",
+  "id": "ECLI:DE:BGH:2026:090926UVIIIZR229.25.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Einzelrichter ohne Übertragung im Berufungsverfahren: absoluter Revisionsgrund",
+  "sachverhalt": "Eine Inkassogesellschaft machte aus abgetretenem Recht einer Mieterin Ansprüche wegen überhöhter Miete nach der Mietpreisbremse gegen die Vermieterin einer Berliner Wohnung geltend. Die Mieterin hatte die Klägerin beauftragt, nachdem diese zuvor eine Rüge mit Auskunftsverlangen, Rückforderung und Herabsetzungserklärung an die Vermieterin gerichtet hatte. Gefordert wurden die Rückzahlung von rund 1.368 € zu viel gezahlter Miete sowie rund 1.054 € vorgerichtliche Rechtsverfolgungskosten. Das Amtsgericht sprach die Miete vollständig und einen Teil der Kosten zu. Im Berufungsverfahren entschied nach Zustimmung der Parteien eine Einzelrichterin durch Urteil, ohne dass die Kammer ihr den Rechtsstreit zuvor nach § 526 Abs. 1 ZPO übertragen oder nach § 527 Abs. 1 ZPO zugewiesen hatte. Das Landgericht erhöhte die erstattungsfähigen Kosten auf 540,50 €.",
+  "entscheidung": "Der BGH hat die Revision der Klägerin erfolgreich gegen das Berufungsurteil geführt und das Urteil im Kostenpunkt und insoweit aufgehoben, als zum Nachteil der Klägerin erkannt wurde; die Sache wurde an das Berufungsgericht (Kammer) zurückverwiesen. Tragend ist, dass die Einzelrichterin ohne Übertragungsbeschluss nach § 526 Abs. 1 ZPO oder Zuweisung nach § 527 Abs. 1 ZPO nicht vorschriftsmäßig besetzt war (§ 547 Nr. 1 ZPO), was zugleich einen von Amts wegen zu beachtenden Verstoß gegen Art. 101 Abs. 1 Satz 2 GG darstellt. Das Einverständnis der Parteien nach § 527 Abs. 4 ZPO ersetzt die fehlende Zuweisung nicht.",
+  "kurzfassung": "In einem Berufungsverfahren um die Mietpreisbremse hat eine Einzelrichterin allein durch Urteil entschieden, ohne dass die Kammer ihr den Rechtsstreit zuvor übertragen oder zugewiesen hatte. Der BGH hob das Urteil wegen fehlerhafter Gerichtsbesetzung auf und verwies die Sache zurück, auch das Einverständnis der Parteien machte den Verstoß nicht unbeachtlich.",
+  "kernaussagen": [
+   "Entscheidet der Einzelrichter im Berufungsverfahren allein, ohne Übertragung nach § 526 Abs. 1 ZPO oder Zuweisung nach § 527 Abs. 1 ZPO, liegt der absolute Revisionsgrund des § 547 Nr. 1 ZPO vor.",
+   "Das Einverständnis der Parteien nach § 527 Abs. 4 ZPO ersetzt eine fehlende Zuweisung nicht.",
+   "Der Verstoß gegen §§ 526, 527 ZPO ist eine von Amts wegen zu beachtende Verletzung des Art. 101 Abs. 1 Satz 2 GG."
+  ],
+  "normen": [
+   "Art. 101 Abs. 1 S. 2 GG",
+   "§ 75 GVG",
+   "§ 526 Abs. 1 ZPO",
+   "§ 527 Abs. 1 ZPO",
+   "§ 527 Abs. 4 ZPO",
+   "§ 547 Nr. 1 ZPO",
+   "§§ 556d ff. BGB"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Berufungsgerichte müssen Einzelrichterentscheidungen im Berufungsverfahren vorab durch Kammerbeschluss nach § 526 Abs. 1 oder § 527 Abs. 1 ZPO absichern, weil eine Parteizustimmung den Besetzungsfehler nicht heilt und das Urteil in der Revision ohne Sachprüfung aufgehoben wird.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BSG 4. Senat",
@@ -3028,6 +3659,50 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BSG 1. Senat",
+  "datum": "2026-08-20",
+  "aktenzeichen": "B 1 KR 21/26 R",
+  "ecli": "ECLI:DE:BSG:2026:200826UB1KR2126R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE158830218&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:200826UB1KR2126R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Reanimation im Schockraum: Keine stationäre Aufnahme, keine Fallpauschale",
+  "sachverhalt": "Eine Krankenhausträgerin verlangte von einer gesetzlichen Krankenkasse die Fallpauschale für die vollstationäre Behandlung eines Versicherten, der im Januar 2019 nach einem Kollaps im Krankenhaus reanimiert wurde und dort verstarb. Die Notaufnahme hatte die zuvor vom Rettungsdienst begonnene Reanimation etwa 20 Minuten lang fortgeführt, bevor um 22:55 Uhr der Tod festgestellt wurde. Die Krankenkasse beglich die Rechnung, ließ den Fall vom Medizinischen Dienst prüfen und machte einen Erstattungsanspruch von 796,60 Euro geltend, den sie gegen einen unstreitigen Vergütungsanspruch der Klinik aus der Behandlung anderer Versicherter aufrechnete. Das Sozialgericht wies die Klage ab. Das Landessozialgericht gab der Berufung statt und verurteilte die Krankenkasse zur Zahlung von 1096,60 Euro nebst Zinsen einschließlich einer Aufwandspauschale.",
+  "entscheidung": "Das Bundessozialgericht hob das Berufungsurteil auf und wies die Berufung der Klägerin zurück. Eine vollstationäre Aufnahme nach § 39 Abs 1 Satz 2 SGB V lag nicht vor, weil weder ein auf belastbarer Tatsachengrundlage beruhender Behandlungsplan bestand noch ein so intensiver Einsatz krankenhausspezifischer Mittel erfolgte, dass eine konkludente Aufnahme anzunehmen wäre. Die bloße Vorhaltung von Schockraum- und Intensivressourcen, die Anwesenheit mehrerer Ärzte oder eine vorsorgliche Bettenreservierung genügen dafür nicht; die Krankenkasse konnte daher wirksam mit dem Erstattungsanspruch aufrechnen.</entscheidung>\n<parameter name=\"kurzfassung\">Eine Klinik verlangte die Fallpauschale für die stationäre Behandlung eines im Schockraum reanimierten und verstorbenen Patienten. Das Bundessozialgericht verneinte eine vollstationäre Aufnahme und ließ die Aufrechnung der Krankenkasse mit einem Erstattungsanspruch zu.",
+  "kurzfassung": "Eine Krankenhausträgerin verlangte von einer gesetzlichen Krankenkasse die Fallpauschale für die vollstationäre Behandlung eines Versicherten, der im Januar 2019 nach einem Kollaps im Krankenhaus reanimiert wurde und dort verstarb",
+  "kernaussagen": [
+   "Eine vollstationäre Krankenhausbehandlung setzt eine Aufnahme voraus, die auf einer ausreichend belastbaren Tatsachengrundlage und einem daraus folgenden Behandlungsplan beruht.",
+   "Eine konkludente Aufnahme durch kurzzeitige Notfallbehandlung kommt nur bei einem tatsächlich intensiven Einsatz nur stationär verfügbarer personeller und sächlicher Mittel in Betracht.",
+   "Die bloße Vorhaltung von Notfall- und Intensivressourcen für den Fall einer Notfallbehandlung begründet keine konkludente stationäre Aufnahme."
+  ],
+  "normen": [
+   "§ 39 Abs 1 Satz 2 SGB V",
+   "§ 109 Abs 4 Satz 3 SGB V",
+   "§ 275 Abs 1c SGB V",
+   "§ 17b KHG",
+   "§ 7 Abs 1 KHEntgG",
+   "§ 388 BGB"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Krankenhäuser können für reanimierte Notfallpatienten, die im Schockraum versterben oder nur kurz behandelt werden, ohne belastbare stationäre Aufnahmeentscheidung keine Fallpauschale abrechnen, sondern nur die ambulante Vergütung; Berater sollten Aufnahmeentscheidung und Behandlungsplan dokumentieren.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "BVerwG 4. Senat",
   "datum": "2026-08-19",
   "aktenzeichen": "4 B 16.26, 4 B 16.26 (4 C 6.26)",
@@ -3073,6 +3748,50 @@
    "baurecht": 2
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 8. Senat",
+  "datum": "2026-08-19",
+  "aktenzeichen": "8 C 9.25",
+  "ecli": "ECLI:DE:BVerwG:2026:190826U8C9.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600684&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Der \"Zeitraum der Zuschussgewährung\" im Sinne von § 4 SodEG ist ein vom Gesetzgeber kalendarisch bestimmter Abrechnungszeitraum (vgl. § 4 Satz 5 SodEG), der nicht notwendig mit dem Zeitraum, für den Zuschüsse nach § 3 Satz 1 SodEG bewilligt wurden, deckungsgleich sein muss. 2. Der Erstattungsanspruch nach § 4 Satz 1 Nr. 1 SodEG setzt nicht allein voraus, dass die in der Vorschrift genannten Mittel dem sozialen Dienstleister im maßgeblichen Zeitraum der Zuschussgewährung zugeflossen sind, sondern auch, dass sie von ihm in diesem Zeitraum erwirtschaftet wurden.",
+  "id": "ECLI:DE:BVerwG:2026:190826U8C9.25.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Corona-Zuschüsse für Integrationskursträger: Anrechnung vorrangiger Mittel nach SodEG",
+  "sachverhalt": "Ein seit 2006 zugelassener Träger von Integrationskursen nach § 43 AufenthG stritt mit dem Bundesamt für Migration und Flüchtlinge (BAMF) über die Höhe monatlicher Corona-Zuschüsse nach dem Sozialdienstleister-Einsatzgesetz für Januar bis März 2021. Das BAMF bewilligte den Zuschuss zwar, kürzte ihn aber um rund 18.647 € monatlich, weil im Januar und Februar 2021 Zahlungen für Kursabschnitte eingegangen waren, die der Träger im Herbst 2020 ohne Zuschuss durchgeführt hatte. Das Verwaltungsgericht gab der Klage auf Neufestsetzung ohne diesen Abzug statt, und der Verwaltungsgerichtshof wies die Berufung der Beklagten zurück. Dieser sah die Zahlungen nicht als vorrangige Mittel an, weil sie nicht in dem bezuschussten Zeitraum erwirtschaftet worden waren. Die Beklagte verfolgt mit der Revision ihren Antrag auf Abweisung der Klage weiter.",
+  "entscheidung": "Das Bundesverwaltungsgericht hat die Revision der Beklagten zurückgewiesen. Der Zeitraum der Zuschussgewährung nach § 4 SodEG ist ein kalendarisch bestimmter Abrechnungszeitraum, und vorrangige Mittel im Sinne von § 4 Satz 1 Nr. 1 SodEG sind nur solche, die im Zeitraum der Zuschussgewährung sowohl erwirtschaftet als auch zugeflossen sind. Entgelte für Leistungen, die vor diesem Zeitraum erbracht wurden, können daher nicht vom Zuschuss abgezogen werden, weil sie keine Überkompensation im Zuschusszeitraum begründen.",
+  "kurzfassung": "Ein Träger von Integrationskursen musste sich Zahlungen für Kurse aus dem Herbst 2020 nicht auf seine Corona-Zuschüsse für Januar bis März 2021 anrechnen lassen. Das Bundesverwaltungsgericht bestätigte, dass nur Mittel, die im selben Zuschusszeitraum erwirtschaftet und zugeflossen sind, als vorrangig gelten.",
+  "kernaussagen": [
+   "Der Zeitraum der Zuschussgewährung nach § 4 SodEG ist ein kalendarisch bestimmter Abrechnungszeitraum, der nicht zwingend mit dem Bewilligungszeitraum übereinstimmt.",
+   "Vorrangige Mittel nach § 4 Satz 1 Nr. 1 SodEG sind nur solche, die im Zeitraum der Zuschussgewährung erwirtschaftet und zugeflossen sind.",
+   "Entgelte für Leistungen, die vor Beginn des Zuschusszeitraums erbracht wurden, sind nicht als vorrangige Mittel auf den Zuschuss anrechenbar."
+  ],
+  "normen": [
+   "§ 2 Satz 2 und 3 SodEG",
+   "§ 3 Satz 1 und Satz 5 SodEG",
+   "§ 4 Satz 1 Nr. 1 und Nr. 5 SodEG",
+   "§ 4 Satz 5 SodEG",
+   "§ 137 Abs. 1 und Abs. 2 VwGO",
+   "§ 154 Abs. 2 VwGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Leistungsträger und Kursträger sollten Zuschüsse nach dem SodEG nur dann um Zahlungen kürzen, wenn die Entgelte im selben Kalenderjahr-Zuschusszeitraum für dort erbrachte Leistungen geflossen sind, nicht aber für Leistungen aus Vorperioden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BGH 8. Zivilsenat",
@@ -3350,6 +4069,92 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BAG 7. Senat",
+  "datum": "2026-08-05",
+  "aktenzeichen": "7 ABR 30/25",
+  "ecli": "ECLI:DE:BAG:2026:050826.B.7ABR30.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072757&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BAG:2026:050826.B.7ABR30.25.0",
+  "gebiete": [
+   "arbeitsrecht",
+   "sozialrecht"
+  ],
+  "titel": "Schwerbehindertenvertretung: Weiterleitung von Arbeitsunfähigkeitsbescheinigungen nur bei besonderer Betroffenheit",
+  "sachverhalt": "Die Schwerbehindertenvertretung eines Betriebs eines Elektrokomponenten-Distributors stritt mit dem Arbeitgeber darüber, ob sie Arbeitsunfähigkeitsbescheinigungen schwerbehinderter und gleichgestellter Beschäftigter an die Personalabteilung weiterleiten darf. Auslöser war, dass das Vertrauensperson-Mitglied auf Bitte eines erkrankten schwerbehinderten Arbeitnehmers dessen Bescheinigung abends über den dienstlichen E-Mail-Account weitergeleitet hatte, woraufhin der Arbeitgeber eine Abmahnung wegen privater Nutzung des Dienstlaptops aussprach. Die Schwerbehindertenvertretung beantragte die Feststellung eines allgemeinen Weiterleitungsrechts, die Untersagung entsprechender Vorgaben des Arbeitgebers und die Androhung eines Ordnungsgelds. Das Arbeitsgericht gab den Anträgen statt, das Landesarbeitsgericht wies sie ab. Mit der vom Senat zugelassenen Rechtsbeschwerde verfolgte die Schwerbehindertenvertretung ihr Begehren weiter.",
+  "entscheidung": "Der Senat hat die Rechtsbeschwerde zurückgewiesen. Die Weiterleitung von Arbeitsunfähigkeitsbescheinigungen gehört nicht ohne Weiteres zu den Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX, weil die Aufgabenwahrnehmung eine besondere Betroffenheit schwerbehinderter Menschen voraussetzt. Die Pflicht zur Vorlage von Arbeitsunfähigkeitsbescheinigungen betrifft schwerbehinderte und nicht schwerbehinderte Beschäftigte gleichermaßen, sodass der Feststellungs- und der Unterlassungsantrag jedenfalls auch Fälle erfassen, in denen keine Berechtigung besteht und die Anträge daher unbegründet sind. Der Ordnungsgeldantrag fiel mangels Obsiegens nicht zur Entscheidung an.",
+  "kurzfassung": "Eine Schwerbehindertenvertretung wollte festgestellt bekommen, dass sie Arbeitsunfähigkeitsbescheinigungen schwerbehinderter Kollegen an den Arbeitgeber weiterleiten darf, nachdem ein Vertrauensperson-Mitglied dafür abgemahnt worden war. Das BAG hat die Rechtsbeschwerde zurückgewiesen: Eine solche Botentätigkeit ist nicht stets von den Aufgaben des § 178 SGB IX gedeckt.</kurzfassung>\n<parameter name=\"kernaussagen\">[\"Die Aufgaben der Schwerbehindertenvertretung nach § 178 Abs. 1 Satz 1 SGB IX setzen eine besondere Betroffenheit schwerbehinderter oder gleichgestellter Menschen voraus.\", \"Die Pflicht zur Vorlage von Arbeitsunfähigkeitsbescheinigungen betrifft schwerbehinderte und nicht schwerbehinderte Beschäftigte gleichermaßen und begründet daher regelmäßig keine Berechtigung der Schwerbehindertenvertretung zur Weiterleitung.\"]",
+  "kernaussagen": [],
+  "normen": [
+   "§ 178 Abs. 1 Satz 1 SGB IX",
+   "§ 178 Abs. 1 Satz 2 SGB IX",
+   "§ 178 Abs. 2 SGB IX",
+   "§ 94 Abs. 2 Satz 2 ArbGG",
+   "§ 253 Abs. 2 Nr. 2 ZPO",
+   "§ 256 Abs. 1 ZPO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Arbeitgeber und Schwerbehindertenvertretungen sollten Weiterleitungsfälle von Arbeitsunfähigkeitsbescheinigungen nur im Einzelfall auf eine konkrete besondere Betroffenheit prüfen, da ein pauschales Botenrecht nach dieser Entscheidung nicht besteht.</praxis>\n",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 1,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BAG 7. Senat",
+  "datum": "2026-08-05",
+  "aktenzeichen": "7 ABR 14/25",
+  "ecli": "ECLI:DE:BAG:2026:050826.B.7ABR14.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072758&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BAG:2026:050826.B.7ABR14.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Teilbetriebsversammlungen während der Arbeitszeit im Sicherheitsbetrieb Flughafen",
+  "sachverhalt": "Der Betriebsrat einer Flughafen-Niederlassung, die als Beliehene Gepäck- und Fluggastkontrollen für die Bundespolizei durchführt, streitet mit der Arbeitgeberin über die Teilnahme an Betriebsversammlungen während der Arbeitszeit. Die Arbeitgeberin wies die Beschäftigten mit Aushang vom 29. November 2021 an, Teilbetriebsversammlungen nur vor oder nach dem geplanten Dienst zu besuchen, und drohte bei Verstößen arbeitsrechtliche Konsequenzen an. Die Teilnehmerzahlen blieben danach auf niedrigem Niveau, während die Arbeitgeberin Teilnahmen innerhalb der Arbeitszeit ablehnte. Der Betriebsrat beantragte, der Arbeitgeberin die Untersagung dieser Anweisung aufzugeben, soweit Versammlungen in Schichtzeiten mit festen Zeitfenstern, Höchstdauer von vier Stunden, maximal 80 Teilnehmern und dreimonatiger Anmeldefrist stattfinden, zudem Ordnungsgeld anzudrohen. Im Rechtsbeschwerdeverfahren ist nur noch der Unterlassungsantrag und der Ordnungsgeldantrag streitgegenständlich; die Vorinstanzen gaben dem Betriebsrat jedenfalls im Ergebnis recht.",
+  "entscheidung": "Das Bundesarbeitsgericht hat die Rechtsbeschwerde der Arbeitgeberin zurückgewiesen. Die Anweisung, nur außerhalb der persönlichen Arbeitszeit an Teilbetriebsversammlungen teilzunehmen, behindert den Betriebsrat nach § 78 Satz 1 BetrVG, weil die Teilnahme während der betrieblichen Arbeitszeit nach § 44 Abs. 1 BetrVG nur entgegenstehen dürfte, wenn die Eigenart des Betriebs dies zwingend erfordert. Organisatorisch-technische oder wirtschaftliche Gründe, die einer Teilnahme unter den im Antrag genannten Voraussetzungen überwiegend entgegenstünden, waren nicht ersichtlich, sodass das Landesarbeitsgericht die Interessenabwägung nach § 2 Abs. 1 BetrVG rechtsfehlerfrei vorgenommen hat.",
+  "kurzfassung": "Der Betriebsrat eines Flughafen-Sicherheitsdienstleisters wehrte sich gegen die Anweisung, an Teilbetriebsversammlungen nur außerhalb der Arbeitszeit teilzunehmen. Das BAG bestätigte, dass die Arbeitgeberin damit den Betriebsrat behindert, weil die Eigenart des Betriebs eine Teilnahme während der Arbeitszeit unter den vorgegebenen Einschränkungen nicht zwingend ausschließt.",
+  "kernaussagen": [
+   "Die Arbeitszeit im Sinne von § 44 Abs. 1 BetrVG ist die betriebliche Arbeitszeit, also die Zeit, in der ein erheblicher Teil der Belegschaft arbeitet, und nicht die individuelle Arbeitszeit des einzelnen Arbeitnehmers.",
+   "Ein Arbeitgeber, der Arbeitnehmer anweist, Betriebsversammlungen nicht während der persönlichen Arbeitszeit zu besuchen, behindert den Betriebsrat nach § 78 Satz 1 BetrVG, ohne dass es auf Verschulden oder Behinderungsabsicht ankommt.",
+   "Die Eigenart des Betriebs als Sicherheitsbetrieb rechtfertigt eine Teilnahmeuntersagung während der Arbeitszeit nur, wenn organisatorisch-technische oder wirtschaftliche Gründe objektiv zwingend entgegenstehen, und der Arbeitgeber muss solche Gründe konkret darlegen."
+  ],
+  "normen": [
+   "§ 2 Abs. 1 BetrVG",
+   "§ 42 Abs. 1 Satz 3 BetrVG",
+   "§ 43 Abs. 1 BetrVG",
+   "§ 44 Abs. 1 BetrVG",
+   "§ 78 Satz 1 BetrVG",
+   "§ 23 Abs. 3 BetrVG",
+   "§ 85 Abs. 1 ArbGG i.V.m. § 890 ZPO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Arbeitgeber dürfen Beschäftigte nicht pauschal auf Betriebsversammlungen außerhalb der Arbeitszeit verweisen; sie müssen bei Einwänden konkrete organisatorische oder wirtschaftliche Gründe darlegen und frühzeitig in die Dienstplanung einbeziehen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 3,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
+ },
+ {
   "gericht": "BFH 4. Senat",
   "datum": "2026-08-04",
   "aktenzeichen": "IV B 15/26",
@@ -3582,6 +4387,50 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 9. Senat",
+  "datum": "2026-07-15",
+  "aktenzeichen": "9 B 10.25",
+  "ecli": "ECLI:DE:BVerwG:2026:150726B9B10.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600486&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:150726B9B10.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Straßenbau-Planfeststellung: Verkehrsführung in der Ausführungsplanung",
+  "sachverhalt": "Eine Unternehmensgruppe für Milch- und Molkeprodukte wandte sich gegen den Planfeststellungsbeschluss der Regierung von Oberbayern für den Ersatz eines höhengleichen Bahnübergangs durch eine Brücke und die Änderung der Bundesstraße B 304. Die Komplementärin, Eigentümerin der für das Vorhaben benötigten Grundstücke, und die operative Betriebsgesellschaft, die die Flächen als Zentrale und Betriebsstätte nutzt, rügten, die baubedingten Beeinträchtigungen der Werkszufahrten und Betriebsabläufe seien unzureichend ermittelt, bewertet und abgewogen worden. Der Verwaltungsgerichtshof wies die Klage ab und ließ die Revision nicht zu. Mit der Beschwerde gegen die Nichtzulassung verfolgten die Klägerinnen die grundsätzliche Bedeutung der Rechtssache weiter.",
+  "entscheidung": "Das Bundesverwaltungsgericht wies die Beschwerde zurück, weil kein Zulassungsgrund nach § 132 Abs. 2 Nr. 1 VwGO vorliegt. Die Frage, wann verkehrliche Bauauswirkungen bereits in der Planfeststellung zu bewältigen sind, ist anhand der vorhandenen Rechtsprechung beantwortbar und damit nicht klärungsbedürftig; die Kritik an der Anwendung auf den Einzelfall begründet keine Grundsatzrüge. Die Frage zu Prüf- und Freigabepflichten der Planfeststellungsbehörde für die Ausführungsplanung war nicht Gegenstand des Vorinstanzverfahrens und trägt die Zulassung ebenfalls nicht. Die Klägerinnen tragen die Kosten des Beschwerdeverfahrens, der Streitwert wurde auf 75 000 € festgesetzt.</entscheidung>\n<parameter name=\"kurzfassung\">Zwei Unternehmensgesellschaften wollten gegen die Planfeststellung einer Bundesstraße vorgehen, weil Bauarbeiten ihre Werkszufahrten beeinträchtigen. Das Bundesverwaltungsgericht lehnte die Zulassung der Revision ab, da die aufgeworfenen Fragen entweder geklärt oder einzelfallabhängig sind.",
+  "kurzfassung": "Eine Unternehmensgruppe für Milch- und Molkeprodukte wandte sich gegen den Planfeststellungsbeschluss der Regierung von Oberbayern für den Ersatz eines höhengleichen Bahnübergangs durch eine Brücke und die Änderung der Bundesstraße B 304",
+  "kernaussagen": [
+   "Verkehrliche Auswirkungen von Straßenbaumaßnahmen sind abwägungserheblich, wenn sie von vornherein voraussehbar, von einiger Dauer und einigem Gewicht sind.",
+   "Die technische Ausführungsplanung kann aus der Planfeststellung ausgeklammert werden, wenn geeignete Lösungen nach dem Stand der Technik zur Verfügung stehen.",
+   "Eine Rechtsfrage, die im Vorinstanzverfahren nicht entscheidungstragend behandelt wurde, kann die Revisionszulassung grundsätzlich nicht begründen."
+  ],
+  "normen": [
+   "§ 132 Abs. 2 Nr. 1 VwGO",
+   "§ 137 Abs. 1 VwGO",
+   "§ 133 Abs. 3 Satz 3 VwGO",
+   "§ 154 Abs. 2 VwGO",
+   "§ 63 Abs. 2 GKG",
+   "§ 52 Abs. 1 GKG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Wer Bauvorhaben im Fernstraßenbau begleitet, sollte Verkehrs- und Zufahrtsbeeinträchtigungen für Betriebsgrundstücke früh im Planfeststellungsverfahren ermitteln und abwägen, da Nichtzulassungsbeschwerden auf neue Fragen oder bloße Einzelfallkritik regelmäßig scheitern.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BAG 9. Senat",
@@ -3879,6 +4728,52 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BSG 5. Senat",
+  "datum": "2026-07-02",
+  "aktenzeichen": "B 5 R 1/25 R",
+  "ecli": "ECLI:DE:BSG:2026:020726UB5R125R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE197310205&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:020726UB5R125R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Witwenrente: Aufhebung wegen Einkommensanrechnung, Umdeutung nach § 48 SGB X",
+  "sachverhalt": "Die Klägerin bezog nach dem Tod ihres Ehemanns eine Witwenrente aus dessen Versicherung, auf die Einkommen anzurechnen war. Ab Februar 2000 war sie wieder erwerbstätig, meldete dies der Rentenversicherung jedoch nicht. Erst bei einem Rentenantrag im Dezember 2018 stellte die Beklagte durch Datenabgleich eine Überzahlung fest, hob den Rentenbescheid von 1999 hinsichtlich der Rentenhöhe ab Juli 2001 auf und forderte rund 79.200 Euro zurück. Das Sozialgericht wies die Klage überwiegend ab, das Landessozialgericht hob den Bescheid dagegen auf, weil ein atypischer Fall mit Ermessenspflicht wegen unterlassenen Datenabgleichs vorliege. Die Beklagte legte Revision ein und hielt die Voraussetzungen des § 48 SGB X für erfüllt.",
+  "entscheidung": "Das Bundessozialgericht hat auf die Revision der Beklagten das Berufungsurteil aufgehoben und die Sache zur erneuten Verhandlung an das Landessozialgericht zurückverwiesen. Der Bescheid nach § 45 SGB X ist zwar fehlerhaft, kann aber in einen Aufhebungsbescheid nach § 48 Abs. 1 SGB X umgedeutet werden, da die Rechtswidrigkeit nachträglich eintrat. Ob ein atypischer Fall wegen mitwirkenden Verwaltungsfehlverhaltens vorliegt, lässt sich mangels Feststellungen zu einer etwaigen Verwaltungspraxis der Kontenverknüpfung noch nicht beurteilen; eine technisch mögliche Verknüpfung begründet allein kein Fehlverhalten, eine gesetzliche Abgleichpflicht fehlt im SGB VI.",
+  "kurzfassung": "Eine Witwenrentnerin hatte während des Bezugs neue Erwerbseinkommen nicht gemeldet, was erst nach Jahren über einen Datenabgleich auffiel. Das BSG hob das Berufungsurteil auf und verwies zurück, da offen ist, ob die Rentenversicherung durch eine eigene Praxis der Kontenverknüpfung einen atypischen Fall mitverursacht hat.",
+  "kernaussagen": [
+   "Ändern sich die Verhältnisse erst nach Erlass eines Verwaltungsakts, liegt nachträgliche Rechtswidrigkeit vor, die nach § 48 Abs. 1 SGB X zu beurteilen ist, nicht nach § 45 SGB X.",
+   "Die Mitteilungspflicht des Leistungsempfängers entfällt nicht deshalb, weil der Leistungsträger durch Arbeitgebermeldungen von der Beschäftigung Kenntnis hat.",
+   "Ein atypischer Fall mit Ermessenspflicht kann sich aus mitwirkendem Fehlverhalten des Leistungsträgers ergeben, etwa wenn die eigene Verwaltungspraxis zur Verknüpfung von Versicherungskonten nicht angewandt wurde; eine gesetzliche Pflicht zum Datenabgleich zwischen Versicherungskonten besteht im SGB VI nicht."
+  ],
+  "normen": [
+   "§ 45 SGB X",
+   "§ 48 Abs. 1 Satz 2 Nr. 2 und Nr. 4 SGB X",
+   "§ 43 Abs. 1 SGB X",
+   "§ 50 Abs. 1 Satz 1 SGB X",
+   "§ 60 Abs. 1 Satz 1 Nr. 2 SGB I",
+   "§ 65 Abs. 1 Nr. 3 SGB I",
+   "§ 148 SGB VI",
+   "§ 97 SGB VI"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Rentenversicherungsträger und Berater sollten prüfen, ob und seit wann sie Versicherungskonten verknüpfen, da eine etablierte Verwaltungspraxis bei Überzahlungen als mitwirkendes Fehlverhalten einen atypischen Fall mit Ermessenspflicht begründen kann.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 1,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BVerwG 4. Senat",
@@ -4289,6 +5184,52 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 9. Senat",
+  "datum": "2026-05-06",
+  "aktenzeichen": "9 A 9.25",
+  "ecli": "ECLI:DE:BVerwG:2026:060526U9A9.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600415&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:060526U9A9.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Fährunternehmen ohne Klagebefugnis gegen Autobahnkreuz an der Elbe",
+  "sachverhalt": "Ein Fährunternehmen, das mehrere Fähren über die Elbe betreibt, wendet sich gegen den Planfeststellungsbeschluss vom 27. Februar 2025 für den Neubau des Autobahnkreuzes Kehdingen, durch das die A 20 mit der A 26 verbunden wird. Die Klägerin befürchtet die Vernichtung ihrer wirtschaftlichen Existenz, weil die geplante Elbquerung der A 20 in Konkurrenz zu ihrer Fährverbindung tritt. Sie rügt außerdem, für die bereits bestandskräftig planfestgestellte niedersächsische Elbquerung hätte ein förmlicher Planänderungsbeschluss ergehen müssen, sowie einen Verstoß gegen eine Nebenbestimmung des schleswig-holsteinischen Planfeststellungsbeschlusses und gegen das Fernstraßenausbaugesetz. Die Klägerin beantragt die Aufhebung des Planfeststellungsbeschlusses, hilfsweise die Feststellung seiner Rechtswidrigkeit und Nichtvollziehbarkeit. Beklagte und Beigeladene halten die Klage für unzulässig. Die Entscheidungsgründe lassen erkennen, dass die Vorinstanzen nicht Gegenstand der Entscheidung sind; das Bundesverwaltungsgericht entscheidet im ersten Rechtszug.",
+  "entscheidung": "Das Bundesverwaltungsgericht hat die Klage als unzulässig abgewiesen, weil die Klägerin nicht klagebefugt ist (§ 42 Abs. 2 VwGO). Ein Eigentumsrecht oder das Recht am eingerichteten und ausgeübten Gewerbebetrieb ist nicht betroffen. Das Abwägungsgebot des § 17 Abs. 1 Satz 6 FStrG schützt das wirtschaftliche Anliegerinteresse nicht, weil die Konkurrenzsituation auf den bestandskräftig planfestgestellten Elbtunnel zurückgeht und nicht auf das Autobahnkreuz. Die übrigen Rügen (Planänderung, Nebenbestimmung, Bedarfsplan, Wasserrecht) begründen ebenfalls keine Klagebefugnis.",
+  "kurzfassung": "Ein Elbfährunternehmen wehrte sich gegen die Planfeststellung eines Autobahnkreuzes an der Elbe, weil es um seine wirtschaftliche Existenz fürchtete. Das Bundesverwaltungsgericht wies die Klage mangels Klagebefugnis ab, da das Anliegerinteresse durch bestandskräftige Planfeststellungen für den Elbtunnel vorbelastet ist.",
+  "kernaussagen": [
+   "Wirtschaftliche Belange eines Anliegers sind nur abwägungserheblich, wenn ihre Beeinträchtigung durch den räumlichen Zusammenhang mit dem konkreten Vorhaben geprägt ist.",
+   "Ist ein Anliegerinteresse durch bestandskräftige Planfeststellungsbeschlüsse vorbelastet, begründet eine daraus folgende Beeinträchtigung keinen abwägungserheblichen Belang gegen ein anderes Vorhaben.",
+   "Subjektive Rechte aus Drittschutz sind nur anzunehmen, wenn eine Rechtsvorschrift in qualifizierter und individualisierter Weise schutzwürdige Interessen eines abgegrenzten Personenkreises berücksichtigt."
+  ],
+  "normen": [
+   "§ 17 Abs. 1 Satz 6 FStrG",
+   "§ 42 Abs. 2 VwGO",
+   "§ 76 Abs. 1 VwVfG",
+   "§ 1 Abs. 1 Satz 2 FStrAbG",
+   "Art. 14 GG",
+   "Art. 12 Abs. 1 GG",
+   "§ 154 Abs. 1 VwGO",
+   "§ 162 Abs. 3 VwGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Wer gegen ein Planfeststellungsvorhaben klagt, muss konkret darlegen, dass eigene abwägungserhebliche Belange betroffen sind; wirtschaftliche Nachteile, die auf bereits bestandskräftige Vorhaben zurückgehen, reichen dafür regelmäßig nicht aus.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-12"
  },
  {
   "gericht": "BVerwG 4. Senat",
