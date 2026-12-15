@@ -339,6 +339,50 @@
   "erfasst": "2026-12-08"
  },
  {
+  "gericht": "BVerwG 9. Senat",
+  "datum": "2026-11-26",
+  "aktenzeichen": "9 VR 14.26, 9 VR 14.26 (9 A 52.26)",
+  "ecli": "ECLI:DE:BVerwG:2026:261126B9VR14.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600697&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:261126B9VR14.26.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Duldung von Baugrunduntersuchungen für Höchstspannungsleitung bei Erbengemeinschaft",
+  "sachverhalt": "Ein Mitglied einer fünfköpfigen Erbengemeinschaft, der Eigentümerin eines Ackergrundstücks ist, wehrt sich im Eilverfahren gegen eine Duldungsanordnung des Regierungspräsidiums. Die Vorhabenträgerin einer Höchstspannungsleitung darf danach auf dem Grundstück für zwölf Wochen eine Rotationskernbohrung und eine schwere Rammsondierung durchführen, einschließlich Nebenarbeiten und Nutzung als Arbeits- und Abstellfläche; für den Fall der Zuwiderhandlung ist jedem Miterben ein Zwangsgeld von 1 000 € angedroht. Der Antragsteller rügt unter anderem fehlende Anhörung und Akteneinsicht, mangelnde Bestimmtheit und Begründung sowie Unverhältnismäßigkeit, und vermutet, dass das ursprünglich vorgesehene Nachbargrundstück (eine Pferdekoppel) aus kollusiven Gründen nicht genutzt wird. Zusätzlich beantragte er die Feststellung der Rechtswidrigkeit der Aktenvorlageverweigerung nach § 99 Abs. 2 VwGO. Das Bundesverwaltungsgericht als Gericht der Hauptsache verwarf den Aktenantrag als unzulässig und lehnte den Antrag auf aufschiebende Wirkung der Klage ab.",
+  "entscheidung": "Der Antrag nach § 99 Abs. 2 Satz 2 VwGO ist unzulässig, weil keine Sperrerklärung der obersten Aufsichtsbehörde vorliegt. Der Antrag auf Anordnung der aufschiebenden Wirkung ist zulässig, aber unbegründet: Das öffentliche Interesse und das Interesse der Beigeladenen überwiegen, da die Duldungsanordnung formell rechtmäßig (hinreichend bestimmt, angehört, ausreichend begründet) und voraussichtlich auch materiell rechtmäßig nach § 44 EnWG ist. Die Einwände gegen das Zwangsgeld sind wegen Verspätung nach § 44 Abs. 4 Satz 2 EnWG ausgeschlossen; Standortalternativen sind im Planfeststellungsverfahren zu klären.",
+  "kurzfassung": "Ein Miterbe einer Erbengemeinschaft wehrte sich im Eilverfahren gegen die behördliche Duldung von Bohrungen und Rammsondierungen für eine Höchstspannungsleitung auf seinem Grundstück. Das Bundesverwaltungsgericht lehnte den Eilantrag ab und verwarf den Aktenvorlageantrag als unzulässig.",
+  "kernaussagen": [
+   "Die Duldung von Vorarbeiten nach § 44 Abs. 1 EnWG ist notwendig, wenn sie zur Ermittlung der Planungsgrundlagen erforderlich ist und in angemessenem Verhältnis zum Ermittlungsinteresse des Vorhabenträgers steht.",
+   "Die Entscheidung über Trassenführung und Maststandorte ist im Planfeststellungsverfahren zu klären; Einwände dagegen sind grundsätzlich dort vorzubringen.",
+   "Ein Miterbe kann nach § 2038 Abs. 1 Satz 2 BGB Rechtsbehelfe gegen staatliche Zugriffe auf Nachlassgegenstände allein erheben."
+  ],
+  "normen": [
+   "§ 44 Abs. 1, Abs. 2 Satz 2, Abs. 3, Abs. 4 EnWG",
+   "§ 99 Abs. 2 VwGO",
+   "§ 80 Abs. 5 VwGO",
+   "§ 2038 Abs. 1 Satz 2 BGB",
+   "§ 37 Abs. 1, § 39 Abs. 1 LVwVfG BW",
+   "§ 28 Abs. 1, § 29 Abs. 1 LVwVfG BW"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Vorhabenträger und Behörden zeigt der Beschluss, dass Duldungsanordnungen nach § 44 EnWG bei konkreter Begründung der Notwendigkeit der Bodenuntersuchungen formell und materiell Bestand haben und Standortkritik auf das Planfeststellungsverfahren verwiesen wird; Eigentümer müssen Zwangsgeld- und Begründungseinwände fristgerecht vorbringen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 2
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "gericht": "BGH 6. Zivilsenat",
   "datum": "2026-11-24",
   "aktenzeichen": "VI ZR 236/24",
@@ -381,6 +425,48 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BGH 6. Strafsenat",
+  "datum": "2026-11-24",
+  "aktenzeichen": "6 StR 562/25",
+  "ecli": "ECLI:DE:BGH:2026:241126B6STR562.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE621092026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:241126B6STR562.25.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Beitragsschaden als Strafzumessungsmaßstab bei Vorenthalten von Sozialabgaben",
+  "sachverhalt": "Der Angeklagte war alleiniger Geschäftsführer einer GmbH, die überwiegend osteuropäische Arbeitnehmer an Bauunternehmen überlies. Er meldete einen Teil der tatsächlich eingesetzten Arbeitnehmer zwischen August 2022 und September 2024 weder bei der Sozialversicherung noch bei der zuständigen Sozialkasse Bau an, sodass die Beiträge nicht gezahlt wurden. Zur Verschleierung von Schwarzlohnzahlungen wurden Scheinrechnungen verschiedener „Servicefirmen“ verwendet, deren Rückzahlung in bar erfolgte. Das Landgericht Hildesheim verurteilte den Angeklagten wegen Vorenthaltens und Veruntreuens von Arbeitsentgelt in 30 Fällen und gewerbsmäßigen Bandenbetrugs in 26 Fällen zu einer Gesamtfreiheitsstrafe von drei Jahren und sechs Monaten. Mit der Revision rügte der Angeklagte im Wesentlichen den Strafausspruch; der Schuldspruch war nicht zu beanstanden.",
+  "entscheidung": "Der BGH hob auf die Revision des Angeklagten die Einzelfreiheitsstrafen in den Fällen 1 bis 26 und 31 bis 56 sowie den Gesamtstrafenausspruch auf und verwies die Sache an eine andere Strafkammer zurück; die weitergehende Revision verwarf er. Tragend war, dass das Landgericht der Strafzumessung versehentlich einen Gesamtschaden von 4.559.054,69 Euro zugrunde gelegt hatte, obwohl es den Beitragsschaden in den Urteilsgründen nur mit 2.000.622,17 Euro bemessen hatte. Da nicht auszuschließen war, dass bei dem tatsächlich geringeren Betragsschaden mildere Einzelstrafen verhängt worden wären, entzog die Aufhebung der Einzelstrafen auch der Gesamtstrafe die Grundlage.</entscheidung>\n<parameter name=\"kurzfassung\">Ein Arbeitgeber hatte Sozialversicherungs- und Sozialkassenbeiträge nicht abgeführt und wurde dafür strafrechtlich verurteilt. Der BGH hob den Strafausspruch auf, weil das Landgericht bei der Strafzumessung einen falschen, zu hohen Beitragsschaden zugrunde gelegt hatte.",
+  "kurzfassung": "Der Angeklagte war alleiniger Geschäftsführer einer GmbH, die überwiegend osteuropäische Arbeitnehmer an Bauunternehmen überlies",
+  "kernaussagen": [
+   "Der Schuldumfang beim Vorenthalten von Sozialversicherungs- und Sozialkassenbeiträgen richtet sich nach der Höhe der vorenthaltenen Beiträge und ist ein bestimmender Strafzumessungsgesichtspunkt.",
+   "Wird der Strafzumessung versehentlich ein höherer als der tatsächlich festgestellte Beitragsschaden zugrunde gelegt, kann dies zur Aufhebung der Einzelstrafen führen.",
+   "Die Aufhebung von Einzelstrafen entzieht der darauf gebildeten Gesamtfreiheitsstrafe die Grundlage."
+  ],
+  "normen": [
+   "§ 266a StGB",
+   "§ 353 Abs. 2 StPO",
+   "§ 349 Abs. 2 StPO",
+   "§ 349 Abs. 4 StPO"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Arbeitgeber und Berater zeigt die Entscheidung, dass nicht abgeführte Sozialabgaben strafrechtlich zu Lasten des Verantwortlichen gehen und dass die Höhe des Beitragsschadens das Strafmaß maßgeblich prägt, weshalb dessen korrekte Berechnung im Verfahren entscheidend ist.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
  },
  {
   "gericht": "EuGH",
@@ -806,6 +892,51 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BVerwG 4. Senat",
+  "datum": "2026-11-06",
+  "aktenzeichen": "4 B 11.25",
+  "ecli": "ECLI:DE:BVerwG:2026:061126B4B11.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600695&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:061126B4B11.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Rücknahme einer Außenbereichsgenehmigung: Keine Revisionszulassung",
+  "sachverhalt": "Die Beklagte, eine Bauaufsichtsbehörde, hatte dem Kläger Baugenehmigungen für einen Löschwasserteich und eine Einfriedung im Außenbereich erteilt und diese später zurückgenommen. Die Anlagen seien bauplanungsrechtlich unzulässig, da sie keinem landwirtschaftlichen Betrieb dienten und nicht privilegiert seien. Der Kläger wehrte sich gegen die Rücknahme. Das Oberverwaltungsgericht Niedersachsen hat die Rücknahme als rechtmäßig angesehen und die Revision nicht zugelassen. Der Kläger begehrte mit seiner Beschwerde die Zulassung der Revision wegen grundsätzlicher Bedeutung.",
+  "entscheidung": "Das Bundesverwaltungsgericht hat die Beschwerde gegen die Nichtzulassung der Revision zurückgewiesen. Die Beschwerde genügt schon den Darlegungsanforderungen an die grundsätzliche Bedeutung (§ 133 Abs. 3 Satz 3 VwGO) nicht, da die aufgeworfenen Fragen sich im Revisionsverfahren nicht stellen oder nicht entscheidungserheblich sind. Zudem betreffen einzelne Gründe (Nichtigkeit der Duldung, Ermessensnachholung) entweder nicht fristgerecht geltend gemachte Zulassungsgründe oder bereits geklärte Rechtsfragen; die Kosten trägt der Kläger, der Streitwert beträgt 45 000 €.",
+  "kurzfassung": "Ein Kläger wollte die Revision gegen ein Urteil zur Rücknahme von Baugenehmigungen für einen Löschwasserteich und eine Einfriedung im Außenbereich erzwingen. Das BVerwG hat die Beschwerde zurückgewiesen, weil keine klärungsbedürftige, entscheidungserhebliche Rechtsfrage von grundsätzlicher Bedeutung dargelegt wurde.",
+  "kernaussagen": [
+   "Eine Rechtsfrage, die sich für die Vorinstanz nicht gestellt hat oder auf die diese nicht entscheidend abgestellt hat, kann nicht zur Zulassung der Revision führen.",
+   "Bei kumulativer Mehrfachbegründung muss für jede selbstständig tragende Begründung ein Zulassungsgrund geltend gemacht werden und vorliegen.",
+   "§ 114 Satz 2 VwGO erlaubt das Nachschieben von Ermessenserwägungen während des gesamten verwaltungsgerichtlichen Verfahrens, jedoch nur als Ergänzung einer zumindest ansatzweise vorhandenen Ermessensentscheidung."
+  ],
+  "normen": [
+   "§ 132 Abs. 2 Nr. 1 VwGO",
+   "§ 133 Abs. 3 Satz 3 VwGO",
+   "§ 35 Abs. 1 und 2 BauGB",
+   "§ 48 VwVfG",
+   "§ 114 Satz 2 VwGO",
+   "§ 154 Abs. 2 VwGO",
+   "§ 52 Abs. 1 GKG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Wer Revisionszulassung wegen grundsätzlicher Bedeutung anstrebt, muss für jede tragende Begründung der Vorinstanz fristgerecht eine klärungsbedürftige, entscheidungserhebliche Rechtsfrage darlegen, da nachgeschobene Gründe nach Ablauf der Zweimonatsfrist unbeachtlich sind.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "gericht": "EuGH",
   "datum": "2026-11-05",
   "aktenzeichen": "C-205/25",
@@ -1095,6 +1226,50 @@
   "erfasst": "2026-12-12"
  },
  {
+  "gericht": "BGH 5. Zivilsenat",
+  "datum": "2026-11-05",
+  "aktenzeichen": "V ZB 16/26",
+  "ecli": "ECLI:DE:BGH:2026:051126BVZB16.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE310612026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Ist das Grundbuch im Hinblick auf die Eintragung eines Erwerbers als Wohnungseigentümer unrichtig, weil die vereinbarte Zustimmung zu der Veräußerung fehlt, steht der Anspruch auf Grundbuchberichtigung nur dem veräußernden Wohnungseigentümer zu; infolgedessen ist auch nur dieser im Grundbuchverfahren beschwerdeberechtigt.",
+  "id": "ECLI:DE:BGH:2026:051126BVZB16.26.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Wohnungseigentum: Beschwerdeberechtigung bei fehlender Veräußerungszustimmung",
+  "sachverhalt": "Die Beteiligten zu 1 und 4 bilden eine Gemeinschaft der Wohnungseigentümer. Nach der Teilungserklärung bedarf die Veräußerung eines Wohnungseigentums der Zustimmung des Verwalters. Ein Wohnungseigentümer verkaufte sein Wohnungseigentum notariell an ein Ehepaar und erklärte dabei zugleich als Verwalter die Zustimmung zu dieser Veräußerung. Das Grundbuchamt wies den Umschreibungsantrag zurück, weil die Verwalterzustimmung wegen eines Insichgeschäfts nach § 181 BGB unwirksam sei; das Oberlandesgericht hob diese Entscheidung auf und wies das Grundbuchamt an, den Antrag nicht aus diesen Gründen zurückzuweisen. Gegen diesen Beschluss wandte sich eine weitere Wohnungseigentümerin mit der zugelassenen Rechtsbeschwerde und beantragte Prozesskostenhilfe.",
+  "entscheidung": "Der BGH hat die Rechtsbeschwerde als unzulässig verworfen und den Antrag auf Prozesskostenhilfe abgelehnt, weil es an der Beschwerdeberechtigung der Wohnungseigentümerin fehlt. Ist das Grundbuch unrichtig, weil die vereinbarte Veräußerungszustimmung fehlt, steht der Berichtigungsanspruch nach § 894 BGB nur dem veräußernden Wohnungseigentümer zu, da die übrigen Wohnungseigentümer und die GdWE kein dingliches Recht am Wohnungseigentum des Veräußernden haben. Der Rechtsschutz dieser Personen erfolgt auf anderem Weg, etwa über eine Feststellungsklage oder die Aufforderung an den Veräußerer.",
+  "kurzfassung": "Der BGH entschied, dass eine nicht veräußernde Wohnungseigentümerin gegen die Grundbucheintragung eines Erwerbers nicht beschwerdeberechtigt ist, wenn die Verwalterzustimmung zur Veräußerung fehlt. Nur der veräußernde Wohnungseigentümer kann den Grundbuchberichtigungsanspruch geltend machen, weshalb die Rechtsbeschwerde als unzulässig verworfen wurde.",
+  "kernaussagen": [
+   "Ist das Grundbuch wegen fehlender vereinbarter Veräußerungszustimmung unrichtig, steht der Anspruch aus § 894 BGB nur dem veräußernden Wohnungseigentümer zu.",
+   "Nur wer einen Grundbuchberichtigungsanspruch geltend machen könnte, ist im Grundbuchverfahren beschwerdeberechtigt.",
+   "Die Verfügungsbeschränkung nach § 12 WEG verleiht den übrigen Wohnungseigentümern und der GdWE kein dingliches Recht am Miteigentumsanteil des Veräußernden."
+  ],
+  "normen": [
+   "§ 12 WEG",
+   "§ 894 BGB",
+   "§ 71 GBO",
+   "§ 78 GBO",
+   "§ 22 GBO",
+   "§ 181 BGB"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Nicht veräußernde Wohnungseigentümer und die GdWE können sich gegen eine fehlerhafte Umschreibung im Grundbuchverfahren regelmäßig nicht wehren und sollten stattdessen den Veräußerer zur Geltendmachung auffordern oder eine Feststellungsklage erheben.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "gericht": "BGH 8. Zivilsenat",
   "datum": "2026-11-04",
   "aktenzeichen": "VIII ZR 80/26",
@@ -1136,6 +1311,50 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BVerwG 4. Senat",
+  "datum": "2026-11-04",
+  "aktenzeichen": "4 B 4.26",
+  "ecli": "ECLI:DE:BVerwG:2026:041126B4B4.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600674&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:041126B4B4.26.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Bauvorbescheid: Rücksichtnahme beim Einfügen nach § 34 BauGB",
+  "sachverhalt": "Die Klägerin wollte ein Bauvorhaben im unbeplanten Innenbereich verwirklichen und stellte dazu eine Bauvoranfrage, die nur die Art der baulichen Nutzung betraf, die Auswirkungen des Vorhabens auf die Nachbarschaft jedoch ausklammerte. Die zuständige Behörde und die Vorinstanz sahen die Frage als nicht prüffähig an, weil sich die bauplanungsrechtliche Zulässigkeit nach § 34 Abs. 1 BauGB ohne Prüfung des Rücksichtnahmegebots nicht beantworten lasse. Das Sächsische Oberverwaltungsgericht ließ die Revision nicht zu. Die Klägerin begehrte mit der Nichtzulassungsbeschwerde die Zulassung der Revision wegen grundsätzlicher Bedeutung. Sie hielt mehrere Fragen zum Verhältnis von Rücksichtnahmegebot, Vorbescheid und Baugenehmigungsverfahren für klärungsbedürftig.",
+  "entscheidung": "Das Bundesverwaltungsgericht hat die Beschwerde zurückgewiesen und die Revision nicht zugelassen; die Klägerin trägt die Kosten. Die aufgeworfenen Fragen seien nicht klärungsbedürftig im Sinne von § 132 Abs. 2 Nr. 1 VwGO, weil die Frage, ob ein Bauvorbescheid mit ausgeklammerten Teilen prüffähig ist, nach Landesrecht (§ 75 Satz 1 SächsBO) zu beurteilen sei und die Anwendung der bundesrechtlichen Rechtsprechung zu § 34 Abs. 1 BauGB nur eine Frage der zutreffenden Anwendung, nicht der Klärung, darstelle. Divergierende Auffassungen der Obergerichte zum Landesrecht begründeten keinen revisiblen Klärungsbedarf.",
+  "kurzfassung": "Eine Klägerin wollte per Bauvoranfrage die Art der baulichen Nutzung klären, ohne das Rücksichtnahmegebot einzubeziehen. Das BVerwG wies ihre Nichtzulassungsbeschwerde zurück, weil die Fragen nach sächsischem Landesrecht zu beantworten seien und keinen revisiblen Klärungsbedarf aufwürfen.",
+  "kernaussagen": [
+   "Ob ein Bauvorbescheid mit ausgeklammerten Vorhabenteilen prüffähig ist, bestimmt sich ausschließlich nach Landesrecht und ist im Revisionsverfahren nicht klärungsbedürftig.",
+   "Das Rücksichtnahmegebot geht im Tatbestandsmerkmal des Einfügens nach § 34 Abs. 1 BauGB auf, ist also bei der Prüfung der Art der Nutzung zu berücksichtigen, soweit es bodenrechtlich beachtliche Spannungen betrifft.",
+   "Eine Nichtzulassungsbeschwerde kann nicht darauf gestützt werden, die Vorinstanz habe Rechtsprechung des Bundesverwaltungsgerichts unrichtig angewandt, weil dies eine Frage der Anwendung und nicht der Klärung ist."
+  ],
+  "normen": [
+   "§ 34 Abs. 1 BauGB",
+   "§ 132 Abs. 2 Nr. 1 VwGO",
+   "§ 75 Satz 1 SächsBO",
+   "§ 133 Abs. 3 Satz 3 VwGO",
+   "§ 137 Abs. 1 VwGO",
+   "§ 30 BauGB i. V. m. §§ 2 - 11 BauNVO"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Bauherren und Berater sollten Bauvoranfragen so formulieren, dass sie das Rücksichtnahmegebot mit umfassen, da Teilanfragen nach Landesrecht als nicht prüffähig gelten können; eine Nichtzulassungsbeschwerde wegen Divergenzen zwischen Obergerichten bietet dafür keine Erfolgsaussicht.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-15"
  },
  {
   "id": "EuGH-GA-C-250-25",
@@ -2599,6 +2818,53 @@
   "erfasst": "2026-12-12"
  },
  {
+  "gericht": "BSG 11. Senat",
+  "datum": "2026-10-07",
+  "aktenzeichen": "B 11 AL 11/26 B",
+  "ecli": "ECLI:DE:BSG:2026:071026BB11AL1126B0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE138901213&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:071026BB11AL1126B0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Zurückverweisung bei Entscheidung ohne mündliche Verhandlung im LSG",
+  "sachverhalt": "Der Kläger, der bis August 2022 als Gabelstaplerfahrer beschäftigt war, wurde nach unentschuldigten Fehlzeiten fristlos gekündigt und meldete sich im Oktober 2022 arbeitslos. Die Agentur für Arbeit bewilligte Arbeitslosengeld erst ab Ende Oktober 2022 und stellte eine zwölfwöchige Sperrzeit wegen Arbeitsaufgabe fest, die die Anspruchsdauer um 100 Tage minderte. Widerspruch und Klage blieben erfolglos. Das Landessozialgericht wies die Berufung des im Berufungsverfahren nicht anwaltlich vertretenen Klägers durch Beschluss ohne mündliche Verhandlung zurück, obwohl der Kläger auf Aufklärungsdefizite hingewiesen, ein Beweisangebot unterbreitet und um einen Termin gebeten hatte. Die Revision ließ das LSG nicht zu.",
+  "entscheidung": "Das BSG gewährte dem Kläger Wiedereinsetzung in die Fristen der Nichtzulassungsbeschwerde und hob den Beschluss des LSG auf, um die Sache zurückzuverweisen. Das LSG hat den gesetzlichen Richter verletzt (Art. 101 Abs. 1 S. 2 GG), weil die Voraussetzungen des § 153 Abs. 4 SGG nicht vorlagen: Angesichts der Aufklärungshinweise, des Beweisangebots und des übergangenen Sachvortrags zur Bereitschaftspflicht war ein Verzicht auf die mündliche Verhandlung eine grobe Ermessensfehlentscheidung. Dieser Besetzungsfehler gilt nach § 202 S. 1 SGG iVm § 547 Nr. 1 ZPO ohne Kausalitätsprüfung als entscheidungserheblich.",
+  "kurzfassung": "Ein Arbeitslosengeld-Empfänger wehrte sich gegen eine Sperrzeit wegen Arbeitsaufgabe, nachdem das Landessozialgericht seine Berufung ohne mündliche Verhandlung zurückgewiesen hatte. Das Bundessozialgericht hob den Beschluss auf und verwies die Sache zurück, weil das Ermessen des LSG für das vereinfachte Verfahren fehlerhaft ausgeübt wurde.",
+  "kernaussagen": [
+   "Ein Beschluss nach § 153 Abs. 4 SGG ohne mündliche Verhandlung ist fehlerhaft, wenn das Berufungsgericht eine grobe Fehleinschätzung trifft, etwa weil der Kläger Aufklärungsdefizite rügt und ein Beweisangebot unterbreitet.",
+   "Eine nicht vorschriftsmäßige Besetzung des LSG (hier durch Berufsrichter statt ehrenamtlicher Richter) verletzt Art. 101 Abs. 1 S. 2 GG und begründet einen Verfahrensmangel, ohne dass es auf Kausalität ankommt.",
+   "Das Gericht muss den Sachverhalt von Amts wegen aufklären (§ 103 SGG) und den Beteiligten rechtliches Gehör gewähren (§ 128 Abs. 2 SGG); übergangener Sachvortrag kann dies verletzen."
+  ],
+  "normen": [
+   "§ 153 Abs 4 SGG",
+   "§ 160 Abs 2 Nr 3 SGG",
+   "§ 160a Abs 5 SGG",
+   "§ 33 Abs 1 S 1 SGG",
+   "§ 103 SGG",
+   "§ 128 Abs 2 SGG",
+   "§ 202 S 1 SGG",
+   "§ 547 Nr 1 ZPO",
+   "Art. 101 Abs. 1 S. 2 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Sozialgerichte und Berater sollten bei Anhörungen zum Verzicht auf mündliche Verhandlung nach § 153 Abs. 4 SGG besonders bei nicht anwaltlich vertretenen Beteiligten prüfen, ob Aufklärungsrügen und Beweisangebote eine mündliche Verhandlung erfordern, da fehlerhafte Beschlüsse über die Nichtzulassungsbeschwerde aufgehoben werden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "id": "OLGF-11U2-26",
   "gericht": "OLG Frankfurt am Main",
   "datum": "2026-10-01",
@@ -2806,6 +3072,50 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BFH 8. Senat",
+  "datum": "2026-09-29",
+  "aktenzeichen": "VIII R 35/24",
+  "ecli": "ECLI:DE:BFH:2026:B.290926.VIIIR35.24.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=STRE202610237&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Rechtsanwälte als Berufsgeheimnisträger sind berechtigt, in einem Fahrtenbuch nach § 6 Abs. 1 Nr. 4 Satz 3 des Einkommensteuergesetzes zur Wahrung der berufsrechtlichen Verschwiegenheitspflicht einzelne Informationen zu Fahrtzielen, aufgesuchten Personen und Anlass der beruflichen Fahrt zu neutralisieren, soweit der Schutz der Identität des Mandanten und die Tatsache seiner Beratung dies im Einzelfall erfordern. 2. Ob fehlende Angaben oder Schwärzungen im Fahrtenbuch eines Rechtsanwalts im Einzelfall über das zulässige Maß hinausgehen, ist grundsätzlich nicht vollständig überprüfbar und bedarf deshalb auch keiner umfassenden Sachaufklärung, unterliegt aber zumindest einer Plausibilitätskontrolle durch das Finanzgericht als Tatsachengericht.",
+  "id": "ECLI:DE:BFH:2026:B.290926.VIIIR35.24.0",
+  "gebiete": [
+   "datenschutz"
+  ],
+  "titel": "Fahrtenbuch eines Rechtsanwalts: Schwärzungen und Nichtigkeit der Steuerbescheide",
+  "sachverhalt": "Ein als Rechtsanwalt tätiger Kläger nutzte einen Pkw beruflich und privat, wobei die berufliche Nutzung mehr als 50 % ausmachte. Das Finanzamt setzte die private Pkw-Nutzung für 2017 nach der 1 %-Regelung an, weil er kein ordnungsgemäßes Fahrtenbuch vorlegte. Der Kläger reichte ein Fahrtenbuch ein, in dem die Zielangaben und Anlässe der beruflichen Fahrten unter Verweis auf die anwaltliche Verschwiegenheitspflicht geschwärzt waren; das Finanzamt wies die Einsprüche durch Einspruchsentscheidung vom 01.06.2021 zurück und verlangte für die Folgejahre ein ungeschwärztes Fahrtenbuch. Mit der Nichtigkeitsfeststellungsklage und hilfsweise der Anfechtungsklage verfolgte der Kläger die Nichtigkeit der Bescheide sowie die Berücksichtigung der erklärten Privatnutzung. Das Finanzgericht wies beide Klagen ab und sah keine Nichtigkeit nach § 125 AO sowie keine Ordnungsmäßigkeit des geschwärzten Fahrtenbuchs.",
+  "entscheidung": "Der BFH hat die Revision der Kläger als unbegründet zurückgewiesen. Die Steuerbescheide und Einspruchsentscheidungen sind nicht nach § 125 Abs. 2 Nr. 3 AO nichtig, weil der Verwaltungsakt selbst keine Straftat oder Ordnungswidrigkeit verlangt, und auch nicht nach § 125 Abs. 1 AO, weil kein besonders schwerwiegender, offenkundiger Fehler vorliegt. Der Senat hat offengelassen, ob die DSGVO im Finanzgerichtsverfahren anwendbar ist, da mit den Schwärzungen keine personenbezogenen Daten verarbeitet wurden. Die Kläger müssen die Kosten tragen.",
+  "kurzfassung": "Ein Rechtsanwalt wollte ein Fahrtenbuch mit geschwärzten Mandantenangaben vorlegen und daraus die Nichtigkeit der Steuerbescheide ableiten, weil das Finanzamt ein ungeschwärztes Fahrtenbuch verlangte. Der BFH wies die Revision zurück: Die Bescheide sind nicht nichtig, und die Schwärzungen sind im Rahmen einer Plausibilitätskontrolle durch das Finanzgericht zu prüfen.",
+  "kernaussagen": [
+   "Ein Verwaltungsakt ist nach § 125 Abs. 2 Nr. 3 AO nur nichtig, wenn er selbst die Begehung einer rechtswidrigen, straf- oder bußgeldbewehrten Tat verlangt.",
+   "Rechtsanwälte dürfen im Fahrtenbuch nach § 6 Abs. 1 Nr. 4 Satz 3 EStG zur Wahrung der Verschwiegenheitspflicht einzelne Angaben zu Fahrtzielen, aufgesuchten Personen und Anlass neutralisieren, soweit dies im Einzelfall zum Schutz der Mandantenidentität erforderlich ist.",
+   "Ob Schwärzungen über das zulässige Maß hinausgehen, unterliegt zumindest einer Plausibilitätskontrolle durch das Finanzgericht als Tatsachengericht."
+  ],
+  "normen": [
+   "§ 6 Abs. 1 Nr. 4 Satz 2 und 3 EStG",
+   "§ 125 Abs. 1, Abs. 2 Nr. 3, Abs. 4 AO",
+   "§ 203 Abs. 1 Nr. 3, Abs. 3 Satz 1 StGB",
+   "Art. 83 Abs. 5 Buchst. a DSGVO",
+   "Art. 4 Nr. 1 DSGVO",
+   "§ 76 Abs. 1 Satz 1 FGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Berufsgeheimnisträger wie Rechtsanwälte bleibt die Fahrtenbuchmethode mit mandantenbezogenen Schwärzungen möglich, doch das Finanzgericht prüft deren Umfang auf Plausibilität, und umfangreiche Schwärzungen können gegen die Ordnungsmäßigkeit sprechen, sodass Berater Fahrtenbücher frühzeitig nachvollziehbar führen und die Schwärzungen begründen sollten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 2,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
  },
  {
   "gericht": "BGH 5. Zivilsenat",
@@ -4389,6 +4699,47 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BGH 7. Zivilsenat",
+  "datum": "2026-07-22",
+  "aktenzeichen": "VII ZR 128/25",
+  "ecli": "ECLI:DE:BGH:2026:220726BVIIZR128.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE601272026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:220726BVIIZR128.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Bauverzögerungsschaden: Substantiierte Bestreitung der Schadenshöhe muss berücksichtigt werden",
+  "sachverhalt": "Ein Bauleistungsversicherer nimmt ein Mitglied einer Arbeitsgemeinschaft für Spezialtiefbau im Wege des Regresses in Anspruch, nachdem er einer Generalübernehmerin Sanierungskosten für beschädigte Gewindestäbe einer Baugrube sowie einen Unterbrechungsschaden wegen verlängerter Bauzeit erstattet hatte. Die Beklagte, die den Aushub ausführte, soll die Stäbe durch zu tiefen Aushub beschädigt haben, während sie die Ursache in einem zu hohen Einbau durch einen anderen ARGE-Gesellschafter sieht. Die Beklagte übernahm nach einer Sitzung im Dezember 2014 die Sanierung und ließ sie durch Drittunternehmen ausführen. Das Landgericht wies die Klage ab; das Berufungsgericht verurteilte die Beklagte antragsgemäß zur Zahlung von 771.442,95 € nebst Zinsen. Die Beklagte rügte im Nichtzulassungsbeschwerdeverfahren insbesondere, dass das Berufungsgericht ihr Bestreiten der Höhe des Verzögerungsschadens übergangen habe.",
+  "entscheidung": "Der BGH gibt der Nichtzulassungsbeschwerde teilweise statt und hebt das Berufungsurteil im Kostenpunkt sowie hinsichtlich der Verurteilung zur Zahlung von 53.140 € nebst Zinsen auf, weil das Berufungsgericht den Anspruch auf rechtliches Gehör (Art. 103 Abs. 1 GG) verletzt hat. Das Gericht hatte die Höhe des Unterbrechungsschadens allein aus der Versicherungsleistung abgeleitet, ohne sich mit dem substantiierten Bestreiten der Beklagten auseinanderzusetzen, und dies war entscheidungserheblich. Die Sache wird insoweit an das Berufungsgericht zurückverwiesen; im Übrigen wird die Beschwerde zurückgewiesen.",
+  "kurzfassung": "Ein Bauleistungsversicherer verlangte im Regress von einem Arbeitsgemeinschaftspartner rund 771.000 € für Sanierungskosten an beschädigten Gewindestäben und einen Verzögerungsschaden. Der BGH hob das Berufungsurteil wegen Verletzung des rechtlichen Gehörs teilweise auf, weil das Berufungsgericht das Bestreiten der Schadenshöhe des Verzögerungsschadens nicht beschieden hatte.",
+  "kernaussagen": [
+   "Das Gericht muss den wesentlichen Kern des Parteivorbringens erfassen und, soweit er eine zentrale Frage betrifft, in den Gründen bescheiden.",
+   "Bestreitet eine Partei die Höhe eines Verzögerungsschadens, darf das Gericht nicht allein aus einer Versicherungsleistung auf die Schadenshöhe schließen, ohne sich mit dem Bestreiten auseinanderzusetzen."
+  ],
+  "normen": [
+   "Art. 103 Abs. 1 GG",
+   "§ 544 Abs. 9 ZPO",
+   "§ 544 Abs. 6 Satz 2 ZPO",
+   "§ 86 Abs. 1 Satz 1 VVG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Bei Regressklagen von Versicherern im Bauvertrags-Kontext sollten Beklagte die Höhe von Folgeschäden wie Bauzeitverzögerungen ausdrücklich und substantiiert bestreiten, da die Versicherungsleistung allein den Schaden nicht belegt und ein Übergehen des Bestreitens zur Aufhebung führen kann.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "gericht": "BVerwG 9. Senat",
   "datum": "2026-07-15",
   "aktenzeichen": "9 B 10.25",
@@ -4684,6 +5035,53 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BGH 8. Zivilsenat",
+  "datum": "2026-07-07",
+  "aktenzeichen": "VIII ZR 277/25",
+  "ecli": "ECLI:DE:BGH:2026:070726BVIIIZR277.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE610762026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:070726BVIIIZR277.25.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Eigenbedarfskündigung: Sachverständigenbeweis bei drohender Suizidalität des Mieters",
+  "sachverhalt": "Die Beklagten bewohnen seit 2004 eine Wohnung der Kläger in einem Mehrfamilienhaus; seit 2021 lebt zudem die 1936 geborene Mutter einer Beklagten dort. Die Kläger kündigten im Mai 2022 wegen Eigenbedarfs zum 31. Januar 2023, woraufhin sich die Beklagten auf Härtegründe nach § 574 Abs. 1 BGB beriefen. Das Amtsgericht gab der Räumungsklage statt, das Landgericht wies die Berufung zurück und ließ die Revision nicht zu. Die Beklagten verfolgen mit der Nichtzulassungsbeschwerde die Abweisung der Klage weiter; sie rügen insbesondere, das Berufungsgericht habe trotz substantiierter ärztlicher Stellungnahmen zur Demenz, Depression und Suizidalität der Mutter kein Sachverständigengutachten eingeholt.",
+  "entscheidung": "Der BGH hat der Nichtzulassungsbeschwerde im Umfang der Härteregelung der §§ 574 ff. BGB stattgegeben, die Entscheidung insoweit aufgehoben und zurückverwiesen; im Übrigen wurde die Beschwerde zurückgewiesen. Das Berufungsgericht hat Art. 103 Abs. 1 GG verletzt, weil es bei hinreichend substantiiertem Vortrag zu einer drohenden schwerwiegenden Gesundheitsgefahr durch einen erzwungenen Umzug ohne Sachverständigengutachten entschieden hat. Die Annahme, die Suizidalitätsbehauptung sei durch eine Äußerung der Beklagten zu 1 widerlegt, trägt nicht, da sich diese Äußerung auf einen anderen Zeitraum bezog und widersprüchlicher Vortrag nur bei der Beweiswürdigung, nicht zur Beweisvermeidung, berücksichtigt werden darf.",
+  "kurzfassung": "Im Streit um eine Eigenbedarfskündigung verlangten Mieter Fortsetzung des Mietverhältnisses wegen gesundheitlicher Härte einer 90-jährigen Mitbewohnerin. Der BGH hob das Berufungsurteil insoweit auf, weil die Tatsacheninstanzen bei substantiiertem Vortrag ein Sachverständigengutachten hätten einholen müssen.",
+  "kernaussagen": [
+   "Machen Mieter für den Fall eines erzwungenen Wohnungswechsels hinreichend substantiiert schwerwiegende Gesundheitsgefahren geltend, müssen sich die Tatsacheninstanzen regelmäßig mittels Sachverständigengutachten ein genaues Bild von den gesundheitlichen Folgen verschaffen.",
+   "Ein möglicherweise widersprüchlicher Parteivortrag rechtfertigt es nicht, den angebotenen Beweis nicht zu erheben; er kann allenfalls bei der Beweiswürdigung berücksichtigt werden.",
+   "Eine Äußerung des Mieters zu einem früheren Zeitpunkt über einen freiwilligen Auszug belegt nicht, welche gesundheitlichen Folgen ein erzwungener Auszug zum Zeitpunkt der letzten mündlichen Verhandlung hätte."
+  ],
+  "normen": [
+   "§ 574 Abs. 1 Satz 1 BGB",
+   "§ 574 BGB",
+   "§ 574a BGB",
+   "§ 573 Abs. 2 Nr. 2 BGB",
+   "Art. 103 Abs. 1 GG",
+   "Art. 2 Abs. 2 Satz 1 GG",
+   "§ 144 ZPO",
+   "§ 544 Abs. 9 ZPO",
+   "§ 138 Abs. 1 ZPO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Vermieter und Berater müssen bei Eigenbedarfsklagen mit Härteeinwand damit rechnen, dass substantiiert vorgetragene schwere Gesundheitsgefahren nur durch Sachverständigengutachten entkräftet werden können, und dürfen sich nicht auf widersprüchliche Äußerungen der Mieter stützen, um Beweise zu vermeiden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "gericht": "BSG 5. Senat",
   "datum": "2026-07-02",
   "aktenzeichen": "B 5 R 13/24 R",
@@ -4819,6 +5217,53 @@
    "baurecht": 2
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BGH 8. Zivilsenat",
+  "datum": "2026-07-01",
+  "aktenzeichen": "VIII ZR 4/23",
+  "ecli": "ECLI:DE:BGH:2026:010726UVIIIZR4.23.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE606952026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:010726UVIIIZR4.23.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Unwirksame Vermieterkündigung: Keine Schadensersatzpflicht bei Formmangel der Kirchengemeinde",
+  "sachverhalt": "Eine evangelische Kirchengemeinde verlangte von ihrer Mieterin die Räumung von Wohnungen und einem Büroraum auf einem kirchlichen Gelände in Berlin. Die Kündigungen wegen Zahlungsverzugs und wegen Verstößen gegen Nebenpflichten wurden von Rechtsanwälten im Namen der Gemeinde erklärt, deren Vollmacht zwar von der stellvertretenden Gemeindekirchenratsvorsitzenden unterzeichnet, aber nicht mit dem Siegel der Gemeinde versehen war. Weitere Kündigungen wurden wegen einer Internetseite der Mieterin mit herabsetzenden Äußerungen über die Kirche und einzelne Gemeindemitglieder ausgesprochen. Die Mieterin erhob Widerklage auf Freistellung von Anwaltskosten aus einer Honorarvereinbarung, Verdienstausfall, Schmerzensgeld und Feststellung weiterer Schadensersatzpflicht. Das Berufungsgericht wies die Widerklage ab, weil weder vertragliche noch deliktische Haftung bestehe. Die Revision blieb ohne Erfolg.",
+  "entscheidung": "Der BGH hat die Revision zurückgewiesen. Die Kündigungen mit der mangelhaften Vollmacht sind zwar unwirksam, begründen aber keine Schadensersatzpflicht, weil es sich nur um einen formellen Mangel ohne Verletzung einer mietvertraglichen Nebenpflicht handelt und die Kündigung materiell auf einen Kündigungsgrund nach § 543 BGB gestützt werden konnte. Eine sittenwidrige vorsätzliche Schädigung (§ 826 BGB) lag nicht vor, und die geltend gemachten Anwalts- und Verdienstausfallkosten sind nicht ersatzfähig, da sie allein die prozessuale Rechtsverteidigung betreffen.",
+  "kurzfassung": "Eine Kirchengemeinde kündigte ihrer Mieterin wegen Zahlungsverzugs und Pflichtverletzungen, die Vollmacht der Kündigenden war jedoch nicht gesiegelt und daher unwirksam. Der BGH entschied, dass daraus kein Schadensersatzanspruch der Mieterin für Anwalts- und Verdienstausfallkosten oder Schmerzensgeld folgt.",
+  "kernaussagen": [
+   "Eine vertragliche Nebenpflicht des Vermieters, den Ausspruch einer nur aus formellen Gründen unwirksamen Kündigung zu unterlassen, besteht nicht.",
+   "Ein Vermieter haftet auf Schadensersatz wegen einer unwirksamen Kündigung nur, wenn er schuldhaft ohne Kündigungsgrund kündigt oder sittenwidrig und vorsätzlich handelt.",
+   "Kosten, die allein durch die prozessuale Abwehr eines Räumungsanspruchs entstehen, sind nicht als materieller Schaden erstattungsfähig, da die Rechtswahrung dem eigenen Pflichtenkreis der Partei zuzurechnen ist."
+  ],
+  "normen": [
+   "§ 280 Abs. 1 S. 1 BGB",
+   "§ 241 Abs. 2 BGB",
+   "§ 543 Abs. 1 BGB",
+   "§ 823 Abs. 1 BGB",
+   "§ 823 Abs. 2 BGB",
+   "§ 826 BGB",
+   "§ 249 Abs. 1 BGB",
+   "§ 179 Abs. 1 BGB",
+   "Art. 24 Abs. 2 GO-EKBO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Vermieter sollten Kündigungen auf Vollmachten mit ordnungsgemäßer Vertretungsbefugnis stützen, da ein formeller Mangel allein meist keine Schadensersatzpflicht auslöst, sofern ein materieller Kündigungsgrund besteht; Mieter können Prozesskosten aus Honorarvereinbarungen nur eingeschränkt erstattet verlangen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
  },
  {
   "gericht": "BFH 9. Senat",
@@ -4981,6 +5426,50 @@
   "redaktionell": true
  },
  {
+  "gericht": "BGH 2. Zivilsenat",
+  "datum": "2026-06-23",
+  "aktenzeichen": "II ZB 12/25",
+  "ecli": "ECLI:DE:BGH:2026:230626BIIZB12.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE601392026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:230626BIIZB12.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Drittelbeteiligung: Keine wechselseitige Zurechnung von Gemeinschaftsbetriebs-Arbeitnehmern",
+  "sachverhalt": "Der Betriebsrat einer Konzerngesellschaft beantragte die Feststellung, dass der Aufsichtsrat der Antragsgegnerin nach dem Drittelbeteiligungsgesetz zu einem Drittel aus Arbeitnehmern bestehen müsse. Die Antragsgegnerin, zunächst eine Aktiengesellschaft und später eine SE, ist durch einen Beherrschungsvertrag mit der Konzernobergesellschaft und über einen Gewinnabführungsvertrag mit einer Schwestergesellschaft verbunden. Sie selbst beschäftigt rund 80 Arbeitnehmer, die Konzernobergesellschaft rund 290, die übrigen beiden Konzerngesellschaften jeweils rund 400; der Aufsichtsrat ist ausschließlich mit Anteilseignervertretern besetzt. Das Landgericht wies den Antrag zurück, ebenso das Beschwerdegericht, das die Rechtsbeschwerde nur beschränkt zuließ. Der Antragsteller verfolgte sein Begehren mit der Rechtsbeschwerde weiter.",
+  "entscheidung": "Der BGH hat die Rechtsbeschwerde zurückgewiesen. Eine wechselseitige Zurechnung der Arbeitnehmer von Gemeinschaftsbetriebs-Partnern für den Schwellenwert des § 1 Abs. 1 DrittelbG kommt nicht in Betracht, weil der Wortlaut auf die Arbeitnehmer der Aktiengesellschaft abstellt, die Gesetzesmaterialien nichts Gegenteiligen hergeben und § 2 Abs. 2 DrittelbG die Zurechnung unternehmensfremder Arbeitnehmer nur bei Beherrschungsvertrag oder Eingliederung zulässt. Diese gesetzgeberische Begrenzung würde durch eine Gemeinschaftsbetriebs-Zurechnung umgangen. Die Antragsgegnerin bleibt damit unter dem Schwellenwert von 500 Arbeitnehmern und ist mitbestimmungsfrei.</entscheidung>\n<parameter name=\"kurzfassung\">Der BGH musste klären, ob die Arbeitnehmer eines Gemeinschaftsbetriebs für den Schwellenwert des DrittelbG wechselseitig zuzurechnen sind, was über die Drittelbeteiligung im Aufsichtsrat einer Konzerngesellschaft entscheidet. Das Gericht verneint dies; die Gesellschaft bleibt mit rund 80 eigenen Arbeitnehmern unter der 500er-Schwelle und damit mitbestimmungsfrei.</kurzfassung>\n<parameter name=\"kernaussagen\">[\"Die Arbeitnehmer eines Gemeinschaftsbetriebs sind für die Schwellenwerte des § 1 Abs. 1 DrittelbG nicht wechselseitig zuzurechnen.\", \"§ 2 Abs. 2 DrittelbG lässt die Zurechnung unternehmensfremder Arbeitnehmer nur bei Beherrschungsvertrag oder Eingliederung zu und ist insoweit eine abschließende Begrenzung.\", \"Die Zurechnung im Rahmen des Wahlrechts (§ 5 DrittelbG) und die Schwellenwertermittlung (§ 1 DrittelbG) sind im Normenkontext getrennt zu beurteilen.\"]",
+  "kurzfassung": "Der Betriebsrat einer Konzerngesellschaft beantragte die Feststellung, dass der Aufsichtsrat der Antragsgegnerin nach dem Drittelbeteiligungsgesetz zu einem Drittel aus Arbeitnehmern bestehen müsse",
+  "kernaussagen": [],
+  "normen": [
+   "§ 1 Abs. 1 DrittelbG",
+   "§ 2 Abs. 2 DrittelbG",
+   "§ 3 Abs. 1 DrittelbG",
+   "§ 5 Abs. 3 S. 1 DrittelbG",
+   "§ 1 Abs. 1 S. 2 BetrVG",
+   "§ 5 Abs. 1 BetrVG",
+   "§ 21 SEBG",
+   "§ 99 Abs. 1 AktG",
+   "§ 291 Abs. 1 AktG",
+   "§ 14 Abs. 2 S. 5 und 6 AÜG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Konzerne mit Gemeinschaftsbetrieben sollten für die DrittelbG-Schwelle nur die Arbeitnehmer der jeweiligen Gesellschaft bzw. nach § 2 Abs. 2 DrittelbG zurechenbare Konzernarbeitnehmer berücksichtigen, da eine Gemeinschaftsbetriebs-Zurechnung nach dieser Entscheidung nicht trägt; die Frage bleibt in Literatur und Rechtsprechung umstritten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
+ },
+ {
   "id": "EuGH-C-484-24",
   "gericht": "EuGH",
   "datum": "2026-06-18",
@@ -5095,6 +5584,50 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 7. Senat",
+  "datum": "2026-05-26",
+  "aktenzeichen": "7 B 17.25, 7 B 17.25 (7 C 3.26)",
+  "ecli": "ECLI:DE:BVerwG:2026:260526B7B17.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600357&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:260526B7B17.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Revisionszulassung zu Windenergie-Vorbescheid und Feststellungsinteresse bei Amtshaftung",
+  "sachverhalt": "Die Klägerin wollte von der Immissionsschutzbehörde des Beklagten einen planungsrechtlichen Vorbescheid für die Errichtung und den Betrieb zweier Windenergieanlagen erhalten. Die Behörde lehnte den Antrag ab. Das Oberverwaltungsgericht wies die Klage im Hauptantrag ab, stellte aber auf einen Hilfsantrag der Klägerin fest, dass der Beklagte zum 27. Februar 2025 zur Erteilung des Vorbescheids verpflichtet war. Die beigeladene Gemeinde hatte für die Vorhabenstandorte einen Bebauungsplan erlassen, der den Planungen der Klägerin widerspricht. Das Oberverwaltungsgericht ließ die Revision nicht zu, wogegen sich die Beschwerden der Klägerin und der Beigeladenen richten.",
+  "entscheidung": "Auf die Beschwerde der Klägerin hob das Bundesverwaltungsgericht die Nichtzulassung auf und ließ die Revision wegen grundsätzlicher Bedeutung zu (§ 132 Abs. 2 Nr. 1 VwGO), insbesondere zu den Voraussetzungen eines berechtigten Interesses nach § 9 Abs. 1a Satz 2 BImSchG an einem Vorbescheid über die bauplanungsrechtliche Zulässigkeit von Windenergieanlagen nach § 35 BauGB. Die Beschwerde der Beigeladenen wies es zurück: Die von ihr aufgeworfenen Fragen zur Klageänderung und zum Feststellungsinteresse waren nicht entscheidungserheblich für das Oberverwaltungsgericht, und materiell-rechtliche Rügen begründen keinen Verfahrensfehler, weil von der materiell-rechtlichen Auffassung der Vorinstanz auszugehen ist.",
+  "kurzfassung": "Ein Windenergieprojekt scheiterte zunächst an einem später beschlossenen Bebauungsplan der Gemeinde, und das Oberverwaltungsgericht stellte eine Pflicht zur Vorbescheidserteilung nachträglich fest. Das Bundesverwaltungsgericht hat die Revision zugelassen, um zu klären, wann ein berechtigtes Interesse an einem Windenergie-Vorbescheid fehlt, und die Beschwerde der Gemeinde zurückgewiesen.",
+  "kernaussagen": [
+   "Die Revisionszulassung ist geboten, wenn das Revisionsverfahren zur Klärung der Voraussetzungen beitragen kann, unter denen nach § 9 Abs. 1a Satz 2 BImSchG ein berechtigtes Interesse an einem Vorbescheid nach § 35 BauGB fehlt.",
+   "Bei der Prüfung von Verfahrensmängeln ist stets von der materiell-rechtlichen Rechtsauffassung der Vorinstanz auszugehen, selbst wenn sie verfehlt sein sollte."
+  ],
+  "normen": [
+   "§ 132 Abs. 2 Nr. 1 VwGO",
+   "§ 132 Abs. 2 Nr. 3 VwGO",
+   "§ 9 Abs. 1a Satz 2 BImSchG",
+   "§ 35 BauGB",
+   "§ 214 Abs. 4 BauGB",
+   "§ 91 Abs. 1 VwGO",
+   "§ 113 Abs. 1 Satz 4 VwGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Projektierer und Behörden zeigt der Beschluss, dass die Voraussetzungen eines Vorbescheids für Windenergieanlagen bei entgegenstehenden Bebauungsplänen noch ungeklärt sind; bis zur Entscheidung des Revisionsverfahrens (7 C 3.26) sollten Anträge und mögliche Amtshaftungsansprüche sorgfältig begründet werden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-15"
  },
  {
   "gericht": "BVerwG 6. Senat",
@@ -5277,6 +5810,50 @@
    "baurecht": 3
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BGH 5. Zivilsenat",
+  "datum": "2026-04-17",
+  "aktenzeichen": "V ZR 126/25",
+  "ecli": "ECLI:DE:BGH:2026:170426UVZR126.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE606132026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:170426UVZR126.25.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Grundpreis aus Reallast für Heizwerk-Wärmeversorgung nach Vertragsende",
+  "sachverhalt": "x",
+  "entscheidung": "Der BGH hob das Berufungsurteil im Kostenpunkt und insoweit auf, als zum Nachteil der Klägerin entschieden wurde, und verwies die Sache zurück; die Anschlussrevision der Beklagten wies er zurück. Tragend ist, dass die Reallast den Grundpreis unabhängig davon schuldet, wie oft Wärme erzeugt wird, solange das Heizwerk nicht vorübergehend oder dauerhaft ganz stillgelegt ist; die Klägerin ist daher auch nach Vertragsbeendigung nicht gehindert, den Grundpreis zu verlangen. Die Beklagten sind nach § 1108 Abs. 1 BGB persönlich verpflichtet, und die Klägerin ist nach § 9a Abs. 2 WEG klagebefugt. Die Höhe des Anspruchs ist noch festzustellen.</entscheidung>\n<parameter name=\"kurzfassung\">Die Wohnungseigentümergemeinschaft eines Heizwerks verlangt von ehemaligen Abnehmern Grundpreiszahlungen aus einer Reallast, obwohl diese den Wärmeliefervertrag gekündigt und sich eigene Heizungen eingebaut haben. Der BGH entschied, dass die Reallast den Grundpreis unabhängig von der tatsächlichen Wärmeabnahme schuldet, solange das Heizwerk nicht ganz stillgelegt ist, und verwies die Sache zur Ermittlung der Höhe zurück.",
+  "kurzfassung": "x",
+  "kernaussagen": [
+   "Eine Reallast zur Wärmeversorgung kann auch den Grundpreis unabhängig von der tatsächlichen Wärmeabnahme absichern, solange der Betrieb des Heizwerks nicht vorübergehend oder dauerhaft ganz eingestellt ist.",
+   "Der Eigentümer haftet nach § 1108 Abs. 1 BGB persönlich für die während seines Eigentums fälligen Reallastleistungen.",
+   "Die Gemeinschaft der Wohnungseigentümer ist nach § 9a Abs. 2 WEG befugt, Zahlungsansprüche aus einer Reallast im eigenen Namen geltend zu machen."
+  ],
+  "normen": [
+   "§ 1108 Abs. 1 BGB",
+   "§ 9a Abs. 2 WEG",
+   "§ 561 ZPO",
+   "§ 562 Abs. 1 ZPO",
+   "§ 563 Abs. 3 ZPO",
+   "§ 554 ZPO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Bei Wärmeversorgungs-Reallasten mit Grundpreisregelung kommt es auf den Wortlaut der Eintragungsbewilligung an: Eine Abnahmeeinstellung befreit nicht von der Grundpreispflicht, solange das Heizwerk betriebsbereit bleibt, und nur die Selbstkosten des Lieferanten (nicht ein fremder Fernwärme-Grundpreis) dürfen umgelegt werden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 2,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-15"
  },
  {
   "id": "OLGD-I20W2-26",
