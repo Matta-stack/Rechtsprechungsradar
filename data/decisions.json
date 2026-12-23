@@ -1,5 +1,54 @@
 [
  {
+  "gericht": "BGH 1. Zivilsenat",
+  "datum": "2026-12-17",
+  "aktenzeichen": "I ZR 5/26",
+  "ecli": "ECLI:DE:BGH:2026:171226UIZR5.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE313282026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Cookie-Drittanbieter 1. Eine Verletzung von § 25 Abs. 1 TDDDG, wonach die Speicherung von Informationen in der Endeinrichtung des Endnutzers oder der Zugriff auf Informationen, die bereits in der Endeinrichtung gespeichert sind, nur zulässig ist, wenn der Endnutzer auf der Grundlage von klaren und umfassenden Informationen eingewilligt hat, kann grundsätzlich Unterlassungs- und Schadensersatzansprüche begründen. 2. Auch sogenannte \"Drittanbieter\", die Webseitenbetreibern Softwarewerkzeuge (hier Software zur Speicherung von Cookies auf Endgeräten der Webseitennutzer) anbieten, die diese in die eigene Webseite einbinden können, sind Normadressaten von § 25 TDDDG. 3. Bei auf den Endgeräten der Nutzer gespeicherten Cookies und den durch sie generierten Daten über die weiteren Webseitenbesuche des Nutzers handelt es sich um Informationen im Sinne von § 25 Abs. 1 Satz 1 TDDDG. 4. Die Frage, ob der Drittanbieter für eine Verletzung von § 25 Abs. 1 TDDDG als Täter deliktsrechtlich verantwortlich ist, hängt nach den allgemeinen Grundsätzen davon ab, ob er Tatherrschaft über das tatsächliche Geschehen hatte. Mithin muss das Tatgericht feststellen, welche Ursachenbeiträge mit Blick auf die Speicherung von Cookies und den Zugriff auf von den Cookies auf den Endgeräten der Nutzer gespeicherten Daten vom Drittanbieter und welche von den Webseitenbetreibern geleistet wurden und aufgrund welcher Umstände wer die Tatherrschaft über das tatsächliche Geschehen hatte. 5. Für die deliktsrechtliche Verantwortung des Drittanbieters als Täter oder Störer ist es in Bezug auf das Merkmal des pflichtwidrigen Unterlassens der Einholung einer informierten Einwilligung des Nutzers im Sinne von § 25 Abs. 1 TDDDG erforderlich, unter Berücksichtigung der Interessenlage und der konkreten Verantwortungsbereiche der Beteiligten die Möglichkeit und Zumutbarkeit von entsprechenden Maßnahmen zu prüfen. Dabei ist auch zu berücksichtigen, ob der Drittanbieter die Einholung einer informierten Einwilligung des Nutzers beim Aufsuchen der jeweiligen Webseiten in jedem Einzelfall durch technische und/oder rechtliche Maßnahmen sicherstellen kann oder ob dies allein den Webseitenbetreibern möglich und zumutbar ist.",
+  "id": "ECLI:DE:BGH:2026:171226UIZR5.26.0",
+  "gebiete": [
+   "datenschutz"
+  ],
+  "titel": "Cookie-Drittanbieter haftet nur bei Tatherrschaft oder Störerpflicht",
+  "sachverhalt": "Ein Privatkläger besuchte im März 2022 mit seinem Laptop mehrere Webseiten und ließ durch einen Privatgutachter prüfen, ob Werbeplattformen zugreifen. Die beklagte Technologie- und Analyseunternehmen bietet Webseitenbetreibern als Drittanbieter Software an, die Cookies auf Endgeräten der Nutzer setzt. Der Kläger machte geltend, die Beklagte habe ohne seine Einwilligung Cookies gesetzt und damit § 25 TTDSG/TDDDG und die DSGVO verletzt; er verlangte Unterlassung, immateriellen Schadensersatz von mindestens 1.500 € sowie die Feststellung künftiger Schadensersatzpflicht. Das Landgericht gab der Klage vollumfänglich statt. Das Oberlandesgericht bejahte den Unterlassungsanspruch und sprach 100 € immateriellen Schadensersatz zu, wies das weitergehende Begehren aber ab.",
+  "entscheidung": "Der BGH hat die Revision der Beklagten erfolgreich gehalten und das Berufungsurteil insoweit aufgehoben, als zum Nachteil der Beklagten erkannt wurde, und die Sache zurückverwiesen. Die Verurteilung lässt sich nicht mit der vom Berufungsgericht gegebenen Begründung halten, dass die Beklagte als Täterin gegen § 25 Abs. 1 TDDDG verstoßen hat; zu prüfen ist, ob sie Tatherrschaft hatte und ob ihr – bei Täterschaft ausscheidend – eine zumutbare Prüf- und Handlungspflicht als Störerin oblag. Grundsätzlich können Verstöße gegen § 25 TDDDG Unterlassungs- und Schadensersatzansprüche nach § 823 Abs. 2 BGB i.V.m. § 1004 Abs. 1 S. 2 BGB analog begründen, und auch Drittanbieter sind Normadressaten.",
+  "kurzfassung": "Ein Privatkläger verlangte von einem Drittanbieter von Analyse-Software Unterlassung und Schadensersatz, weil dessen Cookies ohne Einwilligung auf seinem Laptop gespeichert worden seien. Der BGH hob die Verurteilung auf und verwies zurück, weil nicht geklärt ist, ob der Drittanbieter Tatherrschaft hatte oder zumutbare Pflichten zur Einwilligungssicherung verletzte.",
+  "kernaussagen": [
+   "Eine Verletzung von § 25 Abs. 1 TDDDG kann grundsätzlich Unterlassungs- und Schadensersatzansprüche nach § 823 Abs. 2 BGB i.V.m. § 1004 Abs. 1 S. 2 BGB analog begründen.",
+   "Auch Drittanbieter, die Webseitenbetreibern Software zur Cookie-Speicherung anbieten, sind Normadressaten von § 25 TDDDG.",
+   "Die deliktische Täterhaftung eines Drittanbieters setzt Tatherrschaft über das Geschehen voraus; ob eine Störerhaftung besteht, hängt von der Möglichkeit und Zumutbarkeit eigener Einwilligungssicherungsmaßnahmen ab."
+  ],
+  "normen": [
+   "§ 25 Abs. 1 S. 1 TDDDG",
+   "§ 25 Abs. 2 TDDDG",
+   "§ 26 TDDDG",
+   "§ 2 Abs. 2 TDDDG",
+   "§ 823 Abs. 2 BGB",
+   "§ 1004 Abs. 1 S. 2 BGB",
+   "§ 276 BGB",
+   "Art. 82 Abs. 1 DSGVO",
+   "Art. 5 Abs. 3 RL 2002/58/EG",
+   "Art. 15 Abs. 2 RL 2002/58/EG",
+   "Art. 6 Abs. 1 DSGVO"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Drittanbieter von Tracking- und Cookie-Technik müssen damit rechnen, für Cookies ohne wirksame Einwilligung als Täter oder Störer auf Unterlassung und Schadensersatz in Anspruch genommen zu werden; sie sollten daher dokumentiert prüfen und sichern, welche Einwilligungsmechanismen (z. B. TCF) sie technisch und rechtlich durchsetzen können.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 3,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "EuGH",
   "datum": "2026-12-10",
   "aktenzeichen": "C-497/23",
@@ -214,6 +263,188 @@
   "erfasst": "2026-12-11"
  },
  {
+  "gericht": "BGH 7. Zivilsenat",
+  "datum": "2026-12-10",
+  "aktenzeichen": "VII ZR 155/25",
+  "ecli": "ECLI:DE:BGH:2026:101226UVIIZR155.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE310712026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Zur Bestimmung der \"vereinbarten Vergütung\" im Sinne des § 648a Abs. 1 Satz 1 BGB (jetzt § 650f Abs. 1 Satz 1 BGB) und damit der Höhe der nach dieser Vorschrift geschuldeten Sicherheit ist eine Prognose der voraussichtlichen Vergütung notwendig. Maßgeblich für die Berechtigung eines Sicherungsverlangens ist danach im Ausgangspunkt die Prognose der zum Zeitpunkt des Verlangens voraussichtlich geschuldeten Vergütung. 2. Die Ausübung des Kündigungsrechts aus § 648a Abs. 5 Satz 1 BGB (jetzt § 650f Abs. 5 Satz 1 BGB) kann gegen Treu und Glauben (§ 242 BGB) verstoßen, wenn der Unternehmer, der eine der Höhe nach nicht erläuterte und insoweit für einen verständigen Erklärungsempfänger an der Stelle des Bestellers nicht ohne Weiteres nachvollziehbare Sicherheit verlangt, auf eine unverzügliche Bitte des Bestellers, die Höhe des Sicherungsverlangens zu erläutern, nicht reagiert, sondern nach Fristablauf kündigt (Fortentwicklung von BGH, Urteil vom 9. November 2000 - VII ZR 82/99, BGHZ 146, 24).",
+  "id": "ECLI:DE:BGH:2026:101226UVIIZR155.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Bauhandwerkersicherung: Treuwidrige Kündigung bei unerläuterter Sicherheitshöhe",
+  "sachverhalt": "Die Klägerin beauftragte die Beklagte, eine Dachdeckerfirma, im September 2017 auf Stundenlohnbasis mit der Fertigstellung von Dachdeckerarbeiten, die zuvor ein anderes Unternehmen begonnen hatte; vereinbart waren die VOB/B und ein voraussichtlicher Gesamtpreis von 10.428 € netto. Nach der ersten Abschlagsrechnung verlangte die Beklagte eine Bauhandwerkersicherung von 20.000 € zuzüglich 10 % Nebenforderungen. Die Klägerin glich die Abschlagsrechnung aus, rügte die Höhe der Sicherheit als nicht nachvollziehbar und bot an, 3.500 € auf ein Notaranderkonto zu hinterlegen. Nachdem die Beklagte nicht reagiert hatte, kündigte sie den Vertrag wegen nicht gestellter Sicherheit. Die Klägerin machte Mängelvorschüsse und Schadensersatz geltend, die Beklagte widerklagend restliche Vergütung; das Landgericht gab der Klage überwiegend statt und erklärte die Kündigung für unwirksam, das Oberlandesgericht bestätigte dies weitgehend.",
+  "entscheidung": "Der BGH hebt das Berufungsurteil im tenorierten Umfang auf und verweist zurück. Die Kündigung der Beklagten nach § 648a Abs. 5 Satz 1 BGB (jetzt § 650f Abs. 5 Satz 1 BGB) ist unwirksam, weil ihre Ausübung gegen Treu und Glauben (§ 242 BGB) verstieß: Die Beklagte hatte die Höhe der Sicherheit nicht erläutert und reagierte nicht auf die unverzügliche Bitte der Klägerin darum. Die Vergütungsaberkennung für die nicht erbrachte Leistung hält dagegen nicht stand, weil die Feststellungen weder ein Abrechnungsverhältnis noch eine anderweitige Vertragsbeendigung tragen.",
+  "kurzfassung": "Ein Dachdecker kündigte einen Stundenlohnvertrag, nachdem der Auftraggeber eine Bauhandwerkersicherung von 20.000 € nicht geleistet hatte, deren Höhe er nicht erläuterte. Der BGH hält die Kündigung für treuwidrig, weil der Unternehmer auf die Erläuterungsbitte nicht reagierte; das Berufungsurteil wird im Wesentlichen aufgehoben und zurückverwiesen.",
+  "kernaussagen": [
+   "Zur Bestimmung der vereinbarten Vergütung im Sinne von § 650f Abs. 1 Satz 1 BGB ist eine Prognose der voraussichtlich geschuldeten Vergütung erforderlich, die bei Stundenlohnverträgen auf Schätzungen beruhen kann.",
+   "Die Ausübung des Kündigungsrechts aus § 650f Abs. 5 Satz 1 BGB kann gegen Treu und Glauben verstoßen, wenn der Unternehmer auf eine unverzügliche Bitte des Bestellers um Erläuterung einer nicht nachvollziehbaren Sicherheitshöhe nicht reagiert und nach Fristablauf kündigt.",
+   "Ein Abrechnungsverhältnis mit Erlöschen des Nacherfüllungsanspruchs setzt voraus, dass der Besteller endgültig und ernsthaft die Nacherfüllung durch den Unternehmer ablehnt, der das Werk zur Abnahme als fertiggestellt angeboten hat."
+  ],
+  "normen": [
+   "§ 242 BGB",
+   "§ 650f Abs. 1 Satz 1 BGB",
+   "§ 650f Abs. 5 Satz 1 BGB",
+   "§ 648a Abs. 1 Satz 1 BGB (a. F.)",
+   "§ 648a Abs. 5 BGB (a. F.)",
+   "§ 634 Nr. 2 BGB",
+   "§ 637 Abs. 1, 3 BGB",
+   "§ 13 Abs. 5 Nr. 2 VOB/B"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Unternehmer, die eine Bauhandwerkersicherung verlangen, sollten die Höhe nachvollziehbar darlegen (bei Stundenlohn etwa über die voraussichtlichen Stunden) und auf Erläuterungsbitten zeitnah reagieren, da sonst eine Kündigung nach Treu und Glauben scheitern kann.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BGH 9. Zivilsenat",
+  "datum": "2026-12-10",
+  "aktenzeichen": "IX ZR 173/25",
+  "ecli": "ECLI:DE:BGH:2026:101226UIXZR173.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE313272026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Gibt der Schuldner die Mietsache nicht zurück, kann der Vermieter seinen Anspruch auf Wiederauffüllung der Mietsicherheit unberührt von einem in einem Insolvenzplan vorgesehenen Verzicht auf Insolvenzforderungen durchsetzen, wenn der Vermieter die Wiederauffüllung zur Sicherheit für Ansprüche auf Nutzungsentschädigung für die Zeit nach Aufhebung des Insolvenzverfahrens verlangt (Fortführung BGH, Urteil vom 18. Juni 2026 - IX ZR 149/25).",
+  "id": "ECLI:DE:BGH:2026:101226UIXZR173.25.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Wiederauffüllung der Mietsicherheit trotz Insolvenzplan bei Gewerberaummiete",
+  "sachverhalt": "Ein Grundstückseigentümer vermietete einem Unternehmen Gewerberäume für zehn Jahre; der Mietvertrag sah eine Mietsicherheit von 90.000 € vor und verpflichtete den Mieter, diese bei Inanspruchnahme unverzüglich wieder aufzufüllen. Nachdem der Mieter in Zahlungsrückstand geraten war, wurde ein Insolvenzverfahren eröffnet, und der Mieter kündigte das Mietverhältnis nach dem Sonderkündigungsrecht des § 109 InsO zum Jahresende 2023. Der Vermieter erklärte die Aufrechnung offener Mieten mit der Sicherheit, forderte Herausgabe und Wiederauffüllung der Kaution, während ein Insolvenzplan den Verzicht der Gläubiger auf ihre Insolvenzforderungen vorsah. Nach Aufhebung des Verfahrens räumte der Mieter das Grundstück erst im Juni 2024, nachdem eine Untermieterin es noch genutzt hatte; der Vermieter klagte im März 2024 auf Wiederauffüllung. Das Landgericht gab der Klage statt, das Berufungsgericht wies sie hinsichtlich der Wiederauffüllung ab.",
+  "entscheidung": "Der BGH hob das Berufungsurteil auf und stellte das landgerichtliche Urteil wieder her, die Berufung des Mieters wurde zurückgewiesen. Der Wiederauffüllungsanspruch ist keine vom Insolvenzplan erfasste Insolvenzforderung, weil er der Sicherung nach Verfahrensaufhebung entstandener Nutzungsentschädigungsansprüche dient (§ 108 Abs. 3 InsO greift nicht); zudem kann der Plan die Rechtsstellung von Neugläubigern nicht ändern (§ 217 Abs. 1 InsO). Die Aufrechnungsverbote des § 96 Abs. 1 Nr. 3 InsO wirken nach vorbehaltloser Aufhebung des Verfahrens nicht mehr.",
+  "kurzfassung": "Ein Vermieter verlangte nach Beendigung eines Gewerberaummietverhältnisses und Aufhebung des Insolvenzverfahrens des Mieters die Wiederauffüllung der Mietsicherheit, weil noch Nutzungsentschädigung im Raum stand. Der BGH gab dem Vermieter recht: Der Anspruch ist keine vom Insolvenzplan erfasste Insolvenzforderung.",
+  "kernaussagen": [
+   "Gibt der Mieter die Mietsache nicht zurück, kann der Vermieter den Wiederauffüllungsanspruch auch nach Vertragsende durchsetzen, solange gesicherte Forderungen bestehen.",
+   "Dient die Mietsicherheit der Sicherung erst nach Verfahrenseröffnung entstehender Neuverbindlichkeiten, ist der Anspruch keine Insolvenzforderung im Sinne des § 108 Abs. 3 InsO.",
+   "Ein Insolvenzplan kann die Rechtsstellung von Masse- und Neugläubigern nicht abweichend von der InsO regeln."
+  ],
+  "normen": [
+   "§ 108 Abs. 3 InsO",
+   "§ 108 Abs. 1 InsO",
+   "§ 55 Abs. 1 Nr. 2 InsO",
+   "§ 217 Abs. 1 InsO",
+   "§ 96 Abs. 1 Nr. 3 InsO",
+   "§ 109 Abs. 1 InsO",
+   "§ 546 Abs. 1 BGB",
+   "§ 546a BGB"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Vermieter insolventer Gewerberaummieter können Wiederauffüllungs- und Nutzungsentschädigungsansprüche nach Verfahrensaufhebung auch dann durchsetzen, wenn der Insolvenzplan Forderungsverzichte vorsieht; Mietverträge und Sicherheitenregelungen sollten entsprechend geprüft und dokumentiert werden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BVerfG 2. Senat",
+  "datum": "2026-12-01",
+  "aktenzeichen": "2 BvR 31/21",
+  "ecli": "ECLI:DE:BVerfG:2026:rs20261201.2bvr003121",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KVRE467862601&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Wird eine bundesgesetzlich vorgesehene Zuständigkeit eines anderen Trägers durch Landesrecht abbedungen und führt erst dies zur Zuständigkeit der Kommunen, so erfolgt die Aufgabenübertragung nicht im Sinne des Art. 84 Abs. 1 Satz 7 GG durch Bundesrecht, sondern durch Landesrecht.",
+  "id": "ECLI:DE:BVerfG:2026:rs20261201.2bvr003121",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Kommunale Zuständigkeit für Hilfe zur Pflege: Landesrecht statt Bundesrecht",
+  "sachverhalt": "Sieben kreisfreie Städte und Kreise in Nordrhein-Westfalen erhoben eine Kommunalverfassungsbeschwerde gegen § 94 Abs. 1a SGB XII in Verbindung mit §§ 3 und 97 SGB XII. Die Vorschrift, eingeführt durch das Angehörigen-Entlastungsgesetz von 2019, begrenzt den Rückgriff der Sozialhilfeträger auf unterhaltsverpflichtete Kinder und Eltern, deren Jahreseinkommen 100.000 Euro nicht übersteigt. Die Kommunen sahen darin eine wesentliche Erweiterung ihrer bereits bestehenden Aufgabe, Hilfe zur Pflege zu leisten, und damit einen Verstoß gegen das Durchgriffsverbot des Art. 84 Abs. 1 Satz 7 GG. Die Vorinstanzen spielen im vorliegenden Text keine Rolle, da es sich um eine Verfassungsbeschwerde des Bundesverfassungsgerichts handelt. Die Kommunen begehrten die Feststellung der Verfassungswidrigkeit der Regelung.",
+  "entscheidung": "Das Bundesverfassungsgericht hat die Verfassungsbeschwerde zurückgewiesen. Die Hilfe zur Pflege ist den Kommunen nicht durch Bundesrecht, sondern durch Landesrecht übertragen worden, weil erst die vom Land Nordrhein-Westfalen nach § 97 Abs. 2 SGB XII ausgeübte Abweichungsmöglichkeit die Zuständigkeit der Kommunen begründet. Daher verstößt § 94 Abs. 1a SGB XII nicht gegen das Durchgriffsverbot und nicht gegen Art. 28 Abs. 2 GG. Die Erstattung notwendiger Auslagen wurde abgelehnt; der Gegenstandswert wurde auf 200.000 Euro festgesetzt.</entscheidung>\n<parameter name=\"kurzfassung\">Sieben nordrhein-westfälische Kreise und kreisfreie Städte wandten sich mit einer Kommunalverfassungsbeschwerde gegen die Begrenzung des Unterhaltsrückgriffs in der Sozialhilfe (§ 94 Abs. 1a SGB XII), weil sie darin eine unzulässige Aufgabenübertragung durch den Bund sahen. Das BVerfG wies die Beschwerde zurück: Die Zuständigkeit der Kommunen für die Hilfe zur Pflege beruht auf Landesrecht, nicht auf Bundesrecht.",
+  "kurzfassung": "Sieben kreisfreie Städte und Kreise in Nordrhein-Westfalen erhoben eine Kommunalverfassungsbeschwerde gegen § 94 Abs",
+  "kernaussagen": [
+   "Wird eine bundesgesetzlich vorgesehene Zuständigkeit eines anderen Trägers durch Landesrecht abbedungen und führt erst dies zur Zuständigkeit der Kommunen, erfolgt die Aufgabenübertragung nicht durch Bundesrecht, sondern durch Landesrecht (Art. 84 Abs. 1 Satz 7 GG).",
+   "Die Auffangzuständigkeit des überörtlichen Trägers nach § 97 Abs. 3 Nr. 2 SGB XII für die Hilfe zur Pflege tritt zurück, wenn das Land nach § 97 Abs. 2 Satz 1 SGB XII eine abweichende Zuständigkeit bestimmt.",
+   "Eine Beschränkung des Unterhaltsrückgriffs nach § 94 Abs. 1a SGB XII verletzt das Durchgriffsverbot nicht, wenn die kommunale Aufgabe auf Landesrecht beruht."
+  ],
+  "normen": [
+   "Art. 84 Abs. 1 Satz 7 GG",
+   "Art. 28 Abs. 2 GG",
+   "Art. 84 Abs. 1 GG",
+   "§ 94 Abs. 1a SGB XII",
+   "§ 97 Abs. 2 Satz 1 SGB XII",
+   "§ 97 Abs. 3 Nr. 2 SGB XII",
+   "§ 61 SGB XII",
+   "§ 37 Abs. 2 Satz 2 RVG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Sozialhilfeträger und Berater zeigt die Entscheidung, dass die kommunale Zuständigkeit für Hilfe zur Pflege in NRW auf Landesrecht beruht und sich Kostenfolgen von Bundesgesetzen daher nicht über das Durchgriffsverbot abwehren lassen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BGH 3. Zivilsenat",
+  "datum": "2026-11-30",
+  "aktenzeichen": "III ZR 101/26",
+  "ecli": "ECLI:DE:BGH:2026:301126UIIIZR101.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301092026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Schutzimpfung gegen das Coronavirus SARS-CoV-2, Passivlegitimation 1. Das Bundesministerium für Gesundheit vertraute durch § 3 Abs. 1 Satz 1 Nr. 4 und Nr. 5 CoronaImpfV in der Fassung vom 30. August 2021 sowohl den an der vertragsärztlichen Versorgung teilnehmenden Ärzten als auch den ambulant privatärztlich tätigen Ärzten die Durchführung der Schutzimpfungen gegen das Coronavirus SARS-CoV 2 als hoheitliche Aufgabe an. Für eine etwaige schuldhafte Amtspflichtverletzung der auf dieser Grundlage tätigen Ärzte haftet daher die Bundesrepublik Deutschland (Fortführung von Senat, Urteile vom 9. Oktober 2025 - III ZR 180/24, BGHZ 245, 68 und vom 15. Januar 2026 - III ZR 88/25, r+s 2026, 273). 2. § 8 Abs. 1 Satz 1 SGB XIV findet auf Impfschäden infolge einer Schutzimpfung, die vor dem 1. Januar 2024 vorgenommen wurde, keine Anwendung.",
+  "id": "ECLI:DE:BGH:2026:301126UIIIZR101.26.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Amtshaftung des Bundes für Impfschäden durch Vertragsärzte bei Schutzimpfungen",
+  "sachverhalt": "Der Kläger verlangt von der Bundesrepublik Deutschland Schadensersatz wegen einer seiner Ansicht nach fehlerhaften Impfung gegen SARS-CoV-2. Nach zwei Impfungen im Juni und Juli 2021 ließ er sich am 3. Januar 2022 von seinem Hausarzt erneut impfen. Er hält die vorherige Aufklärung für unzureichend und macht geltend, durch die Impfung einen Gesundheitsschaden erlitten zu haben. Das Landgericht wies die Klage mangels Passivlegitimation der Beklagten ab. Das Oberlandesgericht wies die Berufung zurück, weil eine Haftung der Beklagten nicht feststellbar sei; der Hausarzt sei zwar in hoheitlicher Funktion, aber nicht als Beamter des Bundes tätig geworden.",
+  "entscheidung": "Der BGH hob das Berufungsurteil auf und verwies die Sache zur neuen Verhandlung an das Oberlandesgericht zurück. Der Hausarzt handelte bei der Impfung in Ausübung eines öffentlichen Amtes; passivlegitimiert ist nach Art. 34 S. 1 GG die Bundesrepublik, weil der Verordnungsgeber des Bundes (§ 3 Abs. 1 S. 1 Nr. 4 und 5 CoronaImpfV aF) die Ärzte ohne weiteren Vollzugsakt zur Mitwirkung an der hoheitlichen Impfaufgabe berufen hat. Zudem steht § 8 Abs. 1 S. 1 SGB XIV einem Amtshaftungsanspruch nicht entgegen, da das Gesetz auf Impfungen vor dem 1. Januar 2024 zeitlich nicht anwendbar ist und § 141 S. 1 SGB XIV den Anwendungsbereich nicht zurückerstreckt.</entscheidung>\n<parameter name=\"kurzfassung\">Ein Impfpatient verlangte nach einer Corona-Schutzimpfung durch seinen Hausarzt Schadensersatz von der Bundesrepublik. Der BGH hält den Bund für passivlegitimiert, weil die Verordnung die Ärzte zur hoheitlichen Impfung berufen hat, und verweist die Sache zurück.",
+  "kurzfassung": "Der Kläger verlangt von der Bundesrepublik Deutschland Schadensersatz wegen einer seiner Ansicht nach fehlerhaften Impfung gegen SARS-CoV-2",
+  "kernaussagen": [
+   "Der Bundesverordnungsgeber, der Vertrags- und Privatärzte durch die CoronaImpfV zur Mitwirkung an der hoheitlichen Corona-Schutzimpfung berufen hat, ist nach Art. 34 S. 1 GG für deren Amtspflichtverletzungen verantwortlich.",
+   "Ein weiterer Vollzugsakt der Länder ist für das Anvertrauen der Impfaufgabe an die Leistungserbringer nicht erforderlich.",
+   "§ 8 Abs. 1 S. 1 SGB XIV findet auf Impfschäden aus vor dem 1. Januar 2024 durchgeführten Schutzimpfungen keine Anwendung."
+  ],
+  "normen": [
+   "§ 839 Abs. 1 S. 1 BGB",
+   "Art. 34 S. 1 GG",
+   "§ 3 Abs. 1 S. 1 Nr. 4 und Nr. 5 CoronaImpfV (Fassung vom 30.08.2021)",
+   "§ 8 Abs. 1 S. 1 SGB XIV",
+   "§ 141 S. 1 SGB XIV",
+   "§ 60 IfSG"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Für Impfschäden aus der Zeit vor 2024 bleibt bei Amtspflichtverletzungen von Vertrags- und Privatärzten der Bund über Amtshaftung passivlegitimiert, sodass Geschädigte und Berater Ansprüche gegen den Bund prüfen sollten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "EuGH",
   "datum": "2026-11-26",
   "aktenzeichen": "C-325/25",
@@ -381,6 +612,184 @@
    "baurecht": 2
   },
   "erfasst": "2026-12-15"
+ },
+ {
+  "gericht": "BSG 2. Senat",
+  "datum": "2026-11-26",
+  "aktenzeichen": "B 2 U 52/26 B",
+  "ecli": "ECLI:DE:BSG:2026:261126BB2U5226B0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE133441215&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:261126BB2U5226B0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Nichtzulassungsbeschwerde im Unfallversicherungsstreit: Anforderungen an Befangenheits- und Beweisrügen",
+  "sachverhalt": "Der Kläger stritt mit dem Unfallversicherungsträger um die Anerkennung eines Innenmeniskusschadens als Folge eines Arbeitsunfalls vom 24. Januar 2020. Das Landessozialgericht wies seine Berufung zurück, lehnte die Anerkennung ab und erlegte ihm Missbrauchskosten in Höhe von 1.000 Euro auf. Nach einem Hinweisschreiben des Berichterstatters vom Juli 2025, in dem die Berufung als aussichtslos bezeichnet und eine Kostenauferlegung angekündigt worden war, lehnte der Kläger einen Richter per Ablehnungsgesuch ab, das erst unmittelbar vor der mündlichen Verhandlung einging. Gegen die Nichtzulassung der Revision legte der Kläger Beschwerde ein und rügte Verfahrensmängel wie Besetzungsfehler, Verletzung rechtlichen Gehörs und unterlassene Beweiserhebung. Das Bundessozialgericht hatte über die Beschwerde zu entscheiden.",
+  "entscheidung": "Das BSG verwarf die Nichtzulassungsbeschwerde als unzulässig, weil die Verfahrensrügen nicht ordnungsgemäß bezeichnet waren (§ 160a Abs. 2 Satz 3 SGG). Die Besetzungsrüge war nicht hinreichend dargelegt, da nicht schlüssig aufgezeigt wurde, dass das Ablehnungsgesuch formell zulässig, rechtzeitig und nicht rechtsmissbräuchlich war; ein richterlicher Hinweis im Rahmen der Befugnisse begründet grundsätzlich keine Besorgnis der Befangenheit. Auch die Gehörs- und Aufklärungsrügen genügten nicht, insbesondere fehlten Darlegungen zu einem prozessordnungsgemäßen Beweisantrag und zur Entscheidungserheblichkeit. Die Kostenauferlegung ist im Nichtzulassungsverfahren nicht isoliert überprüfbar (§ 165 i.V.m. § 144 Abs. 4 SGG analog). Kosten wurden nicht erstattet.</entscheidung>\n<parameter name=\"kurzfassung\">Ein Kläger wehrte sich im Unfallversicherungsstreit um einen Innenmeniskusschaden gegen die Nichtzulassung der Revision und rügte Befangenheit sowie Verfahrensfehler. Das BSG verwarf die Beschwerde als unzulässig, weil die Verfahrensrügen nicht ordnungsgemäß dargelegt waren.",
+  "kurzfassung": "Der Kläger stritt mit dem Unfallversicherungsträger um die Anerkennung eines Innenmeniskusschadens als Folge eines Arbeitsunfalls vom 24",
+  "kernaussagen": [
+   "Die Rüge einer vorschriftswidrigen Besetzung wegen unterbliebener Entscheidung über ein Ablehnungsgesuch muss darlegen, dass das Gesuch formell zulässig, rechtzeitig und nicht rechtsmissbräuchlich angebracht wurde.",
+   "Ein richterlicher Hinweis auf Erfolgsaussichten und die Ankündigung einer Kostenauferlegung nach § 192 SGG begründen grundsätzlich keine Besorgnis der Befangenheit, solange sie sich im Rahmen der richterlichen Befugnisse halten.",
+   "Die Überprüfung einer Verschuldenskostenauferlegung ist im Verfahren der Nichtzulassungsbeschwerde ausgeschlossen (§ 165 i.V.m. § 144 Abs. 4 SGG analog)."
+  ],
+  "normen": [
+   "§ 160 Abs. 2 Nr. 3 SGG",
+   "§ 160a Abs. 2 Satz 3 SGG",
+   "§ 192 Abs. 1 Satz 1 Nr. 2 SGG",
+   "§ 60 Abs. 1 SGG i.V.m. § 42 Abs. 2, § 43, § 44 Abs. 4 ZPO",
+   "Art. 101 Abs. 1 Satz 2 GG",
+   "Art. 103 Abs. 1 GG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Wer Verfahrensrügen im Nichtzulassungsverfahren erhebt, muss Prozessverlauf, Zeitpunkt und Form eines Ablehnungsgesuchs sowie einen förmlichen Beweisantrag und dessen Entscheidungserheblichkeit lückenlos darlegen, sonst scheitert die Beschwerde bereits an der Zulässigkeit.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 2. Senat",
+  "datum": "2026-11-26",
+  "aktenzeichen": "B 2 U 72/26 B",
+  "ecli": "ECLI:DE:BSG:2026:261126BB2U7226B0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE133451215&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:261126BB2U7226B0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Nichtzulassungsbeschwerde zur PTBS als Unfallfolge unzulässig",
+  "sachverhalt": "Ein Kläger begehrte die Anerkennung einer Posttraumatischen Belastungsstörung (PTBS) als weitere Unfallfolge sowie eine Verletztenrente nach einer Minderung der Erwerbsfähigkeit (MdE) von mindestens 50 vH. Sowohl das Sozialgericht als auch das Bayerische Landessozialgericht lehnten dies ab; das LSG wies die Berufung mit Urteil vom 10. Juni 2026 zurück und ließ die Revision nicht zu. Der Kläger legte dagegen Nichtzulassungsbeschwerde ein und rügte unter anderem, das A-Kriterium der PTBS sei fehlerhaft verneint worden, Flashbacks seien nicht berücksichtigt, eine erhöhte Vulnerabilität sei nicht einbezogen und sein persönliches Erscheinen sei aufgehoben worden, ohne ihn anzuhören. Außerdem warf er die Frage auf, ob ein Tatsachengericht einem Beteiligten, der krankheitsbedingt nicht an einer Begutachtung teilnehmen kann, eine schriftliche oder fernmündliche Ersatzbefragung eröffnen muss.",
+  "entscheidung": "Das BSG hat die Beschwerde des Klägers als unzulässig verworfen, weil er keinen Zulassungsgrund formgerecht dargelegt bzw. bezeichnet hat (§ 160a Abs. 2 Satz 3 SGG). Die aufgeworfene Frage zum A-Kriterium sei eine Tatfrage und keine revisionsrechtlich klärungsfähige Rechtsfrage; die Klärungsbedürftigkeit und Klärungsfähigkeit der Frage zur Ersatzform der Sachaufklärung seien nicht dargelegt, eine Divergenz fehle, und die Verletzung rechtlichen Gehörs sei nicht schlüssig bezeichnet. Die Kosten wurden nicht erstattet.</entscheidung>\n<parameter name=\"kurzfassung\">Ein Unfallversicherter wollte eine PTBS als Unfallfolge und eine Verletztenrente durchsetzen, nachdem das LSG die Berufung zurückgewiesen und die Revision nicht zugelassen hatte. Das BSG verwarf seine Nichtzulassungsbeschwerde als unzulässig, weil die Zulassungsgründe nicht formgerecht dargelegt waren.",
+  "kurzfassung": "Ein Kläger begehrte die Anerkennung einer Posttraumatischen Belastungsstörung (PTBS) als weitere Unfallfolge sowie eine Verletztenrente nach einer Minderung der Erwerbsfähigkeit (MdE) von mindestens 50 vH",
+  "kernaussagen": [
+   "Die Beurteilung, welche Bedeutung medizinischen Erkenntnissen und diagnostischen Kriterien für die Schwere eines Gesundheitsschadens zukommt, ist eine Tatfrage und keine revisionsrechtlich klärungsfähige Rechtsfrage.",
+   "Fehler bei der Ermittlung genereller Tatsachen können nur mit der Sachaufklärungsrüge (§ 160 Abs. 2 Nr. 3 Halbsatz 2 SGG i.V.m. § 103 SGG) geltend gemacht werden.",
+   "Wer eine Verletzung des rechtlichen Gehörs rügt, muss darlegen, dass er alles Zumutbare getan hat, um Gehör zu erhalten, und dass die Entscheidung auf der unterbliebenen Anhörung beruhen kann."
+  ],
+  "normen": [
+   "§ 160 Abs. 2 Nr. 1 SGG",
+   "§ 160 Abs. 2 Nr. 2 SGG",
+   "§ 160 Abs. 2 Nr. 3 SGG",
+   "§ 160a Abs. 2 Satz 3 SGG",
+   "§ 103 SGG",
+   "§ 111 SGG",
+   "Art. 103 Abs. 1 GG",
+   "Art. 3 Abs. 3 Satz 2 GG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Berater in der Unfallversicherung heißt das: Die Zulassung der Revision bei psychischen Unfallfolgen setzt eine klar formulierte, klärungsbedürftige und entscheidungserhebliche Rechtsfrage voraus, und Einwände zur medizinischen Tatsachenfeststellung gehören in die Sachaufklärungsrüge, nicht in die Grundsatzrüge.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BGH 12. Zivilsenat",
+  "datum": "2026-11-25",
+  "aktenzeichen": "XII ZR 14/26",
+  "ecli": "ECLI:DE:BGH:2026:251126UXIIZR14.26.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE621302026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:251126UXIIZR14.26.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Gewerbemiete: Kostendeckel für Instandhaltung, aber nicht für Wartung",
+  "sachverhalt": "Eine Ladenmieterin in einem Einkaufszentrum stritt mit ihrer Vermieterin über die Rückzahlung von Nebenkosten für Wartungs- und Instandhaltungsmaßnahmen an Gemeinschaftsanlagen. Der Mietvertrag enthielt formularmäßige Klauseln, nach denen der Mieter anteilig alle Betriebs- und Nebenkosten trägt; Instandhaltungs- und Instandsetzungskosten für Gemeinschaftsanlagen waren auf 5 % der Jahresgesamtmiete begrenzt, Wartungskosten jedoch nicht. Die Mieterin widersprach den Nebenkostenabrechnungen 2019 bis 2021 und verlangte Wartungs- und Instandhaltungskosten von rund 37.800 € zurück. Das Landgericht gab der Klage statt. Das Oberlandesgericht sprach der Mieterin nur einen Teilbetrag von zuletzt 19.100,92 € brutto zu, weil die Wartungsklausel wegen fehlender Kostendeckelung unwirksam sei, und wies die Klage im Übrigen ab.",
+  "entscheidung": "Der BGH hat das Berufungsurteil auf die Revision der Vermieterin aufgehoben und die Klage vollständig abgewiesen; die Anschlussrevision der Mieterin wurde zurückgewiesen. Die Wartungsklausel ist wirksam, weil bei Gewerberaummietverhältnissen eine Klausel, die Wartungskosten unbegrenzt umlegt, Instandhaltungs- und Instandsetzungskosten dagegen der Höhe nach deckelt, den Mieter nicht unangemessen benachteiligt (§ 307 Abs. 1, 2 BGB). Die Klausel ist auch hinreichend transparent; die Abgrenzung zwischen Wartung und Instandhaltung sowie der Begriff Erneuerung sind ausreichend klar. Die Kostendeckelung von 5 % der Jahresgesamtmiete vermeidet eine übermäßige Belastung.",
+  "kurzfassung": "Eine Ladenmieterin wehrte sich in einem Einkaufszentrum gegen die Umlage von Wartungs- und Instandhaltungskosten für Gemeinschaftsanlagen. Der BGH entschied, dass eine Formularklausel, die nur Instandhaltungskosten deckelt, Wartungskosten dagegen unbegrenzt umlegt, im Gewerberaummietrecht wirksam ist, und wies die Klage ab.",
+  "kernaussagen": [
+   "Im Gewerberaummietrecht benachteiligt eine Formularklausel den Mieter nicht unangemessen, wenn sie Instandhaltungs- und Instandsetzungskosten für Gemeinschaftsanlagen der Höhe nach begrenzt, Wartungskosten dagegen unbegrenzt umlegt.",
+   "Eine Nebenkostenklausel ist nicht intransparent, wenn sie Wartung und Instandhaltung klar voneinander abgrenzt und die Kostenkategorien trennbar sind.",
+   "Die Begrenzung von Instandhaltungs- und Instandsetzungskosten auf 5 % der Jahresgesamtmiete verhindert eine übermäßige Belastung des Gewerberaummieters."
+  ],
+  "normen": [
+   "§ 307 Abs. 1 Satz 1 BGB",
+   "§ 307 Abs. 1 Satz 2 BGB",
+   "§ 307 Abs. 2 BGB",
+   "§ 1 Abs. 2 Nr. 2 BetrKV",
+   "§ 556 Abs. 1 Satz 1 BGB"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Vermieter gewerblicher Objekte können Wartungskosten für Gemeinschaftsanlagen unbegrenzt umlegen, sofern Instandhaltungs- und Instandsetzungskosten in der Klausel gedeckelt und die Kategorien klar getrennt sind; Mieterberater sollten Klauseln auf diese Abgrenzung prüfen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 2. Senat",
+  "datum": "2026-11-25",
+  "aktenzeichen": "B 2 U 67/26 B",
+  "ecli": "ECLI:DE:BSG:2026:251126BB2U6726B0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE133431215&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:251126BB2U6726B0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Anrechnung von Unfallrenten auf Rentennachzahlung: Nichtzulassungsbeschwerde unzulässig",
+  "sachverhalt": "Die Klägerin ist Sonderrechtsnachfolgerin eines verstorbenen Versicherten und verlangte die Auszahlung einer Rentennachzahlung von rund 91.000 Euro, die die Beklagte einbehalten und an die Beigeladene erstattet hatte. Das Landessozialgericht Niedersachsen-Bremen wies das Begehren mit Urteil vom 5. Juni 2026 ab und ließ die Revision nicht zu. Die Klägerin erhob dagegen Nichtzulassungsbeschwerde und rügte Verfahrensmängel sowie die grundsätzliche Bedeutung der Rechtssache. Im Kern ging es um die Frage, ob die Freibetragsregelung des § 93 Abs. 2 Nr. 2 Buchst. b SGB VI auch auf die Berufskrankheit Nr. 4104 analog anzuwenden ist.",
+  "entscheidung": "Der Senat hat die Nichtzulassungsbeschwerde als unzulässig verworfen, weil die Klägerin weder einen Verfahrensmangel noch eine grundsätzliche Bedeutung in der nach § 160a Abs. 2 Satz 3 SGG gebotenen Weise dargelegt hat. Die Rügen zur Nichtberücksichtigung von Vortrag stellen lediglich die Beweiswürdigung in Frage, die keinen Verfahrensmangel begründen kann. Die vorgelegte Rechtsfrage zur analogen Anwendung des § 93 SGB VI wurde nicht hinreichend auf Klärungsbedürftigkeit und Klärungsfähigkeit hin begründet; auch die Verfassungsmäßigkeit der Anrechnung wurde nicht substantiiert angegriffen. Kosten werden nicht erstattet.",
+  "kurzfassung": "Eine Versicherte-Nachfolgerin wollte eine einbehaltene Rentennachzahlung von rund 91.000 Euro ausgezahlt erhalten, weil sie eine analoge Anwendung der Freibetragsregelung des § 93 SGB VI auf eine Berufskrankheit verlangte. Das BSG hat die Nichtzulassungsbeschwerde gegen das Urteil des LSG als unzulässig verworfen, da weder ein Verfahrensmangel noch eine grundsätzliche Bedeutung hinreichend dargelegt war.",
+  "kernaussagen": [
+   "Die Rüge einer Verletzung des rechtlichen Gehörs setzt die substantiierte Darlegung voraus, welcher konkrete Tatsachenvortrag übergangen wurde und warum das Urteil bei dessen Berücksichtigung anders hätte ausfallen können.",
+   "Eine Rüge, das Gericht habe die Beweiswürdigung fehlerhaft vorgenommen, kann nicht als Verfahrensmangel geltend gemacht werden (§ 160 Abs. 2 Nr. 3 Halbsatz 2 SGG).",
+   "Die grundsätzliche Bedeutung einer Rechtsfrage erfordert die Darlegung ihrer Klärungsbedürftigkeit, Klärungsfähigkeit und Breitenwirkung; die bloße Behauptung einer planwidrigen Regelungslücke oder Wesensähnlichkeit genügt dafür nicht."
+  ],
+  "normen": [
+   "§ 160 Abs. 2 SGG",
+   "§ 160a Abs. 2 Satz 3 SGG",
+   "§ 136 Abs. 1 Nr. 6 SGG",
+   "§ 128 Abs. 1 Satz 1 SGG",
+   "§ 93 Abs. 2 Nr. 2 Buchst. b SGB VI",
+   "Art. 103 Abs. 1 GG",
+   "Art. 3 Abs. 1 GG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Berater zeigt der Beschluss, dass Nichtzulassungsbeschwerden zur Anrechnung von Unfallrenten auf Rentenleistungen nur bei konkreter Darlegung von Verfahrensmängeln und einer detaillierten Begründung der Klärungsbedürftigkeit Aussicht haben.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 6. Zivilsenat",
@@ -583,6 +992,100 @@
    "baurecht": 0
   },
   "erfasst": "2026-11-28"
+ },
+ {
+  "gericht": "BSG 2. Senat",
+  "datum": "2026-11-18",
+  "aktenzeichen": "B 2 U 65/26 B",
+  "ecli": "ECLI:DE:BSG:2026:181126BB2U6526B0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE133421215&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:181126BB2U6526B0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Nichtzulassungsbeschwerde in Unfallversicherungssache mangels formgerechter Darlegung unzulässig",
+  "sachverhalt": "Der Kläger stritt mit dem Unfallversicherungsträger über die Anerkennung von Gesundheitsfolgen und Leistungen aus einem geltend gemachten Arbeitsunfall. Das Sozialgericht hatte die Klage durch Gerichtsbescheid vom 27.1.2025 abgewiesen, und das Bayerische Landessozialgericht wies die Berufung mit Urteil vom 13.4.2026 zurück. Gegen die Nichtzulassung der Revision legte der Kläger Beschwerde ein und beantragte zugleich Prozesskostenhilfe mit Beiordnung seines Bevollmächtigten. Er rügte im Wesentlichen Verfahrensfehler, insbesondere eine unzureichende Sachaufklärung, die Nichteinholung eines Gutachtens sowie eine fehlerhafte Besetzung des Gerichts, daneben grundsätzliche Bedeutung und eine Divergenz. Das Bundessozialgericht hatte über den PKH-Antrag und die Zulässigkeit der Beschwerde zu entscheiden.",
+  "entscheidung": "Der Antrag auf Prozesskostenhilfe und Beiordnung wurde abgelehnt, weil die Nichtzulassungsbeschwerde keine hinreichende Erfolgsaussicht hat. Die Beschwerde ist unzulässig verworfen worden, weil die Zulassungsgründe (Verfahrensmangel, grundsätzliche Bedeutung, Divergenz) nicht formgerecht dargelegt bzw bezeichnet wurden. Tragend ist insbesondere, dass es an einer zusammenhängenden, vollständigen Sachverhalts- und Verfahrensdarstellung fehlt, Verfahrensrügen auf eine unzulässige Beweiswürdigung gestützt werden und die Rügeausschlüsse des § 160 Abs 2 Nr 3 Halbsatz 2 SGG nicht umgangen werden können.",
+  "kurzfassung": "Ein Kläger wollte gegen die Nichtzulassung der Revision in einer Unfallversicherungssache vorgehen und beantragte dafür Prozesskostenhilfe. Das BSG lehnte PKH ab und verwarf die Beschwerde als unzulässig, weil die Zulassungsgründe nicht formgerecht dargelegt wurden.",
+  "kernaussagen": [
+   "Eine Nichtzulassungsbeschwerde muss den Verfahrensmangel durch eine zusammenhängende, vollständige und aus sich heraus verständliche Darstellung des Streitgegenstands, des Sachverhalts und der Verfahrensgeschichte bezeichnen.",
+   "Auf eine fehlerhafte Beweiswürdigung kann eine Nichtzulassungsbeschwerde als Verfahrensfehler nicht gestützt werden.",
+   "Grundsätzliche Bedeutung erfordert eine verallgemeinerungsfähige, normbezogene Rechtsfrage, deren Klärungsbedürftigkeit und Klärungsfähigkeit darzulegen sind."
+  ],
+  "normen": [
+   "§ 160 Abs 2 SGG",
+   "§ 160a Abs 2 SGG",
+   "§ 160 Abs 2 Nr 3 Halbsatz 2 SGG",
+   "§ 103 SGG",
+   "§ 109 SGG",
+   "§ 128 Abs 1 Satz 1 SGG",
+   "§ 73a SGG iVm § 114 ZPO",
+   "§ 8 Abs 1 SGB VII",
+   "§ 56 SGB VII",
+   "Art 101 Abs 1 Satz 2 GG",
+   "Art 103 Abs 1 GG",
+   "Art 267 AEUV"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Wer Nichtzulassungsbeschwerden erhebt, muss Streitgegenstand, Prozessgeschichte und Zulassungsgrund vollständig und aus sich heraus verständlich darlegen, da das BSG sonst ohne Akteneinsicht nicht prüfen kann und Verfahrensrügen zur Beweiswürdigung nicht tragen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BGH 12. Zivilsenat",
+  "datum": "2026-11-18",
+  "aktenzeichen": "XII ZR 11/26",
+  "ecli": "ECLI:DE:BGH:2026:181126BXIIZR11.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE617642026&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BGH:2026:181126BXIIZR11.26.0",
+  "gebiete": [
+   "mietrecht"
+  ],
+  "titel": "Mietdauer und Gehörsverletzung bei mündlicher Verlängerungsabrede",
+  "sachverhalt": "Die Klägerin, neue Eigentümerin eines Grundstücks mit Kühl- und Produktionsgebäuden, verlangt von der Beklagten als früherer Mieterin Schadensersatz wegen verspäteter Räumung und Herausgabe sowie wegen nicht beseitigter Verunreinigungen und Schäden. Der Mietvertrag endete laut Vertrag am 28. Februar 2021; eine Ergänzungsvereinbarung von 2018 verlängerte das Mietverhältnis bis zum 31. März 2022. Die Beklagte behauptet weitere mündliche Einigungen mit der Voreigentümerin aus Oktober 2020 und Februar 2021, wonach das Mietverhältnis unbefristet fortlaufen sollte, sowie ein Telefonat von Juni 2021. Das Landgericht erklärte die Klage durch Teil-Grundurteil dem Grunde nach für gerechtfertigt; das Oberlandesgericht wies die Berufung zurück, weil die Beklagte die behaupteten Vereinbarungen nicht schlüssig vorgetragen habe. Die Beklagte begehrte mit der Nichtzulassungsbeschwerde die Zulassung der Revision.",
+  "entscheidung": "Der BGH hat die Revision zugelassen und das Urteil des Oberlandesgerichts aufgehoben; die Sache wurde zur erneuten Verhandlung und Entscheidung zurückverwiesen. Tragend ist, dass das Berufungsgericht die Substantiierungsanforderungen überspannt und die angebotenen Zeugen (B. und L.) nicht vernommen hat, was den Anspruch auf rechtliches Gehör (Art. 103 Abs. 1 GG) verletzt. Eine mündliche Einigung muss nicht wörtlich wiedergegeben werden; die Vorwegnahme der Beweiswürdigung ist unzulässig.",
+  "kurzfassung": "Eine frühere Gewerberaummieterin wehrte sich gegen Räumungsschadensersatz und machte geltend, das Mietverhältnis sei mündlich unbefristet verlängert worden. Der BGH hob das Berufungsurteil auf, weil das Oberlandesgericht die Anforderungen an den Vortrag überspannt und die angebotenen Zeugen nicht vernommen hatte.",
+  "kernaussagen": [
+   "Für den schlüssigen Vortrag einer mündlichen Vertragsänderung ist nicht der genaue Wortlaut des Gesprächs erforderlich.",
+   "Die Nichtberücksichtigung eines erheblichen Beweisangebots aufgrund vorweggenommener Beweiswürdigung verletzt Art. 103 Abs. 1 GG.",
+   "Eine mündlich getroffene Änderung der Vertragslaufzeit geht bei einer Allgemeinen Geschäftsbedingung der doppelten Schriftformklausel als Individualabrede nach § 305b BGB vor (Vorbehalt der Feststellung)."
+  ],
+  "normen": [
+   "Art. 103 Abs. 1 GG",
+   "§ 544 ZPO",
+   "§ 543 Abs. 2 Satz 1 Nr. 2 ZPO",
+   "§ 13 Abs. 2 Mietvertrag (doppelte Schriftformklausel)",
+   "§ 305b BGB",
+   "§ 580a Abs. 2 BGB"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Bei Streit über mündlich vereinbarte Mietzeitverlängerungen trotz doppelter Schriftformklausel müssen Gerichte angebotene Zeugen vollständig vernehmen, und Vermieter wie Mieter sollten Gespräche über Vertragslaufzeiten möglichst schriftlich dokumentieren.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 3,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "EuGH",
@@ -1847,6 +2350,49 @@
   "erfasst": "2026-12-12"
  },
  {
+  "gericht": "BVerwG 1. Wehrdienstsenat",
+  "datum": "2026-10-29",
+  "aktenzeichen": "1 WB 37.25",
+  "ecli": "ECLI:DE:BVerwG:2026:291026B1WB37.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600711&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "Ausgleichszeiten für Rufbereitschaften werden erst mit der Gutschrift auf dem Gleitzeitkonto Arbeitszeit und unterliegen erst danach der Kappung nach § 16 Abs. 4 SAZV.",
+  "id": "ECLI:DE:BVerwG:2026:291026B1WB37.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Ausgleich von Rufbereitschaft auf dem Gleitzeitkonto der Soldaten",
+  "sachverhalt": "Ein Berufssoldat im Dienstgrad Hauptmann nahm an der Gleitzeit teil und leistete in den Monaten Januar und Februar 2024 insgesamt rund 380 Stunden Rufbereitschaft. Im Oktober 2024 wurden ihm dafür rückwirkend 43 Stunden und 52 Minuten auf dem Gleitzeitkonto für den Abrechnungszeitraum 1. Oktober 2023 bis 30. September 2024 gutgeschrieben, sodass ein Guthaben von 55 Stunden und 2 Minuten entstand; davon wurden nur 40 Stunden in den folgenden Abrechnungszeitraum übertragen, der Rest von 15 Stunden und 2 Minuten wurde gekappt. Der Soldat legte Beschwerde ein und rügte, die Soldatenarbeitszeitverordnung sehe für den Ausgleich von Rufbereitschaft eine Frist von zwölf Monaten vor. Das Bundesministerium der Verteidigung wies die Beschwerde mit Bescheid vom 11. Februar 2025 zurück, woraufhin der Soldat den wehrdienstgerichtlichen Antrag stellte. Der Antrag auf Zeitgutschrift war nach dem Text der Entscheidung erfolgreich; eine Entscheidung der Vorinstanzen ist im vorliegenden Auszug nicht wiedergegeben.",
+  "entscheidung": "Das BVerwG hat den Beschwerdebescheid des Bundesministeriums der Verteidigung vom 11. Februar 2025 aufgehoben und das Ministerium verpflichtet, dem Gleitzeitkonto des Soldaten 15 Stunden und 2 Minuten gutzuschreiben; die Kosten trägt der Bund. Tragend ist, dass bei Gleitzeit die Gutschrift auf dem Gleitzeitkonto der verordnungsgemäße Ausgleich nach § 12 Abs. 1 SAZV ist, die Abgeltung also bereits in der Gutschrift liegt, und dass Rufbereitschaft keine Arbeitszeit ist, weshalb kein Ausgleich im Abrechnungszeitraum der Rufbereitschaft verlangt werden kann. Die Kappung nach § 16 Abs. 4 SAZV greift daher erst nach der Gutschrift, und der Soldat muss den Ausgleich nicht zeitnah geltend machen.",
+  "kurzfassung": "Ein Berufssoldat verlangte die Gutschrift von 15 Stunden und 2 Minuten, die nach einer Kappung seines Gleitzeitkontos verloren gegangen waren. Das BVerwG gab dem Antrag statt: Ausgleichszeiten für Rufbereitschaft werden erst mit der Gutschrift Arbeitszeit und unterliegen danach erst der Kappung.",
+  "kernaussagen": [
+   "Der Ausgleich für Rufbereitschaft nach § 12 Abs. 1 SAZV erfolgt bei Gleitzeit durch Gutschrift auf dem Gleitzeitkonto, die die Abgeltung bereits darstellt.",
+   "Zeiten der Rufbereitschaft sind keine Arbeitszeit, weshalb kein Ausgleich innerhalb des Abrechnungszeitraums der Rufbereitschaft verlangt werden kann.",
+   "Ausgleichszeiten für Rufbereitschaft unterliegen erst nach ihrer Gutschrift der Kappung nach § 16 Abs. 4 SAZV."
+  ],
+  "normen": [
+   "§ 12 Abs. 1 SAZV",
+   "§ 16 Abs. 4 SAZV",
+   "§ 17 Abs. 1 und 3 WBO",
+   "§ 21 Abs. 2 WBO",
+   "§ 30c SG"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Für Dienststellen und Berater im Soldatenbereich bedeutet die Entscheidung, dass Gutschriften für Rufbereitschaft im Gleitzeitmodell nicht rückwirkend in den Vorperiode-Abrechnungszeitraum gehören und erst danach einer Kappung unterliegen; die Frist von zwölf Monaten nach § 12 Abs. 1 SAZV ist bei der Abrechnung zu beachten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "BGH 8. Zivilsenat",
   "datum": "2026-10-28",
   "aktenzeichen": "VIII ZR 177/24",
@@ -2117,6 +2663,50 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BVerwG 1. Wehrdienstsenat",
+  "datum": "2026-10-22",
+  "aktenzeichen": "1 W-VR 17.26",
+  "ecli": "ECLI:DE:BVerwG:2026:221026B1WVR17.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600668&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Wird ein Soldat vom Lehrgang Generalstabs-/Admiralstabsdienst National (LGAN) wegen disziplinarer Ermittlungen zurückgestellt und werden diese Ermittlungen mangels Dienstvergehen eingestellt, ist keine erneute Prüfung der fachlichen Eignung vorgesehen. 2. Der Eilantrag auf vorläufige Teilnahme am LGAN nimmt die in der Hauptsache begehrte endgültige Einplanung nicht vorweg. Er sichert diese vielmehr.",
+  "id": "ECLI:DE:BVerwG:2026:221026B1WVR17.26.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Zurückstellung vom Generalstabslehrgang nach eingestellten Disziplinarermittlungen",
+  "sachverhalt": "Ein Berufssoldat, zuletzt Kompaniechef, war 2024 für den Generalstabslehrgang LGAN 2025 ausgewählt worden, nachdem seine Versetzung zum Zweck der Teilnahme vorbereitet worden war. Wegen Vorgängen in seiner Kompanie wurde er nach laufenden disziplinaren Ermittlungen zurückgestellt; die Ermittlungen wurden später ohne Feststellung eines Dienstvergehens eingestellt. Trotz dieses Ausgangs lehnte das Bundesministerium der Verteidigung eine erneute Einplanung für den laufenden LGAN 2026 ab und verwies auf eine erneute Prüfung der fachlichen Eignung und Führungsqualitäten. Der Soldat beantragte im Wege der einstweiligen Anordnung seine vorläufige Teilnahme am LGAN 2026 bis zur bestandskräftigen Entscheidung über seine Beschwerde. Das Bundesverwaltungsgericht gab dem Antrag statt.",
+  "entscheidung": "Das Bundesverwaltungsgericht verpflichtete das Bundesministerium der Verteidigung im Wege der einstweiligen Anordnung, den Soldaten vorläufig am LGAN 2026 teilnehmen zu lassen. Tragend ist, dass der Soldat aus Gleichbehandlung (Art. 3 Abs. 1 GG) in Verbindung mit der Allgemeinen Regelung A-1340/32 einen Anspruch auf Einsteuerung nach Wegfall des Zurückstellungsgrundes hat. Eine erneute Eignungsprüfung ohne ordnungsgemäße neue Zurückstellung und ohne tragfähige Begründung ist voraussichtlich rechtswidrig; der Antrag nimmt die Hauptsache nicht vorweg, sondern sichert sie.",
+  "kurzfassung": "Ein Berufssoldat wurde vom Generalstabslehrgang LGAN zurückgestellt, weil disziplinare Ermittlungen liefen, die später ohne Dienstvergehen eingestellt wurden. Das BVerwG verpflichtete den Dienstherrn im Eilverfahren, ihn vorläufig am LGAN 2026 teilnehmen zu lassen.",
+  "kernaussagen": [
+   "Aus der Zulassung zum Generalstabslehrgang folgt bei Wegfall des Zurückstellungsgrundes ein Gleichbehandlungsanspruch auf Einsteuerung in den nächsten Lehrgang.",
+   "Eine Zurückstellung wegen disziplinarer Eignungszweifel entfällt mit der Einstellung des Verfahrens ohne Dienstvergehen, und eine erneute Eignungsprüfung erfordert eine neue, ordnungsgemäße Zurückstellung mit anderen Gründen.",
+   "Ein Eilantrag auf vorläufige Teilnahme nimmt die Hauptsache nicht vorweg, wenn er die begehrte endgültige Einplanung sichert."
+  ],
+  "normen": [
+   "Art. 3 Abs. 1 GG",
+   "§ 123 Abs. 1 S. 2 VwGO",
+   "§ 123 Abs. 3 VwGO",
+   "§ 938 Abs. 1 ZPO",
+   "§ 23a Abs. 2 S. 1 WBO",
+   "Nr. 314 AR A-1340/32"
+  ],
+  "bedeutung": "gering",
+  "praxis": "Dienstherren dürfen eine Zurückstellung von Lehrgängen nach eingestellten Ermittlungen nicht stillschweigend in eine erneute Eignungsprüfung umdeuten, sondern müssen neue Gründe ausdrücklich und begründet benennen, und Berater sollten Gleichbehandlungsansprüche aus den Verwaltungsvorschriften im Eilrechtsschutz prüfen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 1. Zivilsenat",
@@ -2516,6 +3106,50 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BFH 6. Senat",
+  "datum": "2026-10-15",
+  "aktenzeichen": "VI R 19/25",
+  "ecli": "ECLI:DE:BFH:2026:U.151026.VIR19.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=STRE202650197&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "NV: Die Entscheidung der Pflegekasse über den Pflegegrad ist Grundlagenbescheid im Sinne des § 171 Abs. 10 Satz 1 der Abgabenordnung für die Gewährung des Pflege-Pauschbetrags gemäß § 33b Abs. 6 des Einkommensteuergesetzes.",
+  "id": "ECLI:DE:BFH:2026:U.151026.VIR19.25.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Pflegegrad-Bescheid als Grundlagenbescheid für den Pflege-Pauschbetrag",
+  "sachverhalt": "Ein Ehepaar wehrte sich gegen das Finanzamt, das in den Einkommensteuerbescheiden 2021 und 2022 nur den Behinderten-Pauschbetrag berücksichtigt hatte. Der Mann pflegte seine Mutter, für die die Pflegekasse ab September 2021 den Pflegegrad 4 festgestellt hatte, zusammen mit einem ambulanten Pflegeteam in der gemeinsamen Wohnung; auch für die Ehefrau bestand seit 2017 ein Pflegegrad 2. Die Kläger hatten keine Pflege-Pauschbeträge beantragt, sondern erst im April 2024 die Pflegegrad-Bescheide vorgelegt und die Änderung der bestandskräftigen Steuerbescheide verlangt. Das Finanzamt lehnte eine Änderung nach § 173 AO ab und verneinte auch eine Änderung nach § 175 Abs. 1 Satz 1 Nr. 1 AO, weil der Grundlagenbescheid vor dem Folgebescheid ergangen sei. Das Finanzgericht gab der Klage statt.",
+  "entscheidung": "Der BFH hat die Revision des Finanzamts zurückgewiesen. Die Pflegegrad-Bescheide der Pflegekassen sind Grundlagenbescheide im Sinne von § 171 Abs. 10 Satz 1 AO, weil sie nach § 33b Abs. 7 EStG i.V.m. § 65 Abs. 2a EStDV und § 62a SGB XII für die Finanzverwaltung bindend sind. Dass der Grundlagenbescheid vor dem Folgebescheid erging und der Pflege-Pauschbetrag noch weitere Voraussetzungen hat, steht einer Änderung nach § 175 Abs. 1 Satz 1 Nr. 1 AO nicht entgegen; auch die erstmalige Ausübung des Wahlrechts ist im Rahmen dieser Änderung zulässig.",
+  "kurzfassung": "Ein Ehepaar verlangte nachträglich Pflege-Pauschbeträge, nachdem die Pflegekassen Pflegegrade festgestellt hatten, die das Finanzamt zunächst nicht berücksichtigte. Der BFH bestätigte, dass Pflegegrad-Bescheide Grundlagenbescheide für den Steuerbescheid sind und eine Änderung nach § 175 AO ermöglichen.",
+  "kernaussagen": [
+   "Die Entscheidung der Pflegekasse über den Pflegegrad ist Grundlagenbescheid im Sinne des § 171 Abs. 10 Satz 1 AO für die Gewährung des Pflege-Pauschbetrags nach § 33b Abs. 6 EStG.",
+   "Dass ein Grundlagenbescheid nur einzelne Voraussetzungen des Folgebescheids regelt, schließt eine Änderung nach § 175 Abs. 1 Satz 1 Nr. 1 AO nicht aus.",
+   "Die Änderung nach § 175 Abs. 1 Satz 1 Nr. 1 AO ist auch zulässig, wenn der Grundlagenbescheid vor dem Folgebescheid erlassen wurde und das Wahlrecht erstmals ausgeübt wird."
+  ],
+  "normen": [
+   "§ 171 Abs. 10 Satz 1 AO",
+   "§ 175 Abs. 1 Satz 1 Nr. 1 AO",
+   "§ 33b Abs. 6 und Abs. 7 EStG",
+   "§ 65 Abs. 2a EStDV",
+   "§ 62a SGB XII",
+   "§§ 15 ff. SGB XI"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Steuerpflichtige mit pflegebedürftigen Angehörigen können bestandskräftige Steuerbescheide über § 175 Abs. 1 Satz 1 Nr. 1 AO korrigieren lassen, wenn ein Pflegegrad nachträglich vorgelegt wird; Berater sollten die Pflegegrad-Bescheide und die Angabe der Identifikationsnummer prüfen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 5. Zivilsenat",
@@ -3118,6 +3752,57 @@
   "erfasst": "2026-12-15"
  },
  {
+  "gericht": "BSG 10. Senat",
+  "datum": "2026-09-29",
+  "aktenzeichen": "B 10/12 R 2/24 R",
+  "ecli": "ECLI:DE:BSG:2026:290926UB1012R224R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE197350205&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:290926UB1012R224R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Aufstockung freiwilliger Rentenbeiträge für bereits belegte Monate",
+  "sachverhalt": "Die Klägerin zahlte für das Jahr 2019 monatlich den Mindestbeitrag zur freiwilligen Rentenversicherung. Nach dem Jahreswechsel überwies sie zusätzlich 5.998,28 Euro, um den Regelbeitrag zu erreichen, und wollte diesen Betrag dem Jahr 2019 zuordnen. Die Deutsche Rentenversicherung lehnte dies mit Bescheid vom 7.1.2020 ab und berief sich auf einen Verbrauch des Wahlrechts sowie ein Aufstockungsverbot aus § 8 Abs 1 Satz 2 RV-BZV; der Widerspruch blieb erfolglos. Das Sozialgericht wies die Klage ab, das Landessozialgericht gab der Berufung der Klägerin hinsichtlich der Beitragshöhe für 2019 statt und verpflichtete die Beklagte zur Änderung des Bescheids vom 21.2.2019. Die Beklagte legte Revision ein.",
+  "entscheidung": "Das Bundessozialgericht hob das Berufungsurteil auf, soweit es der Klägerin ein Aufstockungsrecht für 2019 zusprach, und wies die Berufung insgesamt zurück. Tragend ist, dass der Bescheid vom 21.2.2019 eine bindende Sperrwirkung enthielt, die die Klägerin nicht mehr angefochten hatte; infolge der Bindungswirkung musste der Senat nicht entscheiden, ob diese Sperrwirkung materiell rechtmäßig war. Eine Abänderung nach § 48 Abs 1 SGB X scheiterte, weil es an einer objektiven Änderung der tatsächlichen oder rechtlichen Verhältnisse fehlte; ein geänderter Wille ist dafür nicht ausreichend.",
+  "kurzfassung": "Eine Versicherte wollte nachträglich zusätzliche Rentenbeiträge für ein bereits mit Mindestbeiträgen belegtes Kalenderjahr zahlen, um den Regelbeitrag zu erreichen. Das BSG wies die Klage ab, weil der bindend gewordene Bescheid eine Sperrwirkung enthielt und sich die Verhältnisse nicht objektiv geändert hatten.",
+  "kernaussagen": [
+   "Ein bindend gewordener Bescheid über die Beitragshöhe freiwilliger Rentenbeiträge kann eine Sperrwirkung für bereits mit Beiträgen belegte Monate entfalten.",
+   "Ein bloß geänderter Wille des Versicherten stellt keine wesentliche Änderung der tatsächlichen Verhältnisse im Sinne von § 48 Abs 1 SGB X dar.",
+   "Die Frage, ob § 8 Abs 1 Satz 2 RV-BZV ein allgemeines Aufstockungsverbot begründet, kann offenbleiben, wenn die Bindungswirkung des Bescheids greift."
+  ],
+  "normen": [
+   "§ 7 SGB VI",
+   "§ 197 Abs 2 SGB VI",
+   "§ 198 Satz 1 SGB VI",
+   "§ 178 Abs 2 SGB VI",
+   "§ 8 Abs 1 Satz 2 RV-BZV",
+   "§ 48 Abs 1 SGB X",
+   "§ 31 SGB X",
+   "§ 54 Abs 1 SGG",
+   "§ 55 Abs 1 Nr 1 SGG",
+   "§ 123 SGG",
+   "§ 163 SGG",
+   "§ 170 Abs 2 SGG",
+   "§ 193 SGG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Versicherte und Berater sollten bei freiwilligen Rentenbeiträgen die Sperrwirkung bestandskräftiger Beitragsbescheide beachten, da nachträgliche Aufstockungen für bereits belegte Monate in der Regel scheitern.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "BGH 5. Zivilsenat",
   "datum": "2026-09-25",
   "aktenzeichen": "V ZR 214/25",
@@ -3205,6 +3890,51 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 1. Wehrdienstsenat",
+  "datum": "2026-09-24",
+  "aktenzeichen": "1 W-VR 15.26",
+  "ecli": "ECLI:DE:BVerwG:2026:240926B1WVR15.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600665&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Eine vorläufige Untersagung der Betrauung mit einer sicherheitsempfindlichen Tätigkeit nach § 16 Abs. 3 SÜG stellt eine truppendienstliche Maßnahme nach § 17 Abs. 3 WBO dar, die auch Gegenstand eines gerichtlichen Eilverfahrens sein kann. 2. § 16 Abs. 3 SÜG verlangt eine Ermessensentscheidung des zuständigen Geheimschutzbeauftragten, die nicht erstmals im gerichtlichen Eilverfahren nachholbar ist.",
+  "id": "ECLI:DE:BVerwG:2026:240926B1WVR15.26.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Vorläufige Untersagung sicherheitsempfindlicher Tätigkeit: Fehlender Ermessensausübung im Eilverfahren",
+  "sachverhalt": "Ein Berufssoldat im Dienstgrad Brigadegeneral, der als Abteilungsleiter in der Ständigen Vertretung der Bundesrepublik bei einer internationalen Organisation tätig war, wurde im Juni 2026 vom Geheimschutzbeauftragten des Bundesministeriums der Verteidigung vorläufig davon ausgeschlossen, weiterhin mit einer sicherheitsempfindlichen Tätigkeit betraut zu werden.",
+  "entscheidung": "Das Bundesverwaltungsgericht hat die aufschiebende Wirkung des Antrags auf gerichtliche Entscheidung angeordnet und dem Bund die Kosten des Eilverfahrens auferlegt. Die vorläufige Untersagung nach § 16 Abs. 3 SÜG ist eine truppendienstliche Maßnahme, die einem Eilverfahren zugänglich ist, und verlangt eine Ermessensentscheidung des Geheimschutzbeauftragten. Da der Bescheid keine Ermessenserwägungen enthielt, liegt voraussichtlich ein Ermessensausfall vor, der im gerichtlichen Eilverfahren nicht durch erstmalige Ermessensbetätigung geheilt werden kann.",
+  "kurzfassung": "Ein Brigadegeneral wehrte sich gegen die vorläufige Untersagung seiner sicherheitsempfindlichen Tätigkeit wegen Kontakten zu einer festgenommenen Agentenverdächtigen. Das BVerwG ordnete die aufschiebende Wirkung an, weil der Bescheid keine Ermessenserwägungen enthielt und diese nicht erstmals im Eilverfahren nachholbar sind.",
+  "kernaussagen": [
+   "Eine vorläufige Untersagung der Betrauung mit einer sicherheitsempfindlichen Tätigkeit nach § 16 Abs. 3 SÜG ist eine truppendienstliche Maßnahme, die Gegenstand eines gerichtlichen Eilverfahrens sein kann.",
+   "Die Untersagung nach § 16 Abs. 3 SÜG verlangt eine Ermessensentscheidung des Geheimschutzbeauftragten, die sich aus einer Auseinandersetzung mit dem Einzelfall ergibt.",
+   "Ein Ermessensausfall kann im gerichtlichen Eilverfahren nicht durch eine erstmalige Ermessensbetätigung geheilt werden; ein vollständiges Nachschieben von Gründen ist nach § 114 Satz 2 VwGO nicht möglich."
+  ],
+  "normen": [
+   "§ 16 Abs. 3 SÜG",
+   "§ 17 Abs. 3 WBO",
+   "§ 17 Abs. 6 WBO",
+   "§ 39 Abs. 1 VwVfG",
+   "§ 45 Abs. 1 Nr. 2 und Abs. 2 VwVfG",
+   "§ 114 Satz 2 VwGO",
+   "§ 5 Abs. 1 Nr. 2 Buchst. a SÜG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Behörden müssen auch vorläufige Sicherheitsmaßnahmen nach § 16 Abs. 3 SÜG begründen und die Ermessensausübung vor Erlass des Bescheids dokumentieren, weil sich ein Ermessensausfall im Eilverfahren nicht mehr heilen lässt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 1,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 2. Zivilsenat",
@@ -3337,6 +4067,51 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 7. Senat",
+  "datum": "2026-09-16",
+  "aktenzeichen": "7 A 6.25",
+  "ecli": "ECLI:DE:BVerwG:2026:160926U7A6.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600649&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Der Begriff des angemessenen Sicherheitsabstands ist ein technisch-fachlich bestimmbarer Rechtsbegriff, der der vollen gerichtlichen Überprüfung unterliegt (im Anschluss an BVerwG, Urteile vom 20. Dezember 2012 - 4 C 11.11 - BVerwGE 145, 290 Rn. 20 m. w. N. und vom 27. März 2025 - 7 A 3.24 - NVwZ 2025, 1419 Rn. 28). Anhaltspunkte für die Bemessung des Sicherheitsabstands lassen sich dem Leitfaden \"Empfehlungen für Abstände zwischen Betriebsbereichen nach der Störfall-Verordnung und schutzbedürftigen Gebieten im Rahmen der Bauleitplanung - Umsetzung § 50 BImSchG\" der Kommission für Anlagensicherheit beim Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz (KAS-18) entnehmen. 2. Wird der angemessene Sicherheitsabstand eingehalten, ist davon auszugehen, dass eine Anlage zulasten außerhalb des Sicherheitsbereichs belegener Schutzobjekte keine sonstigen Gefahren im Sinne von § 5 Abs. 1 Nr. 1 BImSchG hervorruft.",
+  "id": "ECLI:DE:BVerwG:2026:160926U7A6.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Störfallrisiko LNG-Terminal: Klagebefugnis der Gemeinde verneint",
+  "sachverhalt": "Eine Gemeinde auf Rügen wehrt sich gegen eine immissionsschutzrechtliche Genehmigung für ein LNG-Terminal im Hafen Mukran, die den Betrieb von zwei schwimmenden Speicher- und Regasifizierungsanlagen sowie bis zu 110 LNG-Lieferschiffe pro Jahr bis Ende 2043 erlaubt. Ihren Widerspruch wies die Genehmigungsbehörde mangels Widerspruchsbefugnis als unzulässig zurück. Mit der Klage macht die Gemeinde geltend, ihre Bauleitplanung, kommunale Einrichtungen und fiskalischen Rechte seien einem schwerwiegenden Sicherheitsrisiko ausgesetzt, insbesondere betroffen sei ein vorhabenbezogener Bebauungsplan. Sie beantragt die Aufhebung des Genehmigungsbescheids in Gestalt des Widerspruchsbescheids. Der Senat hatte bereits einen Eilantrag mangels Antragsbefugnis abgelehnt; der Beklagte und die Beigeladene beantragen die Klageabweisung.",
+  "entscheidung": "Das Bundesverwaltungsgericht weist die Klage als unzulässig ab, weil der Gemeinde die Klagebefugnis nach § 42 Abs. 2 VwGO fehlt. Eine Verletzung der kommunalen Selbstverwaltung oder fiskalischer Rechte ist nicht möglich, da der angemessene Sicherheitsabstand von etwa 350 m (bei DN-50-Leckszenario maximal 855 m) zu den Schutzobjekten der Gemeinde (rund 1,6 km Entfernung) weit eingehalten ist und keine über das unmittelbare Umfeld hinausreichenden Fernwirkungen zu erwarten sind. Die Kosten trägt die Klägerin.",
+  "kurzfassung": "Eine Gemeinde klagte gegen die Genehmigung eines LNG-Terminals auf Rügen und berief sich auf Störfallrisiken für ihre Bauleitplanung, kommunale Einrichtungen und fiskalisches Eigentum. Das BVerwG wies die Klage als unzulässig ab, da die Gemeinde keine mögliche Verletzung eigener Rechte darlegen konnte.",
+  "kernaussagen": [
+   "Der angemessene Sicherheitsabstand im Sinne des § 3 Abs. 5c BImSchG ist ein technisch-fachlich bestimmbarer unbestimmter Rechtsbegriff, der der vollen gerichtlichen Überprüfung unterliegt.",
+   "Wird der angemessene Sicherheitsabstand eingehalten, ist davon auszugehen, dass eine Anlage zulasten außerhalb des Sicherheitsbereichs belegener Schutzobjekte keine sonstigen Gefahren im Sinne von § 5 Abs. 1 Nr. 1 BImSchG hervorruft.",
+   "Eine Gemeinde kann sich nicht zum Kontrolleur anderer staatlicher Behörden bei der Wahrung des objektiven öffentlichen Rechts aufschwingen; eine Verletzung der Klimaschutzziele kann sie deshalb nicht geltend machen."
+  ],
+  "normen": [
+   "§ 3 Abs. 5c BImSchG",
+   "§ 5 Abs. 1 Nr. 1 BImSchG",
+   "§ 29b BImSchG",
+   "§ 3 und § 4 der 12. BImSchV (Störfall-Verordnung)",
+   "§ 42 Abs. 2 VwGO",
+   "Art. 28 Abs. 2 Satz 1 GG",
+   "§ 2 Abs. 2 BauGB"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Anlagenbetreiber und Genehmigungsbehörden stärkt das Urteil die Bedeutung des KAS-18-Leitfadens und die Einhaltung des angemessenen Sicherheitsabstands als Maßstab, während Kommunen für eine Klagebefugnis konkret darlegen müssen, welche eigenen Flächen, Einrichtungen oder Eigentumsrechte konkret betroffen sind.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 2
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 6. Zivilsenat",
@@ -3483,6 +4258,54 @@
   "erfasst": "2026-12-12"
  },
  {
+  "gericht": "BAG 8. Senat",
+  "datum": "2026-09-10",
+  "aktenzeichen": "8 AZR 153/25",
+  "ecli": "ECLI:DE:BAG:2026:100926.U.8AZR153.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072800&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Eine generelle Obergrenze für materielle Schadensersatzansprüche wegen Verdienstausfalls lässt sich aus § 15 Abs. 1 AGG nicht ableiten. Bei der Bestimmung der Höhe eines nach dieser Regelung zu ersetzenden Schadens sind die §§ 249 ff. BGB heranzuziehen, weshalb der im deutschen Schadensrecht verankerte Grundsatz der Totalreparation gilt. 2. Eine unverhältnismäßige Belastung des Arbeitgebers entsteht durch das Fehlen einer generellen Obergrenze nicht. Hiervor schützen die zu §§ 249 ff. BGB entwickelten Grundsätze zum haftungsrechtlichen Zurechnungszusammenhang. Nach diesen Grundsätzen entfällt die Haftung des Arbeitgebers für Verdienstausfallschäden eines durch seine Nichteinstellung diskriminierten Bewerbers, wenn dieser eine neue angemessene Beschäftigung gefunden und diese sich verfestigt hat.",
+  "id": "ECLI:DE:BAG:2026:100926.U.8AZR153.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Kein zeitlich unbegrenzter Verdienstausfall nach AGG-Diskriminierung bei Nichteinstellung",
+  "sachverhalt": "Der Kläger, ein Volljurist, verlangte von einem privaten Versicherungsunternehmen Schadensersatz für Verdienstausfall in den Jahren 2020 bis 2023 in Höhe von rund 236.000 Euro. Das Unternehmen hatte ihn 2009 nicht in sein Traineeprogramm aufgenommen; in einem Vorprozess war rechtskräftig festgestellt worden, dass die Nichteinstellung diskriminierend war und ein Anspruch auf Ersatz künftiger materieller Schäden dem Grunde nach besteht. Der Kläger hatte inzwischen eine mehrjährige Anstellung bei einer Ausländerbehörde gehabt, die 2020 aufgrund eines Aufhebungsvertrags endete, und danach eine eigene Anwaltskanzlei gegründet. Ein früherer Vergleich über weitere Ansprüche für die Jahre 2009 bis 2019 war bereits geschlossen worden. Das Arbeitsgericht wies die Klage ab, das Landesarbeitsgericht wies die Berufung zurück.",
+  "entscheidung": "Das Bundesarbeitsgericht hat die Revision des Klägers zurückgewiesen. Eine generelle zeitliche Obergrenze lässt sich aus § 15 Abs. 1 AGG zwar nicht ableiten, da die Schadensbemessung sich nach §§ 249 ff. BGB richtet und der Grundsatz der Totalreparation gilt. Es fehlt jedoch an der haftungsausfüllenden Kausalität, weil sich der Kläger nach der Aufnahme und Verfestigung eines früheren angemessenen Arbeitsverhältnisses nicht mehr auf die Benachteiligung berufen kann; die weitere Entwicklung fällt in das allgemeine Lebensrisiko. Ein Anspruch aus § 826 BGB scheitert an mangelnder Substantiierung.",
+  "kurzfassung": "Ein seit 2009 diskriminierend nicht eingestellter Bewerber verlangte Verdienstausfall für 2020 bis 2023. Das BAG wies die Revision zurück: Der Zurechnungszusammenhang entfällt, wenn der Bewerber eine angemessene Stelle gefunden hat und diese sich verfestigt hat.",
+  "kernaussagen": [
+   "Eine generelle Obergrenze für materielle Schadensersatzansprüche wegen Verdienstausfalls lässt sich aus § 15 Abs. 1 AGG nicht ableiten; es gilt der Grundsatz der Totalreparation nach §§ 249 ff. BGB.",
+   "Der Zurechnungszusammenhang zwischen diskriminierender Nichteinstellung und Verdienstausfall entfällt, wenn der Bewerber eine neue angemessene Beschäftigung gefunden hat und diese sich nach außen erkennbar verfestigt hat.",
+   "Die rechtskräftige Feststellung einer Schadensersatzpflicht dem Grunde nach erfasst die haftungsausfüllende Kausalität nur insoweit, als die Schadenspositionen bereits im Ausgangsverfahren geltend gemacht waren."
+  ],
+  "normen": [
+   "§ 15 Abs. 1 AGG",
+   "§ 7 Abs. 1 AGG",
+   "§ 22 AGG",
+   "§§ 249 ff. BGB",
+   "§ 252 BGB",
+   "§ 254 Abs. 2 BGB",
+   "§ 826 BGB",
+   "§ 322 ZPO",
+   "§ 287 ZPO",
+   "Art. 267 AEUV"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Arbeitgeber können bei diskriminierenden Nichteinstellungen den Verdienstausfall nicht unbegrenzt bis zur Verrentung fortschreiben lassen, sondern der Zurechnungszusammenhang entfällt, sobald der Bewerber eine verfestigte, angemessene Anschlussbeschäftigung hat; Berater sollten bei Vergleichen und Feststellungsklagen die Reichweite der Rechtskraft im Auge behalten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 3,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "BVerwG 4. Senat",
   "datum": "2026-09-09",
   "aktenzeichen": "4 BN 42.25",
@@ -3567,6 +4390,49 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BAG 7. Senat",
+  "datum": "2026-09-09",
+  "aktenzeichen": "7 ABR 44/25",
+  "ecli": "ECLI:DE:BAG:2026:090926.B.7ABR44.25.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KARE600072787&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BAG:2026:090926.B.7ABR44.25.0",
+  "gebiete": [
+   "arbeitsrecht"
+  ],
+  "titel": "Betriebsratsfähigkeit eines Flughafen-Stationierungsorts bei ausländischer Konzernleitung",
+  "sachverhalt": "Eine ausländisch geführte Fluggesellschaft unterhält am Flughafen A einen Stationierungsort (Basis), an dem rund 70 Cockpit- und 140 Kabinenbeschäftigte stationiert sind. Die Arbeitgeberin beantragte die Feststellung, dass diese Basis keine betriebsratsfähige Organisationseinheit ist, da Einsatzplanung, Personalentscheidungen, Disziplinarangelegenheiten und Urlaubsentscheidungen von Verwaltungseinheiten in B bzw. C getroffen werden. Der Wahlvorstand hielt dagegen, die Basis sei ein Betriebsteil nach § 4 BetrVG, da ein Base Captain und ein Base Supervisor vor Ort Leitungsaufgaben und Weisungsbefugnisse ausübten. Die Vorinstanzen gaben dem Antrag der Arbeitgeberin statt; hiergegen wendet sich der Wahlvorstand mit der Rechtsbeschwerde.",
+  "entscheidung": "Das BAG hat die Rechtsbeschwerde des Wahlvorstands für begründet erachtet, den Beschluss des LAG aufgehoben und die Sache zur erneuten Anhörung und Entscheidung zurückverwiesen. Tragend ist, dass ein Betriebsteil nach § 4 Abs. 1 Satz 1 BetrVG nicht voraussetzt, dass der Hauptbetrieb im Inland liegt, da maßgeblich für das Territorialitätsprinzip allein der Belegenheitsort des als Betrieb geltenden Betriebsteils ist. Für die Betriebsteileigenschaft genügt eine institutionalisierte, den Einsatz der Arbeitnehmer bestimmende Leitung mit Weisungsrechten; das LAG muss die Aufgaben von Base Captain und Base Supervisor nun tatsächlich aufklären.",
+  "kurzfassung": "Ein deutscher Flughafen-Stationierungsort einer ausländisch gelenkten Fluggesellschaft kann ein betriebsratsfähiger Betriebsteil sein. Das BAG stellte klar, dass ein im Ausland liegender Hauptbetrieb dem nicht entgegensteht, und verwies den Streit zur Tatsachenaufklärung zurück.",
+  "kernaussagen": [
+   "Ein Betriebsteil gilt nach § 4 Abs. 1 Satz 1 BetrVG auch dann als selbstständiger Betrieb, wenn der zugehörige Hauptbetrieb im Ausland liegt.",
+   "Für das Territorialitätsprinzip ist der Belegenheitsort des als Betrieb geltenden Betriebsteils maßgeblich, nicht der Sitz der Betriebsleitung.",
+   "Für einen Betriebsteil genügt eine institutionalisierte Leitung der Arbeitnehmereinsätze mit Weisungsrechten als Ausdruck relativer organisatorischer Selbstständigkeit."
+  ],
+  "normen": [
+   "§ 4 Abs. 1 Satz 1 BetrVG",
+   "§ 1 Abs. 1 Satz 1 BetrVG",
+   "§ 117 BetrVG",
+   "§ 106 GewO",
+   "§ 562 Abs. 1, § 563 Abs. 1 Satz 1 ZPO"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Ausländisch gesteuerte Airlines und andere grenzüberschreitend organisierte Unternehmen müssen damit rechnen, dass inländische Stationierungsorte mit eigener Leitungsstruktur als betriebsratsfähige Betriebsteile gelten, auch wenn die Konzernleitung im Ausland sitzt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BSG 4. Senat",
@@ -3927,6 +4793,86 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BSG 2. Senat",
+  "datum": "2026-08-25",
+  "aktenzeichen": "B 2 U 6/24 R",
+  "ecli": "",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE133401615&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "BSG 2. Senat|B 2 U 6/24 R|2026-08-25",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Wegeunfall auf dem Heimweg: Unterzuckerung und Versicherungsschutz in der UV",
+  "sachverhalt": "Ein Versicherter war mit dem Pkw auf dem Heimweg von der Arbeit, als er an der Abzweigung zu seinem Wohnhaus vorbeifuhr. Ursache war eine diabetesbedingte Unterzuckerung, die zum Verlust der Steuerungsfähigkeit führte. Der Unfallversicherungsträger lehnte die Anerkennung eines Wegeunfalls ab. Das Sozialgericht Oldenburg wies die Klage durch Gerichtsbescheid vom 14. September 2021 ab. Das Landessozialgericht Niedersachsen-Bremen wies die Berufung mit Urteil vom 12. April 2024 zurück. Mit der Revision wurde das Begehren auf Anerkennung eines Arbeitsunfalls weiterverfolgt.",
+  "entscheidung": "Der Text enthält keinen ausdrücklich formulierten Tenor; das Ergebnis ist nur aus Titel und Schlagworten erkennbar. Das BSG behandelt die Frage, ob bei Verlust der Steuerungsfähigkeit durch eine Unterzuckerung der innere Zusammenhang zum Heimweg entfällt und ob die versicherte Handlungstendenz fortbesteht. Die genaue Begründung und der Ausgang der Revision lassen sich dem gekürzten Text nicht sicher entnehmen.",
+  "kurzfassung": "Ein Versicherter verlor auf dem Heimweg mit dem Pkw infolge einer diabetesbedingten Unterzuckerung die Steuerungsfähigkeit und fuhr an seiner Abzweigung vorbei. Das BSG prüfte, ob dadurch der Versicherungsschutz für den Wegeunfall entfällt; das Ergebnis ist dem gekürzten Text nicht sicher zu entnehmen.",
+  "kernaussagen": [
+   "Ein Wegeunfall nach § 8 Abs. 2 Nr. 1 SGB VII setzt einen inneren Zusammenhang zwischen dem Weg und der versicherten Tätigkeit voraus.",
+   "Die versicherte Handlungstendenz (Heimweg) muss auch bei Verlust der Steuerungsfähigkeit durch eine Erkrankung fortbestehen, damit der Versicherungsschutz erhalten bleibt."
+  ],
+  "normen": [
+   "§ 8 Abs. 2 Nr. 1 SGB VII"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Unfallversicherungsträger und Berater ist relevant, dass bei erkrankungsbedingtem Kontrollverlust auf dem Arbeitsweg die Fortdauer der versicherten Handlungstendenz konkret zu prüfen ist; die Einzelheiten müssen im Volltext der Entscheidung nachgelesen werden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 2. Senat",
+  "datum": "2026-08-25",
+  "aktenzeichen": "B 2 U 5/24 R",
+  "ecli": "",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE133411615&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "BSG 2. Senat|B 2 U 5/24 R|2026-08-25",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Wegeunfall auf dem Weg zur Arbeit: Umkehr wegen vergessenen Dienstschlüssels",
+  "sachverhalt": "Ein Versicherter war auf dem Hinweg zu seiner Arbeitsstätte unterwegs, als er bemerkte, dass er seinen Dienstschlüssel zu Hause vergessen hatte. Er wendete sein Fahrzeug, um den Schlüssel zu holen, und verunfallte auf diesem Weg. Der Unfallversicherungsträger lehnte die Anerkennung eines Arbeitsunfalls ab, der Versicherte klagte auf Feststellung des Versicherungsschutzes. Das Sozialgericht Oldenburg wies die Klage mit Urteil vom 15. Mai 2019 ab. Das Landessozialgericht Niedersachsen-Bremen wies die Berufung mit Urteil vom 12. April 2024 zurück. Gegen diese Entscheidung richtet sich die Revision zum Bundessozialgericht.",
+  "entscheidung": "Der Tenor ist im übermittelten Text nicht enthalten; der Ausgang des Revisionsverfahrens lässt sich daher nicht sicher bestimmen. Nach den Schlagworten geht es um die Frage, ob das Wendemanöver zum Holen des vergessenen Schlüssels noch dem sachlichen Zusammenhang mit der versicherten Tätigkeit zuzurechnen ist (objektivierte Handlungstendenz, Wegeunterbrechung), wobei der Schlüssel als Arbeitsgerät gewertet wird. Ob das Gericht dies bejaht hat, ist dem Auszug nicht zu entnehmen.",
+  "kurzfassung": "Ein Versicherter wendete auf dem Weg zur Arbeit, um einen vergessenen Dienstschlüssel zu holen, und verunglückte dabei. Das BSG musste klären, ob dieser Umweg noch unter den gesetzlichen Unfallversicherungsschutz fällt; das Ergebnis ist im vorliegenden Textauszug nicht enthalten.",
+  "kernaussagen": [
+   "Ein Wendemanöver zum Holen eines vergessenen Arbeitsgeräts kann dem sachlichen Zusammenhang mit der versicherten Tätigkeit zuzurechnen sein, wenn die objektivierte Handlungstendenz auf die betriebliche Tätigkeit gerichtet ist.",
+   "Maßgeblich ist, ob der Versicherte den Weg zur Arbeitsstätte wieder aufnimmt bzw. ob eine Wegeunterbrechung vorliegt (§ 8 Abs. 2 Nr. 1 SGB VII)."
+  ],
+  "normen": [
+   "§ 8 Abs 1 SGB 7",
+   "§ 8 Abs 2 Nr 1 SGB 7",
+   "§ 8 Abs 2 Nr 5 SGB 7",
+   "§ 2 Abs 1 Nr 1 SGB 7",
+   "§ 170 Abs 2 S 2 SGG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Unfallversicherungsträger und Berater ist die Abgrenzung von Wegeunfall und Wegeunterbrechung bei Umwegen zur Holung arbeitsnotwendiger Gegenstände relevant; das genaue Ergebnis sollte anhand der Volltextfassung des Urteils geprüft werden.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "BSG 1. Senat",
   "datum": "2026-08-20",
   "aktenzeichen": "B 1 KR 23/25 R",
@@ -4011,6 +4957,193 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BSG 1. Senat",
+  "datum": "2026-08-20",
+  "aktenzeichen": "B 1 KR 7/26 R",
+  "ecli": "ECLI:DE:BSG:2026:200826UB1KR726R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE141140219&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:200826UB1KR726R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Aufrechnung von Krankenhausvergütung mit Erstattungsansprüchen nach Abrechnungsprüfung",
+  "sachverhalt": "Ein nach § 108 SGB V zugelassenes Krankenhaus behandelte eine Versicherte der beklagten Krankenkasse im Frühjahr 2021 stationär und stellte dafür rund 406.560 Euro in Rechnung, die die Krankenkasse zunächst zahlte. Nach einer Abrechnungsprüfung durch den Medizinischen Dienst, die unter anderem ein CAR-T-Zell-Zusatzentgelt als nicht abrechenbar bewertete, forderte die Krankenkasse einen Erstattungsbetrag von insgesamt 288.914,04 Euro zurück. Sie rechnete diesen Betrag in acht Teilbeträgen gegen Vergütungsansprüche des Krankenhauses aus Behandlungen des Jahres 2022 auf. Das Krankenhaus klagte auf Zahlung dieser Vergütungsbeträge nebst Zinsen. Das Sozialgericht verurteilte die Krankenkasse antragsgemäß, das Landessozialgericht wies deren Berufung zurück, weil die Übergangs-Prüfverfahrensvereinbarung mit Ablauf des 31.12.2021 außer Kraft getreten sei und ein Aufrechnungsverbot nach § 109 Abs 6 SGB V greife.",
+  "entscheidung": "Das BSG hob das Urteil des LSG auf und verwies die Sache zur erneuten Verhandlung zurück. Ein Aufrechnungsverbot nach § 109 Abs 6 SGB V stand der Aufrechnung nicht entgegen, weil die Vertragsparteien der PrüfvV die Geltung der Übergangs-PrüfvV und damit die Aufrechnungsbefugnis nach § 10 Satz 1 PrüfvV 2016 für Behandlungsfälle mit Aufnahme bis 31.12.2021 auch über den 1.1.2022 hinaus wirksam angeordnet haben. Ob der Erstattungsanspruch tatsächlich bestand und die Aufrechnung wirksam erklärt wurde, konnte mangels Feststellungen des LSG nicht abschließend beurteilt werden.",
+  "kurzfassung": "Eine Krankenkasse wollte einen Erstattungsanspruch aus einer Abrechnungsprüfung gegen Vergütungsforderungen eines Krankenhauses aufrechnen, die aus 2022 stammen. Das BSG bejaht die Zulässigkeit der Aufrechnung trotz § 109 Abs 6 SGB V, verweist die Sache aber wegen fehlender Feststellungen zurück.",
+  "kernaussagen": [
+   "Die Vertragsparteien der PrüfvV konnten nach § 109 Abs 6 Satz 3 SGB V abweichend vom Aufrechnungsverbot regeln, und die Fortgeltung der Übergangs-PrüfvV für Behandlungsfälle mit Aufnahme bis 31.12.2021 erlaubt die Aufrechnung auch gegen 2022 entstandene Vergütungsansprüche.",
+   "Die Aufrechnungsbefugnis nach § 10 Satz 1 Alt 2 PrüfvV 2016 setzt voraus, dass der Erstattungsanspruch dem Krankenhaus fristgerecht nach § 8 PrüfvV 2016 mitgeteilt wurde, nicht aber ein Einvernehmen über den Anspruch.",
+   "Im Klageverfahren ist bei Aufrechnung mit Erstattungsansprüchen die Hauptforderung (Vergütung anderer Behandlungsfälle) Streitgegenstand, nicht der bestrittene ursprüngliche Vergütungsanspruch."
+  ],
+  "normen": [
+   "§ 109 Abs 6 SGB V",
+   "§ 275c Abs 1 SGB V",
+   "§ 17c Abs 2 KHG",
+   "§ 389 BGB",
+   "§ 10 PrüfvV 2016",
+   "§ 8 PrüfvV 2016",
+   "§ 170 Abs 2 Satz 2 SGG",
+   "§ 163 SGG"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Krankenhäuser und Krankenkassen müssen bei Aufrechnungen aus Abrechnungsprüfungen prüfen, welche Prüfverfahrensvereinbarung für den jeweiligen Aufnahmezeitraum gilt, und fristgerechte Mitteilungen nach § 8 PrüfvV 2016 sowie wirksame Aufrechnungserklärungen sorgfältig dokumentieren.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BVerwG 7. Senat",
+  "datum": "2026-08-20",
+  "aktenzeichen": "7 B 14.26",
+  "ecli": "ECLI:DE:BVerwG:2026:200826B7B14.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600543&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:200826B7B14.26.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Präklusion verspäteter Lärm- und Schattenwurfrügen gegen Windkraft-Vorbescheid nach UmwRG",
+  "sachverhalt": "Ein Grundstückseigentümer im Außenbereich klagte gegen einen immissionsschutzrechtlichen Vorbescheid, mit dem der Beklagte einer Beigeladenen die Errichtung und den Betrieb von sechs Windenergieanlagen in einer Entfernung von etwa 968 bis 2510 Metern zu seinem Grundstück genehmigt hatte. Die fristwahrend erhobene Klage enthielt zunächst nur Angaben zum Klagegegenstand und zu den eigenen Verhältnissen; die inhaltliche Begründung mit Rügen zur Schallimmissionsprognose, zur Vorbelastung und zum Schattenwurf folgte erst in Schriftsätzen nach Ablauf der zehnwöchigen Begründungsfrist. Der Verwaltungsgerichtshof Baden-Württemberg wies die Klage mangels Klagebefugnis als unzulässig ab, weil das fristgerechte Vorbringen keine Rechtsverletzung erkennen ließ und das verspätete Vorbringen präkludiert sei. Die Revision ließ er nicht zu, wogegen der Kläger Nichtzulassungsbeschwerde einlegte.",
+  "entscheidung": "Das Bundesverwaltungsgericht wies die Beschwerde gegen die Nichtzulassung der Revision zurück. Das verspätete Vorbringen sei nach § 6 Satz 1 UmwRG zu Recht als präkludiert behandelt worden, da es Tatsachenfragen betreffe und nicht rechtlich zu trennen sei; auch die Ausnahme nach § 6 Satz 3 UmwRG i. V. m. § 87b Abs. 3 Satz 3 VwGO greife nicht, weil der Sachverhalt ohne Mitwirkung des Klägers nicht mit geringem Aufwand ermittelbar sei. Der Kläger trägt die Kosten des Beschwerdeverfahrens; der Streitwert wurde auf 13.333 € festgesetzt.</entscheidung>\n<parameter name=\"kurzfassung\">Ein Nachbar wehrte sich gegen einen Vorbescheid für sechs Windenergieanlagen und rügte Lärm und Schattenwurf erst nach Ablauf der zehnwöchigen Klagebegründungsfrist. Das BVerwG bestätigte, dass dieses verspätete Vorbringen nach § 6 UmwRG präkludiert ist, und wies die Nichtzulassungsbeschwerde zurück.",
+  "kurzfassung": "Ein Grundstückseigentümer im Außenbereich klagte gegen einen immissionsschutzrechtlichen Vorbescheid, mit dem der Beklagte einer Beigeladenen die Errichtung und den Betrieb von sechs Windenergieanlagen in einer Entfernung von etwa 968 bis 2510 Metern zu seinem Grundstück genehmigt hatte",
+  "kernaussagen": [
+   "Tatsächliches Vorbringen zur Begründung einer Klage gegen eine UVP-pflichtige Zulassungsentscheidung muss innerhalb der zehnwöchigen Frist des § 6 Satz 1 UmwRG erfolgen, sonst ist es präkludiert.",
+   "Die Ausnahme des § 6 Satz 3 UmwRG i. V. m. § 87b Abs. 3 Satz 3 VwGO greift nur, wenn der Sachverhalt für das Gericht ohne Darlegungen des Klägers und ohne Spekulationen mit geringem Aufwand ersichtlich ist.",
+   "Die Auslegung eines Verwaltungsakts gehört zur Tatsachenfeststellung, sodass auch die Rüge einer fehlerhaften Prognose in tatsächlicher Hinsicht der Präklusion unterliegt."
+  ],
+  "normen": [
+   "§ 6 Satz 1 UmwRG",
+   "§ 6 Satz 3 UmwRG",
+   "§ 1 Abs. 1 Satz 1 Nr. 1 Buchst. a UmwRG",
+   "§ 9 Abs. 1a BImSchG",
+   "§ 87b Abs. 3 VwGO",
+   "§ 2 Abs. 6 UVPG",
+   "Nr. 1.6.2 der Anlage 1 zum UVPG",
+   "§ 132 Abs. 2 Nr. 3 VwGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Kläger gegen UVP-pflichtige Windenergie- oder Industrievorhaben müssen die tatsächlichen Angriffspunkte (etwa Schallprognose, Vorbelastung, Schattenwurf) innerhalb von zehn Wochen nach Klageerhebung konkret vortragen, da spätere Nachrügen im Regelfall präkludiert sind; Berater sollten die Begründungsfrist daher nicht ausschöpfen, sondern frühzeitig substantiiert begründen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 2
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 1. Senat",
+  "datum": "2026-08-20",
+  "aktenzeichen": "B 1 KR 12/26 R",
+  "ecli": "ECLI:DE:BSG:2026:200826UB1KR1226R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE126530231&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:200826UB1KR1226R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Aufrechnung von Krankenkassen gegen Krankenhausvergütung nach Prüfverfahrensvereinbarung",
+  "sachverhalt": "Eine Krankenhausträgerin und eine gesetzliche Krankenkasse streiten darüber, ob ein Vergütungsanspruch für eine stationäre Behandlung aus dem Jahr 2021 durch Aufrechnung erloschen ist. Die Klinik berechnete für den Versicherten 24.545,06 Euro. Nach einer Abrechnungsprüfung durch den Medizinischen Dienst zahlte die Krankenkasse 2022 einen Teilbetrag und rechnete den Restbetrag in drei Teilbeträgen gegen Vergütungsansprüche der Klinik für Behandlungen aus dem Jahr 2022 auf. Die Klägerin klagte auf Zahlung von 3.496,78 Euro nebst Zinsen. Das Sozialgericht Detmold gab der Klage statt, weil ein Aufrechnungsverbot nach § 109 Abs. 6 SGB V greife, da die Übergangs-Prüfverfahrensvereinbarung mit Ablauf des 31.12.2021 außer Kraft getreten sei. Die Krankenkasse legte Sprungrevision ein.",
+  "entscheidung": "Der Senat hob das Urteil des Sozialgerichts auf und verwies die Sache zur erneuten Verhandlung und Entscheidung zurück. Die Aufrechnung war nach § 109 Abs. 6 Satz 3 SGB V iVm der Übergangs-PrüfvV und § 10 PrüfvV 2016 zulässig, weil die Vertragsparteien über die Gemeinsamen Umsetzungshinweise zu § 14 PrüfvV 2021 die weitere Geltung der Übergangsregelungen für alle Behandlungsfälle mit Aufnahme bis 31.12.2021 angeordnet haben. Ob der Erstattungsanspruch tatsächlich bestand und fristgerecht mitgeteilt sowie wirksam aufgerechnet wurde, konnte mangels ausreichender Feststellungen des SG nicht entschieden werden.",
+  "kurzfassung": "Eine Krankenkasse hatte eine Krankenhausvergütung aus 2021 mit Erstattungsansprüchen aus einer Abrechnungsprüfung gegen Vergütungen für 2022 aufgerechnet. Das BSG hält die Aufrechnung nach den fortgeltenden Regelungen der Prüfverfahrensvereinbarung für grundsätzlich zulässig und verweist den Rechtsstreit zur Klärung offener Tatsachen zurück.",
+  "kernaussagen": [
+   "Die Parteien der Prüfverfahrensvereinbarung konnten durch die Gemeinsamen Umsetzungshinweise zu § 14 PrüfvV 2021 die weitere Geltung der Aufrechnungsregel des § 10 PrüfvV 2016 für alle Behandlungsfälle mit Krankenhausaufnahme bis 31.12.2021 anordnen.",
+   "Diese Vereinbarung ist eine nach § 109 Abs. 6 Satz 3 SGB V iVm § 17c Abs. 2 KHG zulässige abweichende Regelung zum Aufrechnungsverbot des § 109 Abs. 6 Satz 1 SGB V.",
+   "Eine Aufrechnung ist nach § 10 Satz 1 PrüfvV 2016 nur möglich, wenn der Erstattungsanspruch dem Krankenhaus fristgerecht nach § 8 PrüfvV 2016 mit Bezifferung mitgeteilt wurde."
+  ],
+  "normen": [
+   "§ 109 Abs. 6 SGB V",
+   "§ 69 Abs. 1 Satz 3 SGB V",
+   "§ 275c Abs. 1 SGB V",
+   "§ 17c Abs. 2 KHG",
+   "§ 389 BGB",
+   "§ 170 Abs. 2 Satz 2 SGG",
+   "§ 161 Abs. 1 Satz 3 SGG",
+   "§ 10 PrüfvV 2016",
+   "§ 8 PrüfvV 2016",
+   "§ 14 PrüfvV 2021"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Krankenkassen und Krankenhäuser sollten prüfen, ob für Behandlungsfälle mit Aufnahme bis 31.12.2021 die Aufrechnungsbefugnis nach der Übergangs-PrüfvV und § 10 PrüfvV 2016 besteht, und dabei auf die fristgerechte, beziffernde Mitteilung des Erstattungsanspruchs nach § 8 PrüfvV 2016 achten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 1. Senat",
+  "datum": "2026-08-20",
+  "aktenzeichen": "B 1 KR 5/26 R",
+  "ecli": "ECLI:DE:BSG:2026:200826UB1KR526R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE140980119&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:200826UB1KR526R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Aufrechnung von Krankenhausvergütung gegen Prüfungserstattungen nach PrüfvV",
+  "sachverhalt": "Eine Klinik und eine gesetzliche Krankenkasse streiten darüber, ob ein Vergütungsanspruch von 2350 Euro für eine im November 2021 durchgeführte stationäre Chemotherapie durch Aufrechnung erloschen ist. Die Krankenkasse hatte die Rechnung zunächst beglichen, anschließend den Medizinischen Dienst mit der Prüfung beauftragt, der die stationäre Behandlung für nicht notwendig hielt. Im November 2022 rechnete die Kasse den Betrag gegen Vergütungsansprüche der Klinik aus anderen Behandlungsfällen des Jahres 2022 auf. Das Sozialgericht verurteilte die Kasse zur Zahlung von 2350 Euro nebst Zinsen, weil das Aufrechnungsverbot des § 109 Abs 6 SGB V greife; die Übergangs-PrüfvV sei mit Ablauf des 31.12.2021 außer Kraft getreten. Die Kasse legte Sprungrevision ein.",
+  "entscheidung": "Das BSG hat das Urteil des Sozialgerichts aufgehoben und die Sache zur erneuten Verhandlung zurückverwiesen. Die Aufrechnung war nach Ansicht des Senats nicht schon durch das Aufrechnungsverbot des § 109 Abs 6 SGB V ausgeschlossen, da die Fortgeltung von § 10 PrüfvV 2016 über die Gemeinsamen Umsetzungshinweise zu § 14 PrüfvV 2021 die Aufrechnung für Behandlungsfälle mit Aufnahme bis 31.12.2021 zulässt. Ob der Erstattungsanspruch tatsächlich bestand und die Aufrechnung wirksam war, konnte mangels Feststellungen des SG nicht entschieden werden.",
+  "kurzfassung": "Eine Krankenkasse wollte eine Krankenhausvergütung für eine 2021 durchgeführte Behandlung mit einem Prüfungserstattungsanspruch aus anderen Fällen verrechnen. Das BSG hält die Aufrechnung nicht schon wegen des Aufrechnungsverbots des § 109 Abs 6 SGB V für ausgeschlossen und verweist den Rechtsstreit zur weiteren Sachaufklärung zurück.",
+  "kernaussagen": [
+   "Die Parteien der Prüfverfahrensvereinbarung dürfen nach § 109 Abs 6 Satz 3 SGB V iVm § 17c Abs 2 KHG vom Aufrechnungsverbot abweichende Regelungen treffen, auch durch vollständige Aufhebung des Verbots.",
+   "Die Gemeinsamen Umsetzungshinweise zu § 14 PrüfvV 2021 erhalten die weitere Anwendung von § 10 PrüfvV 2016 für alle Behandlungsfälle mit Krankenhausaufnahme bis 31.12.2021 und damit die Aufrechnungsbefugnis auch für Vergütungsansprüche ab 1.1.2022.",
+   "Die Aufrechnung mit einem Erstattungsanspruch setzt nach § 10 Satz 1 PrüfvV 2016 nur voraus, dass der Erstattungsanspruch dem Krankenhaus nach § 8 PrüfvV 2016 fristgerecht und beziffert mitgeteilt wurde."
+  ],
+  "normen": [
+   "§ 109 Abs 6 SGB V",
+   "§ 17c KHG",
+   "§ 69 Abs 1 Satz 3 SGB V",
+   "§ 389 BGB",
+   "§ 10 PrüfvV 2016",
+   "§ 8 PrüfvV 2016",
+   "§ 14 PrüfvV 2021",
+   "§ 275c Abs 1 SGB V",
+   "§ 170 Abs 2 SGG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Krankenhäuser und Krankenkassen sollten bei Altfällen mit Aufnahme bis 31.12.2021 prüfen, ob die Aufrechnung nach § 10 PrüfvV 2016 fristgerecht und mit Bezifferung nach § 8 PrüfvV 2016 vorbereitet war, da sonst die Aufrechnungsvoraussetzungen fehlen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BVerwG 4. Senat",
@@ -4605,6 +5738,51 @@
   "redaktionell": true
  },
  {
+  "gericht": "BVerwG 7. Senat",
+  "datum": "2026-07-24",
+  "aktenzeichen": "7 VR 2.26",
+  "ecli": "ECLI:DE:BVerwG:2026:240726B7VR2.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600485&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:240726B7VR2.26.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Straßenüberführung bei Bahnausbau: Antragsbefugnis einer Landesstraßenbehörde",
+  "sachverhalt": "Das Land Brandenburg wehrte sich als Träger der Straßenbaulast für die Bundesstraße B 169 im Wege der Auftragsverwaltung gegen einen eisenbahnrechtlichen Planfeststellungsbeschluss des Eisenbahn-Bundesamtes vom 17. November 2025 für den Ausbau der Strecke Berlin–Dresden auf bis zu 200 km/h. Kernstück für die Straßenseite war die Ersetzung eines Bahnübergangs bei P. durch eine Straßenüberführung. Das Land beantragte die Anordnung der aufschiebenden Wirkung seiner Klage und rügte unzureichende Berücksichtigung sicherheitsrelevanter Belange sowie eine Überschreitung der Planungskompetenz, weil die Überführung keine notwendige Folgemaßnahme im Sinne des § 75 Abs. 1 VwVfG sei. Die Entscheidung über die Vorinstanzen fehlt, da das Bundesverwaltungsgericht als Gericht der Hauptsache im ersten Rechtszug entschied.",
+  "entscheidung": "Der Antrag auf Anordnung der aufschiebenden Wirkung wurde abgelehnt. Das Land ist hinsichtlich der Sicherheitsrügen nicht antragsbefugt, weil es im Verhältnis zum Bund bei der Auftragsverwaltung nur die Wahrnehmungskompetenz, nicht aber die Sachkompetenz für die bauliche Ausgestaltung der Bundesstraße besitzt, und die Interessenabwägung geht zu seinen Lasten aus, da der Planfeststellungsbeschluss bei summarischer Prüfung hinsichtlich der Überführung voraussichtlich rechtmäßig ist. Die Überführung von Schienenkreuzungen gehört typischerweise zu den notwendigen Folgemaßnahmen nach § 75 Abs. 1 Satz 1 VwVfG, und die Begründung des Antragstellers hierzu war unsubstantiiert.",
+  "kurzfassung": "Das Land Brandenburg wollte per Eilantrag die aufschiebende Wirkung seiner Klage gegen einen Bahn-Planfeststellungsbeschluss erreichen, der eine Straßenüberführung der B 169 vorsieht. Das Bundesverwaltungsgericht lehnte den Antrag ab: Sicherheitsrügen sind mangels wehrfähiger Rechtsposition unzulässig, und die Überführung gilt voraussichtlich als notwendige Folgemaßnahme.",
+  "kernaussagen": [
+   "Länder haben bei der Bundesauftragsverwaltung für Bundesstraßen gegenüber dem Bund nur eine wehrfähige Wahrnehmungskompetenz, nicht aber eine Sachkompetenz für die bauliche Ausgestaltung.",
+   "Notwendige Folgemaßnahmen nach § 75 Abs. 1 Satz 1 VwVfG dürfen über Anschluss und Anpassung nicht wesentlich hinausgehen; Kreuzungen von Schienenwegen durch Überführungen fallen typischerweise darunter.",
+   "Der Bund kann die Wahrnehmungskompetenz der Länder in der Auftragsverwaltung auch nicht durch Weisung an sich ziehen."
+  ],
+  "normen": [
+   "§ 42 Abs. 2 VwGO",
+   "§ 80 Abs. 5 VwGO",
+   "§ 80 Abs. 2 Satz 1 Nr. 3a VwGO",
+   "§ 18e Abs. 2 Satz 1 AEG",
+   "§ 75 Abs. 1 Satz 1 VwVfG",
+   "§ 5 Abs. 1 Satz 1 FStrG",
+   "Art. 90 Abs. 3 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Länder und andere Straßenbaulastträger können gegen Fachplanungen des Bundes, die Bundesstraßen betreffen, Sicherheitsrügen regelmäßig nicht als wehrfähige Rechtsposition geltend machen, sondern nur Einwände zur Planungskompetenz und Folgemaßnahmen, die zudem substantiiert begründet werden müssen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 2
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "BSG 12. Senat",
   "datum": "2026-07-23",
   "aktenzeichen": "B 12 BA 7/24 R",
@@ -4782,6 +5960,48 @@
    "baurecht": 3
   },
   "erfasst": "2026-12-12"
+ },
+ {
+  "gericht": "BSG 6. Senat",
+  "datum": "2026-07-15",
+  "aktenzeichen": "B 6 KA 7/25 R",
+  "ecli": "ECLI:DE:BSG:2026:150726UB6KA725R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE140870119&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:150726UB6KA725R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Wirtschaftlichkeitsprüfung Zahnärzte: Umgang mit Nullabrechnern in der Vergleichsgruppe",
+  "sachverhalt": "Eine zahnärztliche Berufsausübungsgemeinschaft wehrte sich gegen eine Honorarkürzung von rund 46.200 Euro für mehrere Quartale der Jahre 2009 bis 2011. Die Prüfung betraf die Gebührenordnungsposition IP 5 BEMA-Z (Versiegelung kariesfreier Fissuren), deren Abrechnungshäufigkeit die Praxis deutlich über dem Durchschnitt der Vergleichsgruppe lag. Die Klägerin rügte, dass 11 bis 13 % der Vergleichsgruppe diese Leistung gar nicht abgerechnet hätten und diese sogenannten Nullabrechner die Statistik verzerrten. Der Beklagte berücksichtigte nur einen Teil der Praxisbesonderheiten und kürzte den Mehraufwand oberhalb von 150 %. Das Sozialgericht wies die Klage ab, das Landessozialgericht wies die Berufung zurück.",
+  "entscheidung": "Das BSG hat die Revision der Klägerin zurückgewiesen. Der Beklagte durfte die Prüfung nach Durchschnittswerten auf eine einzelne Gebührenordnungsposition beziehen, und der Anteil der Nullabrechner von 11 bis 13 % war hier statistisch nicht relevant, weil der Regress zugunsten der Klägerin großzügig begrenzt worden war und sich die Quote daher nicht zu ihrem Nachteil auswirken konnte. Der Senat stellt klar, dass es im Regelfall sachgerecht ist, Nullabrechner nicht in die Vergleichsgruppe einzubeziehen; wird ihre Einbeziehung nicht nachvollziehbar begründet und kann nicht ausgeschlossen werden, dass sie sich auf den Regress auswirkt, ist der Bescheid rechtswidrig.",
+  "kurzfassung": "Eine Zahnarztpraxis wehrte sich gegen eine Honorarkürzung wegen überdurchschnittlicher Abrechnung einer Fissurenversiegelung, wobei sie die Einbeziehung von Nullabrechnern in die Vergleichsgruppe rügte. Das BSG wies die Revision zurück, weil der Anteil von 11 bis 13 % Nullabrechnern hier statistisch nicht ins Gewicht fiel, stellte aber klar, dass Nullabrechner im Regelfall aus der Vergleichsgruppe herauszunehmen sind.",
+  "kernaussagen": [
+   "Die Prüfung nach Durchschnittswerten darf sich auf eine einzelne Gebührenordnungsposition beziehen, da die Entscheidung über den Vergleichsmaßstab vom Beurteilungsspielraum der Prüfgremien umfasst ist.",
+   "Nullabrechner sind im Regelfall nicht in die Vergleichsgruppe einzubeziehen; wird ihre Einbeziehung nicht nachvollziehbar begründet und kann ihr Einfluss auf den Regress nicht ausgeschlossen werden, ist der Bescheid rechtswidrig."
+  ],
+  "normen": [
+   "§ 106 Abs 2 Satz 1 Nr 2 Satz 4 SGB V (aF)",
+   "§ 106 Abs 3 Satz 3 SGB V (aF)",
+   "§ 106 Abs 2 Satz 1 Nr 2 SGB V (aF)",
+   "§ 197a Abs 1 Satz 1 SGG",
+   "§ 154 Abs 2 VwGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Bei Wirtschaftlichkeitsprüfungen sollten Berater die Vergleichsgruppe auf Nullabrechner prüfen und deren Einbeziehung im Bescheid nachvollziehbar begründen, da der Senat dies als Regelfall ablehnt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BAG 9. Senat",
@@ -5033,6 +6253,52 @@
    "baurecht": 2
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 9. Senat",
+  "datum": "2026-07-08",
+  "aktenzeichen": "9 A 15.24",
+  "ecli": "ECLI:DE:BVerwG:2026:080726U9A15.24.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600642&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Das Bundesverwaltungsgericht hält an seiner ständigen Rechtsprechung fest, nach der die Feststellung, dass der Planfeststellungsbeschluss rechtswidrig und nicht vollziehbar ist, zugleich zumindest inzident die Feststellung beinhaltet, dass andere als die festgestellten heilbaren Mängel nicht vorliegen, und nach der diese Feststellung ebenso wie die Feststellung der Rechtswidrigkeit und Nichtvollziehbarkeit von der Rechtskraft des Urteils nach § 121 VwGO umfasst wird. Sie ist das Ergebnis zulässiger richterlicher Rechtsfortbildung. 2. Ein Mittelwert als arithmetisches Mittel aus den Jahresmittelwerten von maximal drei aufeinanderfolgenden Kalenderjahren nach § 5 Abs. 4 Satz 2 i. V. m. Anlage 3 Nr. 3.2 und Anlage 7 Nr. 1.1.2 Fn. 3 und Nr. 2.1.2 Fn. 4 OGewV kann auch der Jahresmittelwert eines einzelnen Kalenderjahres sein.",
+  "id": "ECLI:DE:BVerwG:2026:080726U9A15.24.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Planfeststellung A 39: Rechtskraftwirkung und Prüfungsumfang nach Teilaufhebung",
+  "sachverhalt": "Eine nach dem Umwelt-Rechtsbehelfsgesetz anerkannte Umweltvereinigung wendet sich gegen die Planfeststellung des 7. Bauabschnitts der Bundesautobahn A 39 zwischen Wolfsburg und Lüneburg einschließlich der Ortsumfahrung Ehra. Ein früherer Planfeststellungsbeschluss vom 30. April 2018 war durch Urteil vom 11. Juli 2019 für rechtswidrig und nicht vollziehbar erklärt worden, weil die Planfeststellungsbehörde für die Ortsumfahrung nicht zuständig gewesen sei und das wasserrechtliche Verschlechterungsverbot verletzt sei. Im ergänzenden Verfahren erging am 28. Juni 2024 ein Planfeststellungsänderungs- und -ergänzungsbeschluss, der die Regenrückhaltebecken durch Retentionsbodenfilterbecken ersetzte und die Trasse unverändert ließ. Der Kläger rügt unter anderem Fehler bei der FFH-Gebietsabgrenzung, bei der Oberflächen- und Grundwasserbewertung, bei der Umweltverträglichkeitsprüfung und bei der artenschutzrechtlichen Prüfung. Er beantragt die Aufhebung des Planfeststellungsbeschlusses, hilfsweise dessen Feststellung der Rechtswidrigkeit und Nichtvollziehbarkeit, weiter hilfsweise eine Verpflichtung zur Ergänzung um Schutzvorkehrungen; die Beklagte und die Beigeladene beantragen Klageabweisung.",
+  "entscheidung": "Die Klage wird abgewiesen; der Kläger trägt die Kosten einschließlich der außergerichtlichen Kosten der Beigeladenen. Das Gericht hält die Klage zwar für zulässig, aber unbegründet: Soweit der Kläger Einwände erhebt, die von der Rechtskraft des Urteils vom 11. Juli 2019 nach § 121 Nr. 1 VwGO erfasst sind, sind sie nicht erneut zu prüfen, und die Änderungen des Vorhabens hat der Kläger nicht hinreichend auf zusätzliche Betroffenheiten bezogen. Der Hilfsantrag auf Verpflichtung zu weiteren Vorkehrungen ist nicht hinreichend bestimmt (§ 82 Abs. 1 Satz 2 VwGO).",
+  "kurzfassung": "Der Kläger einer anerkannten Umweltvereinigung wendete sich gegen die geänderte Planfeststellung für den Ausbau der A 39 bei Ehra. Das Bundesverwaltungsgericht wies die Klage ab, weil die im Vorurteil rechtskräftig geklärten Punkte nicht erneut angreifbar sind und der Kläger neue Betroffenheiten nicht substantiiert dargelegt hat.",
+  "kernaussagen": [
+   "Die Feststellung der Rechtswidrigkeit und Nichtvollziehbarkeit eines Planfeststellungsbeschlusses umfasst zumindest inzident die Feststellung, dass außer den festgestellten heilbaren Mängeln keine weiteren Mängel vorliegen, und wird von der Rechtskraft nach § 121 VwGO erfasst.",
+   "Ein Kläger kann im Verfahren gegen den Änderungsbeschluss nur geltend machen, dass die Änderungen erstmals oder stärker als bisher seine satzungsgemäßen Belange berühren.",
+   "Bei Planfeststellung eines Vorhabens nach § 78 Abs. 1 VwVfG ist nur eine Umweltverträglichkeitsprüfung für das gesamte Vorhaben erforderlich."
+  ],
+  "normen": [
+   "§ 121 Nr. 1 VwGO",
+   "§ 67 Abs. 4 Satz 1 VwGO",
+   "§ 17e Abs. 3 Satz 1 FStrG",
+   "§ 75 Abs. 1a Satz 2 VwVfG",
+   "§ 78 Abs. 1 und 2 VwVfG",
+   "§ 34 Abs. 1 Satz 1 BNatSchG 2009",
+   "§ 82 Abs. 1 Satz 2 VwGO",
+   "§ 9 Abs. 1 Satz 1 Nr. 2 UVPG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Vorhabenträger und Kläger im Planfeststellungsrecht bedeutet die Entscheidung, dass nach einer teilweisen Aufhebung die rechtskräftig festgestellten Punkte nicht erneut angegriffen werden können und Klagen gegen Änderungsbeschlüsse konkret auf neue oder verstärkte Auswirkungen auf die Belange des Klägers zugeschnitten sein müssen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 8. Zivilsenat",
@@ -5399,6 +6665,53 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BFH 3. Senat",
+  "datum": "2026-06-25",
+  "aktenzeichen": "III R 16/23",
+  "ecli": "ECLI:DE:BFH:2026:U.250626.IIIR16.23.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=STRE202610166&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "1. Im Monat des Zuzugs und in den drei darauffolgenden Kalendermonaten kann der Kindergeldanspruch eines Unionsbürgers wegen der Geltung des Monatsprinzips noch nicht nach § 62 Abs. 1a Satz 3 des Einkommensteuergesetzes (EStG) ausgeschlossen sein. 2. Das Urteil des Gerichtshofs der Europäischen Union in der Sache Familienkasse Niedersachsen-Bremen vom 01.08.2022 - C-411/20 (ECLI:EU:C:2022:602, Rz 73) ist auf § 62 Abs. 1a Satz 3 EStG nicht übertragbar. 3. Die Voraussetzungen für einen Kindergeldanspruch eines wirtschaftlich nicht aktiven Unionsbürgers, der gemäß § 62 Abs. 1a Satz 3 Alternative 1 EStG i.V.m. § 2 Abs. 2 Nr. 5 und § 4 Satz 1 des Freizügigkeitsgesetzes/EU (FreizügG/EU) bei Aufenthalten von mehr als drei Monaten bis zum Erwerb des Daueraufenthaltsrechts unter anderem über ausreichende Existenzmittel verfügen muss, können auch im Fall eines darlehensweisen Bezugs von Leistungen nach dem Sozialgesetzbuch Zweites Buch erfüllt sein. 4. Das aus öffentlichen Mitteln gewährte Elterngeld ist keine Sozialhilfeleistung im Sinne des Art. 24 Abs. 2 der Richtlinie 2004/38/EG, sondern gehört zu den Existenzmitteln im Sinne des § 4 Satz 1 FreizügG/EU.",
+  "id": "ECLI:DE:BFH:2026:U.250626.IIIR16.23.0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Kindergeldanspruch eines Unionsbürgers trotz SGB-II-Darlehen",
+  "sachverhalt": "Eine portugiesische Staatsangehörige mit zwei deutschen Kindern zog im Januar 2020 nach Deutschland in die Wohnung ihres Vaters und bezog Elterngeld sowie Arbeitslosengeld II. Die Leistungen des Jobcenters wurden wegen eines Miteigentumsanteils an einer Immobilie in den Niederlanden als rückzahlbares Darlehen gewährt. Die Familienkasse lehnte den Kindergeldantrag für April 2020 bis Mai 2021 unter Verweis auf § 62 Abs. 1a Satz 3 EStG und das FreizügG/EU ab. Das Finanzgericht gab der Klage im Wesentlichen statt, sah ausreichende Existenzmittel und keine unangemessene Inanspruchnahme von Sozialhilfe und hielt die Höhe des Anspruchs wegen möglicher niederländischer Familienleistungen für nicht spruchreif. Gegen dieses Urteil richtete sich die Revision der Familienkasse.",
+  "entscheidung": "Der BFH wies die Revision der Familienkasse als unbegründet zurück. Der Anspruch war für April 2020 nicht ausgeschlossen, weil der Dreimonatszeitraum erst im Laufe dieses Monats endete und das Monatsprinzip gilt. Für Mai 2020 bis Mai 2021 erfüllte die Klägerin die Voraussetzungen als nicht erwerbstätige Unionsbürgerin: Der Vermögensanteil an der Immobilie, die mietfreie Unterkunft und das Elterngeld galten als Existenzmittel, und die darlehensweise SGB-II-Leistung war angesichts eines nur vorübergehenden Liquiditätsengpasses nicht unangemessen.",
+  "kurzfassung": "Der BFH musste klären, ob eine nicht erwerbstätige Unionsbürgerin mit deutschen Kindern trotz Bezugs von Arbeitslosengeld II als Darlehen Kindergeld beanspruchen kann. Er bejahte dies: Vermögen und Elterngeld sind Existenzmittel, und das Darlehen war eine nicht unangemessene Inanspruchnahme von Sozialhilfe.",
+  "kernaussagen": [
+   "Der Kindergeldanspruch eines Unionsbürgers ist nach dem Monatsprinzip zu beurteilen, sodass der Ausschluss nach § 62 Abs. 1a Satz 3 EStG im Zuzugsmonat und in den drei folgenden Kalendermonaten noch nicht greift.",
+   "Die Voraussetzung ausreichender Existenzmittel nach § 4 FreizügG/EU kann auch bei darlehensweisem Bezug von SGB-II-Leistungen erfüllt sein, wenn nur ein vorübergehender Engpass besteht.",
+   "Aus öffentlichen Mitteln gewährtes Elterngeld ist keine Sozialhilfe im Sinne des Art. 24 Abs. 2 der Richtlinie 2004/38/EG, sondern zählt zu den Existenzmitteln."
+  ],
+  "normen": [
+   "§ 62 Abs. 1a Satz 3 EStG",
+   "§ 62 Abs. 1 Satz 1 Nr. 1 EStG",
+   "§ 2 Abs. 2 Nr. 5 FreizügG/EU",
+   "§ 4 Satz 1 FreizügG/EU",
+   "§ 10 Abs. 5 BEEG",
+   "§ 24 Abs. 5 SGB II",
+   "Art. 7 Abs. 1 Buchst. b RL 2004/38/EG",
+   "Art. 24 Abs. 2 RL 2004/38/EG",
+   "Art. 4 VO (EG) Nr. 883/2004"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Familienkassen und Jobcenter müssen bei Unionsbürgern prüfen, ob Vermögen und Elterngeld als Existenzmittel zählen und ob ein SGB-II-Darlehen nur einen vorübergehenden Engpass darstellt, bevor sie einen Kindergeldanspruch verneinen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 2,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "id": "BGH-VIZR97-22",
   "gericht": "BGH, VI. Zivilsenat",
   "datum": "2026-06-23",
@@ -5539,6 +6852,188 @@
    "baurecht": 0
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BSG 3. Senat",
+  "datum": "2026-06-18",
+  "aktenzeichen": "B 3 KR 5/25 R",
+  "ecli": "ECLI:DE:BSG:2026:180626UB3KR525R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE158600118&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:180626UB3KR525R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Hebammenhilfevertrag: Vorrang des Schiedsverfahrens vor Feststellungsklage zu Vertragspartnern",
+  "sachverhalt": "Ein Berufsverband der Hebammen auf Bundesebene stritt mit dem GKV-Spitzenverband darüber, ob ein Verband der von Hebammen geleiteten Einrichtungen an den laufenden Verhandlungen zum neuen Hebammenhilfevertrag nach § 134a SGB V beteiligt werden darf. Der GKV-Spitzenverband stimmte dem Begehren des Verbands zu, der klagende Berufsverband widersprach. Das Sozialgericht stellte antragsgemäß fest, dass der GKV-Spitzenverband die Verhandlungen ohne Beteiligung des Verbands zu führen habe. Das Landessozialgericht hob dieses Urteil auf und wies die Klage als unzulässig ab, weil dem Kläger für eine unmittelbare gerichtliche Feststellung das Rechtsschutzbedürfnis fehle; vorrangig sei das Schiedsverfahren nach § 134a Abs 3 SGB V. Während des Revisionsverfahrens entschied die Schiedsstelle, den Verband als Vertragspartner anzuerkennen und den Vertragsinhalt unter seiner Beteiligung festzusetzen; der Kläger nahm daraufhin seine Klage gegen den Schiedsspruch nach einer Änderungsvereinbarung zurück. Der Kläger stellte sein Begehren im Revisionsverfahren auf die Feststellung um, dass der GKV-Spitzenverband die Verhandlungen bereits ohne den Verband hätte führen müssen.",
+  "entscheidung": "Das Bundessozialgericht wies die Revision des Klägers zurück. Das Feststellungsbegehren ist zwar im Revisionsverfahren zulässig auf die abgeschlossenen Verhandlungen umstellbar, aber unzulässig, weil dem Kläger das Rechtsschutzbedürfnis fehlt: Die Schiedsstelle entscheidet vorrangig und verbindlich über die Vertragspartnereigenschaft als notwendige Klagevoraussetzung, gerichtlicher Rechtsschutz besteht nur nachgelagert gegen ihren Schiedsspruch. Dieser Ausschluss der isolierten Feststellungsklage verletzt nicht Art. 19 Abs. 4 GG.",
+  "kurzfassung": "Ein Hebammenverband wollte gerichtlich feststellen lassen, dass ein weiterer Verband nicht an den Verhandlungen zum Hebammenhilfevertrag beteiligt werden darf. Das BSG hält die isolierte Feststellungsklage für unzulässig, weil vorrangig das Schiedsverfahren nach § 134a SGB V durchzuführen ist.",
+  "kernaussagen": [
+   "Über die Vertragspartnereigenschaft von Leistungserbringerverbänden beim Hebammenhilfevertrag entscheidet vorrangig die Schiedsstelle nach § 134a Abs. 3 und 4 SGB V.",
+   "Eine isolierte Feststellungsklage zur Vertragspartnerschaft ist wegen fehlenden Rechtsschutzbedürfnisses unzulässig, da das Schiedsverfahren notwendige Klagevoraussetzung ist.",
+   "Der Ausschluss einer isolierten Feststellungsklage verletzt nicht Art. 19 Abs. 4 GG, solange der Weg zur gerichtlichen Entscheidung nach dem Schiedsverfahren offensteht."
+  ],
+  "normen": [
+   "§ 134a Abs 1 Satz 1 SGB V",
+   "§ 134a Abs 3 Satz 1 SGB V",
+   "§ 134a Abs 4 SGB V",
+   "§ 55 Abs 1 Nr 1 SGG",
+   "§ 56a SGG",
+   "Art. 19 Abs. 4 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Verbände und Vertragspartner im Hebammenhilfevertragsregime müssen Streit über die Vertragspartnereigenschaft zunächst im Schiedsverfahren austragen, bevor sie gerichtlich vorgehen können; eine direkte Feststellungsklage ist regelmäßig unzulässig.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 9. Senat",
+  "datum": "2026-06-11",
+  "aktenzeichen": "B 9 V 1/25 R",
+  "ecli": "ECLI:DE:BSG:2026:110626UB9V125R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE151420212&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:110626UB9V125R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Behandlungsfehler bei Truppenarzt-Überweisung als Wehrdienstbeschädigung",
+  "sachverhalt": "Ein Berufssoldat der Bundeswehr stritt mit der Bundesrepublik über die Anerkennung eines hypoxischen Hirnschadens als Folge einer Wehrdienstbeschädigung. Truppenärzte hatten ihn zur Behandlung eines persistierenden Foramen ovale an ein ziviles Universitätsklinikum überwiesen, wo es während des kathetergestützten Verschlusses am 2.2.2018 zu einer massiven Luftembolie mit Reanimationspflicht kam. Der Kläger beantragte im Februar 2018 Leistungen nach dem SVG; die Beklagte lehnte die Anerkennung ab, weil die Behandlung auf Wunsch des Klägers erfolgt sei. Das SG verurteilte die Beklagte zur Feststellung der Schädigungsfolge; das LSG wies die Berufung der Beklagten zurück. Die Beklagte legte Revision ein und rügte eine Verletzung des § 81 Abs. 1 SVG.",
+  "entscheidung": "Der Senat weist die Revision der Beklagten zurück. Der Kläger hat durch einen Behandlungsfehler während der Operation eine Wehrdienstbeschädigung erlitten, weil die Überweisung durch Truppenärzte dem Wehrdienst zurechenbar ist. Der Wunsch des Klägers, im zivilen Klinikum behandelt zu werden, hebt die haftungsbegründende Kausalität nicht auf, da mit hinreichender Wahrscheinlichkeit ein anderer Arzt den Schaden nicht verursacht hätte; auf eine Glaubhaftmachung der hypothetischen Arztwahl kommt es nicht an.",
+  "kurzfassung": "Ein Soldat erlitt bei einer von Truppenärzten veranlassten Operation in einem zivilen Klinikum einen Hirnschaden durch einen Behandlungsfehler. Das BSG bestätigt, dass dies als Wehrdienstbeschädigung anzuerkennen ist, obwohl die Behandlung auf Wunsch des Soldaten erfolgte.",
+  "kernaussagen": [
+   "Ein durch einen Behandlungsfehler verursachter Primärschaden kann eine Wehrdienstbeschädigung nach § 81 Abs. 1 SVG darstellen, wenn er auf eine truppenärztlich veranlasste Behandlung zurückgeht.",
+   "Für die hypothetische Kausalität bei truppenärztlicher Überweisung kommt es darauf an, ob ein anderer Arzt mit hinreichender Wahrscheinlichkeit einen besseren Heilerfolg erzielt hätte, nicht auf die subjektive Arztwahl des Soldaten.",
+   "Der Wunsch des Soldaten nach einer bestimmten zivilen Klinik hebt die Zurechnung zum Wehrdienst nicht auf, wenn die Schädigung auf einen vermeidbaren Behandlungsfehler zurückgeht."
+  ],
+  "normen": [
+   "§ 81 Abs. 1 SVG",
+   "§ 81 Abs. 6 Satz 1 SVG",
+   "§ 80 SVG",
+   "§ 85 Abs. 1 SVG",
+   "§ 80 Abs. 2 Satz 1 SEG",
+   "§ 163 SGG",
+   "§ 170 Abs. 1 Satz 1 SGG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Berater im Soldatenversorgungsrecht ist relevant, dass Behandlungsfehler in zivilen Kliniken nach truppenärztlicher Überweisung zurechenbar sein können, auch wenn der Soldat die Klinik gewählt hat, und dass für Übergangsfälle nach § 80 Abs. 2 SEG das bei Antragstellung geltende Recht maßgeblich bleibt.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 7. Senat",
+  "datum": "2026-06-03",
+  "aktenzeichen": "B 7 AS 2/25 R",
+  "ecli": "ECLI:DE:BSG:2026:030626UB7AS225R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE163580227&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:030626UB7AS225R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Sprachkurs als Teilhabeleistung nach § 28 Abs 7 SGB II",
+  "sachverhalt": "Eine minderjährige Leistungsberechtigte aus einer Bedarfsgemeinschaft im SGB-II-Bezug, die eine private Grundschule mit Ganztagskonzept besuchte, stritt mit dem Jobcenter um die Erstattung selbst getragener Kosten. Sie hatte im März 2022 Leistungen für Bildung und Teilhabe beantragt: Betreuungskosten der Nachmittagsbetreuung (58 Euro monatlich ab März 2022) und Kosten für Fremdsprachenunterricht an einer privaten Sprachschule (736 Euro für 2021). Der Beklagte lehnte die Übernahme ab, weil Betreuungskosten nicht von § 28 SGB II erfasst seien und Sprachkurse keine Teilhabe am sozialen und kulturellen Leben darstellten. Das Sozialgericht wies die Klage ab; das Landessozialgericht wies die Berufung zurück, hielt die Klage wegen der Nachmittagsbetreuung für unzulässig und wegen der Sprachschule für unbegründet.",
+  "entscheidung": "Der Senat wies die Revision zurück, soweit Erstattung der Nachmittagsbetreuung (58 Euro monatlich) verlangt wurde: Ein Anspruch besteht weder nach § 19 Abs 2 iVm § 28 Abs 5 SGB II noch nach § 21 Abs 6 SGB II, da schulische Angebote Vorrang haben und Art 1 Abs 1 iVm Art 20 Abs 1 GG die Verweisung auf die kostenfreie staatliche Ganztagsschule nicht verbietet. Im Übrigen hob er das LSG-Urteil auf und verwies die Sache zurück: Sprachkurse sind nicht von vornherein vom Bedarf des § 28 Abs 7 Satz 1 Nr 2 SGB II ausgenommen, jedenfalls wenn sie in Lerngruppen stattfinden; ob der konkrete Kurs den Bedarf begründet und ob die Voraussetzungen des § 30 SGB II vorliegen, muss das LSG noch feststellen.",
+  "kurzfassung": "Eine Familie verlangte vom Jobcenter Erstattung von Nachmittagsbetreuung und Sprachschulkosten ihrer Tochter als Bildungs- und Teilhabeleistungen. Das BSG wies die Revision bezüglich der Betreuungskosten zurück und verwies die Sprachkursfrage zurück, da Sprachkurse grundsätzlich unter § 28 Abs 7 SGB II fallen können.",
+  "kernaussagen": [
+   "Sprachkurse sind nicht von vornherein vom Teilhabebedarf nach § 28 Abs 7 Satz 1 Nr 2 SGB II ausgeschlossen, jedenfalls wenn sie in Lerngruppen stattfinden.",
+   "Kosten für schulische Nachmittagsbetreuung begründen keinen Anspruch nach § 28 Abs 5 SGB II oder einen Mehrbedarf nach § 21 Abs 6 SGB II, da schulische Angebote Vorrang haben.",
+   "Art 6 Abs 2 Satz 1 GG und Art 2 Abs 1 iVm Art 7 Abs 1 GG begründen keinen Leistungsanspruch auf Finanzierung einer privaten Schule oder eines privaten Angebots."
+  ],
+  "normen": [
+   "§ 28 Abs 7 SGB II",
+   "§ 30 Satz 1 SGB II",
+   "§ 28 Abs 5 SGB II",
+   "§ 19 Abs 2 SGB II",
+   "§ 21 Abs 6 SGB II",
+   "§ 41 Abs 3 Satz 4 SGB II",
+   "Art 1 Abs 1 iVm Art 20 Abs 1 GG",
+   "Art 6 Abs 2 Satz 1 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Jobcenter und Sozialgerichte müssen bei Sprachkursen für Kinder im SGB-II-Bezug prüfen, ob ein Kurs in Lerngruppen als Teilhabeleistung nach § 28 Abs 7 SGB II zu erstatten ist, während Betreuungskosten an Schulen regelmäßig nicht gedeckt sind.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 11. Senat",
+  "datum": "2026-06-03",
+  "aktenzeichen": "B 11 AL 7/24 R",
+  "ecli": "ECLI:DE:BSG:2026:030626UB11AL724R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE138890113&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:030626UB11AL724R0",
+  "gebiete": [
+   "arbeitsrecht",
+   "sozialrecht"
+  ],
+  "titel": "Kurzarbeitergeld: Verspätete Anzeige im April 2020 nicht heilbar",
+  "sachverhalt": "Die Klägerin, eine Herstellerin und Wartungsfirma für Geldgewinnspielgeräte, litt in der Corona-Pandemie unter stark gesunkener Nachfrage, nachdem Spielstätten geschlossen worden waren. Am 23.3.2020 vereinbarte sie mit 41 von 72 Beschäftigten der Betriebsabteilung Vertrieb eine Absenkung der Arbeitszeit auf null Stunden ab 1.4.2020. Die Anzeige über den Arbeitsausfall erstellte sie erst am 21.4.2020 und gab sie am 23.4.2020 zur Post; sie ging bei der Agentur für Arbeit erst am 2.5.2020 ein. Die Beklagte stellte einen erheblichen Arbeitsausfall und die betrieblichen Voraussetzungen erst ab Mai 2020 fest und lehnte April 2020 ab. Klage und Berufung blieben erfolglos; die Klägerin begehrte mit der Revision die Feststellung auch für April 2020 unter Berufung auf Wiedereinsetzung oder Nachsichtgewährung.",
+  "entscheidung": "Das BSG hat die Revision zurückgewiesen. Die Anzeige nach § 99 Abs 2 Satz 1 SGB III ist für April 2020 nicht rechtzeitig eingegangen; eine Fiktion durch die Corona-Gesetzgebung scheidet aus, weil der Gesetzgeber § 99 Abs 2 Satz 1 SGB III nicht geändert hat. Eine Wiedereinsetzung in den vorigen Stand nach § 27 SGB X ist ausgeschlossen, weil die Anzeige keine gesetzliche Frist im Sinne des § 27 SGB X ist und die Wiedereinsetzung nach § 27 Abs 5 SGB X im Wege der Auslegung ausgeschlossen ist; die Regelung verstößt nicht gegen Art 3 Abs 1 GG, und eine Nachsichtgewährung scheidet mangels weittragender Rechtsfolgen aus.",
+  "kurzfassung": "Eine Arbeitgeberin wollte Kurzarbeitergeld bereits für April 2020, obwohl ihre Ausfallanzeige erst im Mai bei der Arbeitsagentur einging. Das BSG hat entschieden, dass weder Wiedereinsetzung noch Nachsichtgewährung den verspäteten Eingang heilen, sodass der Anspruch erst ab Mai 2020 besteht.",
+  "kernaussagen": [
+   "Die Anzeige des Arbeitsausfalls nach § 99 Abs 2 Satz 1 SGB III ist materiell-rechtliche Voraussetzung des Kurzarbeitergeldanspruchs und muss im Anspruchsmonat eingehen.",
+   "Eine Wiedereinsetzung in den vorigen Stand nach § 27 SGB X scheidet für die Arbeitsausfallanzeige aus, weil es sich nicht um eine gesetzliche Frist handelt und die Wiedereinsetzung ausgeschlossen ist.",
+   "Die Monatsfrist des § 99 Abs 2 Satz 1 SGB III verstößt nicht gegen Art 3 Abs 1 GG, da der Gesetzgeber mit ihr eine Verwaltungsvereinfachung verfolgt."
+  ],
+  "normen": [
+   "§ 99 Abs 2 Satz 1 SGB III",
+   "§ 99 Abs 3 SGB III",
+   "§ 95 Satz 1 SGB III",
+   "§ 104 Abs 1 SGB III",
+   "§ 109 Abs 7 SGB III",
+   "§ 27 Abs 1 Satz 1 SGB X",
+   "§ 27 Abs 5 SGB X",
+   "Art 3 Abs 1 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Arbeitgeber müssen die Kurzarbeitsanzeige so rechtzeitig absenden, dass sie noch im Monat des Arbeitsausfalls bei der Agentur für Arbeit eingeht, da verspätete Anzeigen den Anspruch für den Vormonat nicht retten und Wiedereinsetzung ausgeschlossen ist.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BSG 1. Senat",
@@ -5765,6 +7260,95 @@
   "erfasst": "2026-12-12"
  },
  {
+  "gericht": "BSG 12. Senat",
+  "datum": "2026-05-05",
+  "aktenzeichen": "B 12 KR 6/24 R",
+  "ecli": "ECLI:DE:BSG:2026:050526UB12KR624R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE154130214&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:050526UB12KR624R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Wiedereingliederung begründet keine neue GKV-Versicherungspflicht",
+  "sachverhalt": "Der Kläger war seit 1990 wegen Überschreitens der Jahresarbeitsentgeltgrenze in der gesetzlichen Krankenversicherung versicherungsfrei und privat krankenversichert.",
+  "entscheidung": "Das BSG hat die Revision des Klägers zurückgewiesen. Eine Wiedereingliederung begründet nach ständiger Rechtsprechung nur ein Rechtsverhältnis eigener Art mit rehabilitativem Zweck und kein neues Beschäftigungsverhältnis im Sinne von § 5 Abs. 1 Nr. 1 SGB V. Die ursprüngliche, über der Jahresarbeitsentgeltgrenze liegende Vergütung bleibt daher maßgeblich, sodass die Versicherungsfreiheit nach § 6 Abs. 1 Nr. 1 SGB V fortbesteht.",
+  "kurzfassung": "Ein Arbeitnehmer, der während einer stufenweisen Wiedereingliederung unter der Jahresarbeitsentgeltgrenze verdient, wollte ab Mai 2015 gesetzlich krankenversichert sein. Das Bundessozialgericht hat entschieden, dass die Wiedereingliederung kein neues Beschäftigungsverhältnis begründet und die Versicherungsfreiheit bestehen bleibt.",
+  "kernaussagen": [
+   "Ein Wiedereingliederungsverhältnis ist ein Rechtsverhältnis eigener Art mit rehabilitativem Zweck und begründet kein neues Beschäftigungsverhältnis im Sinne von § 5 Abs. 1 Nr. 1 SGB V.",
+   "Für die Versicherungsfreiheit nach § 6 Abs. 1 Nr. 1 SGB V ist das regelmäßige Jahresarbeitsentgelt aus dem ursprünglichen Beschäftigungsverhältnis maßgeblich; krankheitsbedingte Arbeitsunfähigkeit und das reduzierte Teilentgelt ändern daran nichts.",
+   "Eine Versicherungspflicht nach § 5 Abs. 1 Nr. 13 SGB V scheidet aus, wenn der Betroffene privat krankenversichert ist."
+  ],
+  "normen": [
+   "§ 5 Abs 1 Nr 1 SGB V",
+   "§ 5 Abs 1 Nr 13 SGB V",
+   "§ 6 Abs 1 Nr 1 SGB V",
+   "§ 74 SGB V",
+   "§ 163 SGG",
+   "§ 170 Abs 1 Satz 1 SGG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Arbeitgeber und Berater sollten bei Wiedereingliederungen beachten, dass das Teilentgelt die Versicherungsfreiheit eines über der Jahresarbeitsentgeltgrenze verdienenden Beschäftigten nicht berührt, und Versicherungsstatus sowie Vertragsgestaltung entsprechend früh prüfen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
+  "gericht": "BSG 12. Senat",
+  "datum": "2026-05-05",
+  "aktenzeichen": "B 12 BA 2/24 R",
+  "ecli": "ECLI:DE:BSG:2026:050526UB12BA224R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE154160214&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:050526UB12BA224R0",
+  "gebiete": [
+   "arbeitsrecht",
+   "sozialrecht"
+  ],
+  "titel": "Fahrlehrer ohne Fahrschulerlaubnis: Statusfeststellung und Rücknahme nach § 44 SGB X",
+  "sachverhalt": "Ein Fahrschulinhaber und die Deutsche Rentenversicherung bzw. die Beklagte (Sozialversicherungsträger) stritten über den Sozialversicherungsstatus eines Fahrlehrers, der vom 10.3.2008 bis 6.1.2009 LKW-Fahrstunden für die Fahrschule erteilte. Die Parteien hatten einen als \"Anstellungsvertrag\" bezeichneten Vertrag geschlossen, dessen Vergütungs-, Arbeitszeit- und Urlaubsregelungen unausgefüllt blieben; der Fahrlehrer erhielt 12 Euro pro tatsächlich geleisteter Fahrstunde, nutzte das Fahrschulfahrzeug und bestimmte seine Zeiten selbst. Die Beklagte stellte per Bescheid vom 7.12.2010 Versicherungspflicht in GKV, sPV, GRV und Arbeitsförderung fest und lehnte später den Überprüfungsantrag des Klägers auf Rücknahme ab. Das SG wies die Klage ab, das LSG hob das SG-Urteil und die Ablehnung auf und verpflichtete die Beklagte zur erneuten Entscheidung, wies die Berufung im Übrigen aber zurück.",
+  "entscheidung": "Das BSG hat die Revision der Beklagten für begründet erachtet und die Berufung des Klägers insgesamt zurückgewiesen. Der Statusfeststellungsbescheid ist rechtmäßig, weil der Fahrlehrer nach dem Gesamtbild der Tätigkeit (Eingliederung in die Fahrschule, Nutzung der Betriebsmittel des Klägers, fehlendes Unternehmerrisiko) abhängig beschäftigt war; die Vertragsbezeichnung und der Wille der Parteien sind dafür nicht maßgeblich. Mangels Rechtswidrigkeit scheidet eine Rücknahme nach § 44 SGB X aus.",
+  "kurzfassung": "Ein Fahrlehrer ohne eigene Fahrschulerlaubnis war im Auftrag einer Fahrschule als abhängig Beschäftigter sozialversicherungspflichtig. Das BSG hob das LSG-Urteil auf, wies die Berufung des Fahrschulinhabers zurück und bestätigte damit den Statusbescheid.",
+  "kernaussagen": [
+   "Die Statusbeurteilung richtet sich nach der tatsächlichen Ausgestaltung und Durchführung des Vertragsverhältnisses; eine Vertragsbezeichnung oder der Wille der Parteien zur Selbstständigkeit bindet die Sozialversicherung nicht.",
+   "Auch bei Diensten höherer Art kann eine Tätigkeit fremdbestimmt sein, wenn sie ihr Gepräge von der Ordnung des Betriebes erhält und die Eingliederung in die Organisation besteht.",
+   "Eine Rücknahme nach § 44 SGB X setzt die Rechtswidrigkeit des Statusbescheids voraus; liegt diese nicht vor, scheidet sie aus."
+  ],
+  "normen": [
+   "§ 7 Abs 1 SGB IV",
+   "§ 7a Abs 2 SGB IV",
+   "§ 44 SGB X",
+   "§ 5 Abs 1 Nr 1 SGB V",
+   "§ 25 Abs 1 Satz 1 SGB III",
+   "§ 1 Abs 4 FahrlG 2018"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Auftraggeber sollten Fahrlehrer und ähnlich qualifizierte Dienstleister nicht allein über Vertragsbezeichnungen als Selbstständige einstufen, sondern Weisungsrecht, Eingliederung, Betriebsmittelnutzung und Unternehmerrisiko im Gesamtbild prüfen.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 2,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "gericht": "BVerwG 4. Senat",
   "datum": "2026-04-22",
   "aktenzeichen": "4 BN 34.25",
@@ -5810,6 +7394,53 @@
    "baurecht": 3
   },
   "erfasst": "2026-12-01"
+ },
+ {
+  "gericht": "BVerwG 4. Senat",
+  "datum": "2026-04-21",
+  "aktenzeichen": "4 CN 1.25",
+  "ecli": "ECLI:DE:BVerwG:2026:210426U4CN1.25.0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600572&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:210426U4CN1.25.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Lärmschutz im Bebauungsplan: Standortwahl, Trennungsgrundsatz und Konfliktbewältigung",
+  "sachverhalt": "Die Antragsteller, Eigentümer angrenzender Grundstücke, wenden sich gegen einen Bebauungsplan der Stadt München, der zwei allgemeine Wohngebiete mit rund 228 Wohneinheiten auf einer ca. 3,8 ha großen Fläche festsetzt. Das Plangebiet grenzt im Osten an die Autobahn A 8 und im Norden an eine Bahnstrecke; zum Schutz vor Verkehrslärm sieht der Plan eine Lärmschutzwand bzw. einen Wall sowie eine Riegelbebauung aus drei Gebäuden vor, deren Nutzung nur bei gleichzeitiger oder vorheriger Errichtung der Lärmschutzanlage zulässig ist. Der Verwaltungsgerichtshof erklärte den Plan für unwirksam, weil die Lärmschutzabwägung mangelhaft sei: Die Standortwahl sei nicht hinreichend begründet, die Dimensionierung der Lärmschutzwand nicht erklärt, der Fortbestand der Riegelbebauung nicht gesichert und die Einhaltung der Festsetzungen bei Vorhaben im Freistellungsverfahren nicht gewährleistet. Die Antragsgegnerin legte Revision ein, die von der Vertreterin des öffentlichen Interesses unterstützt wird.",
+  "entscheidung": "Das Bundesverwaltungsgericht hob den Beschluss des Verwaltungsgerichtshofs insoweit auf, als der Bebauungsplan für unwirksam erklärt wurde, und verwies die Sache zur anderweitigen Verhandlung zurück. Der Verwaltungsgerichtshof habe die Anforderungen des Abwägungsgebots (§ 1 Abs. 7 BauGB) überspannt: Die Wechselwirkung zwischen dem Gewicht der städtebaulichen Gründe (hier Wohnraumschaffung, § 1 Abs. 6 Nr. 2 und Nr. 11 BauGB) und der Standortalternativenfrage verkannt, nur die Planbegründung statt der gesamten Aufstellungsakten herangezogen, eine dauerhafte Bestandsgarantie für die Riegelbebauung verlangt und ein Konflikttransfer in das Freistellungsverfahren beanstandet. Zudem fehle die Prüfung der Offensichtlichkeit und Ergebnisrelevanz von Mängeln nach § 214 BauGB.</entscheidung>\n<parameter name=\"kurzfassung\">Ein Bebauungsplan für Wohnungsbau an der Autobahn A 8 in München wurde vom Verwaltungsgerichtshof wegen mangelhafter Lärmschutzabwägung für unwirksam erklärt. Das Bundesverwaltungsgericht hob diese Entscheidung auf und verwies die Sache zurück, weil der Verwaltungsgerichtshof die Anforderungen an Standortbegründung, Bestandssicherung und Konfliktbewältigung überspannt habe.",
+  "kurzfassung": "Die Antragsteller, Eigentümer angrenzender Grundstücke, wenden sich gegen einen Bebauungsplan der Stadt München, der zwei allgemeine Wohngebiete mit rund 228 Wohneinheiten auf einer ca",
+  "kernaussagen": [
+   "Der Trennungsgrundsatz des § 50 Satz 1 Alt. 1 BImSchG ist eine Abwägungsdirektive, die je nach Überschreitung der Orientierungswerte der DIN 18005-1 durch gewichtige städtebauliche Gründe überwunden werden kann.",
+   "Die Abwägungskontrolle hat das gesamte Abwägungsmaterial der Planaufstellungsakten zu berücksichtigen, nicht nur die Planbegründung; eine Planbegründung muss nur zu den zentralen Punkten Hinweise geben.",
+   "Das Gebot der Konfliktbewältigung verlangt nicht, dass die Einhaltung von Bebauungsplanfestsetzungen in einem präventiven Genehmigungsverfahren geprüft wird; die Festsetzungen gelten auch im Freistellungsverfahren."
+  ],
+  "normen": [
+   "§ 1 Abs. 5 BauGB",
+   "§ 1 Abs. 6 BauGB",
+   "§ 1 Abs. 7 BauGB",
+   "§ 9 Abs. 2 Satz 1 Nr. 2 BauGB",
+   "§ 29 BauGB",
+   "§ 214 Abs. 1 Satz 1 Nr. 1, Abs. 3 Satz 2 BauGB",
+   "§ 50 Satz 1 Alt. 1 BImSchG",
+   "§ 137 Abs. 1 Nr. 1 VwGO",
+   "§ 144 Abs. 3 VwGO"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Gemeinden und Planer sollten Standortentscheidungen bei lärmbelasteten Wohnbauflächen über die gesamten Aufstellungsakten (insbesondere Wohnungsbauprogramme) belegen und Schallschutzfestsetzungen bestimmt formulieren, dürfen aber darauf vertrauen, dass ihre Umsetzung im Freistellungsverfahren über die Bindungswirkung des Bebauungsplans gesichert ist.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BGH 5. Zivilsenat",
@@ -5926,6 +7557,54 @@
   "erfasst": "2026-12-01"
  },
  {
+  "gericht": "BSG 6. Senat",
+  "datum": "2026-04-01",
+  "aktenzeichen": "B 6 KA 6/25 R",
+  "ecli": "ECLI:DE:BSG:2026:010426UB6KA625R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE140730119&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:010426UB6KA625R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Wirkstoffvereinbarung: Leitsubstanzen-Auswahl bei urologischen Spasmolytika vor Art. 12 GG",
+  "sachverhalt": "Ein pharmazeutisches Unternehmen, das Arzneimittel mit dem Wirkstoff Propiverin herstellt und vertreibt, streitet mit der Kassenärztlichen Vereinigung und den Krankenkassenverbänden über die Wirkstoffvereinbarung 2020 in Bayern, die Verordnungen steuern und die Wirtschaftlichkeit ärztlicher Verordnungen prüfen soll. Die Vereinbarung ordnet die Wirkstoffe Tolterodin und Trospium, nicht aber Propiverin, als Leitsubstanzen für urologische Spasmolytika ein, obwohl der Gemeinsame Bundesausschuss alle drei Wirkstoffe derselben Festbetragsgruppe zugeordnet hat. Die Klägerin begehrt die Feststellung, dass Anlage 2 der Vereinbarung insoweit rechtswidrig und nichtig ist. Das Sozialgericht wies die Feststellungsklage ab, und das Landessozialgericht wies die Berufung zurück. Es hielt die Klage zwar für zulässig, aber für unbegründet. Mit der Revision rügt die Klägerin Verstöße gegen die Rahmenvorgaben nach § 84 Abs. 6 SGB V, das Wirtschaftlichkeitsgebot sowie ihre Grundrechte aus Art. 12 Abs. 1 iVm Art. 3 Abs. 1 GG.",
+  "entscheidung": "Der Senat wies die Revision der Klägerin zurück. Die Feststellungsklage gegen die untergesetzliche Norm ist statthaft, weil die Steuerung ohne anfechtbaren Vollzugsakt eintritt und die Klägerin nur so effektiven Rechtsschutz erlangt. Die Klage ist aber unbegründet: Die Festlegung von Tolterodin und Trospium als Leitsubstanzen ist nicht willkürlich, sondern an den durchschnittlichen Verordnungskosten je DDD unter Einbeziehung der Rabatte orientiert und vom Gestaltungsspielraum der Vertragspartner gedeckt. Eine Verletzung von Art. 12 Abs. 1 iVm Art. 3 Abs. 1 GG liegt daher nicht vor.",
+  "kurzfassung": "Ein Pharmaunternehmen wollte festgestellt wissen, dass die bayerische Wirkstoffvereinbarung rechtswidrig ist, weil sie Propiverin nicht als Leitsubstanz führt. Das BSG hat die Revision zurückgewiesen: Die Steuerung durch Leitsubstanzen ist sachgerecht und verletzt weder Berufsfreiheit noch Gleichbehandlungsgrundsatz.",
+  "kernaussagen": [
+   "Die Festlegung von Leitsubstanzen in einer Wirkstoffvereinbarung ist eine normative Steuerung des Verordnungsverhaltens, die ohne anfechtbaren Vollzugsakt wirkt und daher im Wege der Feststellungsklage überprüft werden kann.",
+   "Eine Benachteiligung im Wettbewerb durch Leitsubstanz-Festlegung ist nur bei willkürlicher Bewertung der Wirkstoffe als weniger wirtschaftlich grundrechtsrelevant.",
+   "Eine pauschalierende Steuerung, die nicht jede Einzelverordnung zum preisgünstigsten Arzneimittel lenkt, überschreitet den Gestaltungsspielraum der Vertragspartner nicht, sofern sie an den durchschnittlichen Kosten je DDD unter Einbeziehung der Rabatte orientiert ist."
+  ],
+  "normen": [
+   "§ 84 Abs 1 SGB V",
+   "§ 84 Abs 6 SGB V",
+   "§ 106b Abs 1 SGB V",
+   "§ 12 Abs 1 SGB V",
+   "§ 70 Abs 1 SGB V",
+   "§ 73 Abs 8 SGB V",
+   "§ 130a Abs 8 SGB V",
+   "Art. 12 Abs 1 GG",
+   "Art. 3 Abs 1 GG",
+   "Art. 19 Abs 4 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Pharmaunternehmen müssen bei Leitsubstanz-Festlegungen in regionalen Wirkstoffvereinbarungen mit einer weitgehenden Gestaltungsfreiheit der Vertragspartner rechnen, und Feststellungsklagen gegen solche Normen sind zulässig, scheitern aber an der Begründetheit, solange die Steuerung nicht willkürlich ist.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "id": "EuGH-C-526-24",
   "gericht": "EuGH",
   "datum": "2026-03-19",
@@ -5953,6 +7632,52 @@
   "redaktionell": true
  },
  {
+  "gericht": "BSG 8. Senat",
+  "datum": "2026-03-12",
+  "aktenzeichen": "B 8 SO 8/24 R",
+  "ecli": "ECLI:DE:BSG:2026:120326UB8SO824R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE163790108&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:120326UB8SO824R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Weitere Bestattungskosten für Wahlgrab auf jüdischem Friedhof nach § 74 SGB XII",
+  "sachverhalt": "Die Klägerin, eine Nichtjüdin, war mit einem jüdischen Mann verheiratet, der Grundsicherungsleistungen nach dem SGB XII bezog und im Mai 2020 verstarb. Beide wollten nebeneinander bestattet werden, was nur auf dem sogenannten Mischehenfeld des jüdischen Friedhofs möglich war; die Klägerin reservierte dort auf eigene Kosten eine Nachbargrabstätte. Die Bestattungskosten beliefen sich auf 6114,50 Euro, die Tochter trug nach Abzug des Nachlasses die Hälfte der ungedeckten Kosten. Die Beklagte bewilligte lediglich 1081,49 Euro, gestützt auf die mit der jüdischen Gemeinde vereinbarte Pauschale von 2600 Euro, und rechnete Nachlass sowie den Anteil der Tochter an. Das SG Düsseldorf wies die Klage ab, das LSG verurteilte die Beklagte dagegen zur Zahlung weiterer 1300,01 Euro.",
+  "entscheidung": "Der Achte Senat hob das Berufungsurteil auf und verwies die Sache zur erneuten Verhandlung an das LSG zurück. Die Mehrkosten für die Bestattung auf dem besonderen Teil des jüdischen Friedhofs sind als erforderlich und angemessen anzusehen, weil der Wunsch der Eheleute nebeneinander bestattet zu werden durch Art. 4 und Art. 6 GG geschützt ist und die Mehrkosten nicht unverhältnismäßig sind. Offen bleibt jedoch die Unzumutbarkeit der Kostentragung, da das LSG keine Feststellungen zu vorrangigen Ansprüchen gegen (Mit-)Erben getroffen hat.",
+  "kurzfassung": "Streit um weitere Bestattungskosten einer Grundsicherungsempfängerin, die mit ihrem jüdischen Ehemann auf einem jüdischen Friedhof nebeneinander bestattet werden wollte. Das BSG hält den Wunsch für angemessen, verweist den Fall aber zur Klärung der Zumutbarkeit und möglicher Ansprüche gegen Erben an das LSG zurück.",
+  "kernaussagen": [
+   "Der Wunsch von Ehegatten, nebeneinander bestattet zu werden, ist im Rahmen des § 74 SGB XII schützenswert und kann angemessene Mehrkosten rechtfertigen.",
+   "Das Wunschrecht nach § 9 Abs. 2 SGB XII wird durch die Angemessenheit begrenzt, wobei der Mehrkostenvorbehalt ein Gesichtspunkt der Angemessenheit ist.",
+   "Die Unzumutbarkeit der Kostentragung nach § 74 SGB XII ist eine eigenständige, voll gerichtlich überprüfbare Voraussetzung und setzt die Klärung vorrangiger Ansprüche gegen Dritte wie (Mit-)Erben voraus."
+  ],
+  "normen": [
+   "§ 74 SGB XII",
+   "§ 9 Abs. 1 SGB XII",
+   "§ 9 Abs. 2 Satz 1 und Satz 3 SGB XII",
+   "§ 8 Abs. 1 Satz 1 BestattG NRW",
+   "Art. 1 Abs. 1 GG",
+   "Art. 2 Abs. 1 GG",
+   "Art. 4 Abs. 1 und 2 GG",
+   "Art. 6 Abs. 1 GG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Sozialhilfeträger und Berater müssen bei Bestattungskosten religiöse und familiäre Wünsche sowie den Mehrkostenvorbehalt einzelfallbezogen abwägen und vor einer Ablehnung die Zumutbarkeit und vorrangige Ansprüche gegen Erben klären.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
+ },
+ {
   "id": "OLGHamm-8U13-25",
   "gericht": "OLG Hamm",
   "datum": "2026-03-09",
@@ -5975,6 +7700,54 @@
   "quelle": "CMS Urteilsübersicht (Eintrag, ungeprüft)",
   "ki_geprueft": false,
   "redaktionell": true
+ },
+ {
+  "gericht": "BSG 12. Senat",
+  "datum": "2026-03-05",
+  "aktenzeichen": "B 12 BA 17/23 R",
+  "ecli": "ECLI:DE:BSG:2026:050326UB12BA1723R0",
+  "typ": "Urteil",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KSRE153920114&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BSG:2026:050326UB12BA1723R0",
+  "gebiete": [
+   "sozialrecht"
+  ],
+  "titel": "Honorararzt im Krankenhaus: Beschäftigung statt Selbstständigkeit",
+  "sachverhalt": "Die Klägerin betreibt eine nach § 30 GewO konzessionierte Privatklinik ohne Versorgungsvertrag. Ein Facharzt für Orthopädie und Unfallchirurgie, der als leitender Arzt auf der Homepage geführt wurde, operierte mündlich vereinbart stationäre Patienten in der Klinik; die Klinik stellte Material und Personal, schloss die Behandlungsverträge, übernahm Entlassmanagement und Abrechnung nach DRG und zahlte dem Arzt die kalkulierten OP-Kosten abzüglich Nutzungskosten. Die Deutsche Rentenversicherung bzw. Beklagte stellte mit Bescheiden vom 10.6.2020 (Widerspruchsbescheide 15.1.2021) fest, dass der Arzt als Operateur bei der Klinik in der gesetzlichen Rentenversicherung und nach dem Recht der Arbeitsförderung versicherungspflichtig beschäftigt sei. Klägerin und Arzt begehrten die Aufhebung und die Feststellung selbstständiger Tätigkeit; das SG wies die Klage ab, das LSG wies die Berufungen zurück.",
+  "entscheidung": "Das BSG hat die Revisionen zurückgewiesen. Die Tätigkeit war trotz beleg- und honorarärztlicher Elemente im Rahmen einer Gesamtabwägung eine Beschäftigung: Die regulatorischen Vorgaben für Krankenhäuser (§ 2 Abs 3 KHEntgG, § 30 GewO) begründen in der Regel die Eingliederung auch von Privatklinik-Ärzten, und gewichtige Indizien für Selbstständigkeit fehlten. Ein Unternehmerrisiko bestand nicht, da die Klinik Personal und Sachmittel unabhängig von der Nutzung vorhielt; die Wahlleistungsvergütung ist Arbeitsentgelt aus der Beschäftigung, und Geringfügigkeit sowie unständige Beschäftigung lagen nicht vor. Die Feststellung nach altem § 7a SGB IV musste nach neuem Recht nicht aufgehoben werden.",
+  "kurzfassung": "Das Bundessozialgericht hat entschieden, dass ein Operateur, der in einer Privatklinik Patienten operierte, dort abhängig beschäftigt und in der Rentenversicherung sowie der Arbeitsförderung versicherungspflichtig war. Die Klinik-Vorgaben, fehlendes Unternehmerrisiko und die Vergütung über Wahlleistungen sprachen gegen Selbstständigkeit.",
+  "kernaussagen": [
+   "Honorarärzte in einem Krankenhaus sind wegen der dort geltenden zwingenden regulatorischen Rahmenbedingungen im Regelfall abhängig beschäftigt.",
+   "Auch eine Privatklinik ohne Versorgungsauftrag unterliegt regulatorischen Vorgaben (§ 30 GewO), die in der Regel zur Eingliederung des ärztlichen Personals führen.",
+   "Einnahmen aus Wahlleistungen können Arbeitsentgelt aus der Beschäftigung sein, unabhängig davon, dass der Patient direkt an den Arzt zahlt."
+  ],
+  "normen": [
+   "§ 7 Abs 1 SGB IV",
+   "§ 7a SGB IV",
+   "§ 8 Abs 1 SGB IV",
+   "§ 25 Abs 1 S 1 SGB III",
+   "§ 27 Abs 3 Nr 1 SGB III",
+   "§ 1 S 1 Nr 1 SGB VI",
+   "§ 14 SGB IV",
+   "§ 30 Abs 1 GewO",
+   "§ 17 Abs 2 S 1 KHEntgG",
+   "§ 2 Abs 3 KHEntgG"
+  ],
+  "bedeutung": "hoch",
+  "praxis": "Krankenhäuser und Belegärzte sollten Honorararzt-Konstellationen mit Operationsbezug status- und sozialversicherungsrechtlich prüfen, da regulatorische Vorgaben und Wahlleistungsvergütung die Beschäftigung indizieren können; seit 1.4.2022 ist für Statusfragen das neue Statusfeststellungsverfahren nach § 7a SGB IV nF zu beachten.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 1,
+   "mietrecht": 0,
+   "sozialrecht": 3,
+   "baurecht": 0
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "gericht": "BAG 7. Senat",
@@ -6093,6 +7866,52 @@
   "quelle": "gesetze-bayern.de (amtliche Veröffentlichung)",
   "ki_geprueft": false,
   "redaktionell": true
+ },
+ {
+  "gericht": "BVerwG 9. Senat",
+  "datum": "2026-01-28",
+  "aktenzeichen": "9 VR 1.26, 9 VR 1.26 (11 VR 11.25)",
+  "ecli": "ECLI:DE:BVerwG:2026:280126B9VR1.26.0",
+  "typ": "Beschluss",
+  "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=WBRE202600093&psml=bsjrsprod.psml&max=true",
+  "quelle": "rechtsprechung-im-internet.de",
+  "leitsatz": "",
+  "id": "ECLI:DE:BVerwG:2026:280126B9VR1.26.0",
+  "gebiete": [
+   "baurecht"
+  ],
+  "titel": "Eilrechtsschutz gegen Planfeststellung einer 380-kV-Freileitung abgelehnt",
+  "sachverhalt": "Zwei Landwirte, eine Eigentümerin und ihr Pächter, wandten sich im Eilverfahren gegen den Planfeststellungsbeschluss für den dritten Bauabschnitt der Ostküstenleitung, eine rund 47,9 km lange 380-kV-Freileitung in Schleswig-Holstein. Die Leitung überspannt landwirtschaftliche Flächen und verläuft nahe einem Vollerwerbsbetrieb mit Betriebsstandort, Betriebswohnungen und einer Biogasanlage. Die Antragsteller rügten insbesondere, die Trassenführung westlich der Hofstelle hätte gewählt werden müssen, die geplante Schienenanbindung der Festen Fehmarnbeltquerung sei fehlerhaft als Vorbelastung behandelt worden, und die von ihnen eingebrachte Variante 4 sei vorzugswürdig. Sie beantragten, die aufschiebende Wirkung ihrer am 12. September 2025 erhobenen Klagen anzuordnen. Das Bundesverwaltungsgericht lehnte die Anträge ab; die Vorinstanz ist insofern nicht betroffen, da das BVerwG als Gericht der Hauptsache entschied.",
+  "entscheidung": "Das BVerwG lehnt die Anträge auf Anordnung der aufschiebenden Wirkung ab. Das öffentliche und das private Vollzugsinteresse überwiegen, da die gesetzlich angeordnete sofortige Vollziehbarkeit nach § 43e Abs. 1 Satz 1 EnWG erhebliches Gewicht hat und die Einwände nach summarischer Prüfung nicht durchgreifen. Die Abwägung zur Trassenführung, zur Vorbelastung durch die FBQ-Schienenanbindung, zum Bündelungsgebot, zum Bebauungsplan und zur Variantenprüfung ist im Ergebnis nicht fehlerhaft; ein Kostenfehler bei Variante 4 wirkt sich nicht auf das Abwägungsergebnis aus. Die Kosten tragen die Antragstellerin zu 1 zu 1/6 und der Antragsteller zu 2 zu 5/6.",
+  "kurzfassung": "Zwei Landwirte wollten im Eilverfahren die aufschiebende Wirkung ihrer Klagen gegen die Planfeststellung einer 380-kV-Höchstspannungsfreileitung erreichen, die über ihre Flächen und nahe an ihrem Hof verläuft. Das Bundesverwaltungsgericht lehnte die Anträge ab, weil das Vollzugsinteresse überwiegt und die Abwägungsrügen nach summarischer Prüfung nicht durchgreifen.",
+  "kernaussagen": [
+   "Das gesetzlich angeordnete Vollzugsinteresse nach § 43e Abs. 1 Satz 1 EnWG hat erhebliches Gewicht und geht im Eilverfahren dem Suspensivinteresse der Kläger vor, sofern die Einwände nach summarischer Prüfung nicht durchgreifen.",
+   "Vorbelastungen durch hinreichend verfestigte Planungen wie die Schienenanbindung der Festen Fehmarnbeltquerung mindern im Grundsatz die Schutzwürdigkeit betroffener Güter, wobei im Einzelfall zu bewerten ist.",
+   "Fehler bei Kostenschätzungen einer Trassenvariante sind unbeachtlich, wenn sie das Abwägungsergebnis nicht beeinflussen; Varianten, die als nicht vorzugswürdig ausscheiden, müssen nicht mehr mit anderen Varianten abgewogen werden."
+  ],
+  "normen": [
+   "§ 43e Abs. 1 Satz 1 und 2 EnWG",
+   "§ 43 Abs. 3 S. 1 EnWG",
+   "§ 43 Abs. 4 und 5 EnWG",
+   "§ 50 Abs. 1 Nr. 6 VwGO",
+   "§ 80 Abs. 5 Satz 1 VwGO",
+   "§ 80a Abs. 3 VwGO",
+   "§ 6 Satz 1 BBPlG",
+   "Nr. 42 der Anlage zu § 1 Abs. 1 BBPlG"
+  ],
+  "bedeutung": "mittel",
+  "praxis": "Für Vorhabenträger und Berater bestätigt der Beschluss, dass im Eilverfahren gegen Netzausbauprojekte das gesetzliche Vollzugsinteresse hohes Gewicht hat, dass Betroffene Abwägungsrügen substantiiert und zeitnah einbringen müssen und dass Planungen wie Schienenprojekte bei verfestigter Konkretisierung als Vorbelastung berücksichtigt werden können.",
+  "ki_geprueft": true,
+  "ki_version": 2,
+  "einschlaegigkeit": {
+   "datenschutz": 0,
+   "ki": 0,
+   "arbeitsrecht": 0,
+   "mietrecht": 0,
+   "sozialrecht": 0,
+   "baurecht": 3
+  },
+  "erfasst": "2026-12-23"
  },
  {
   "id": "OLGHH-5U104-24",
